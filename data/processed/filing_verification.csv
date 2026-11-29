@@ -1,0 +1,439 @@
+key,period,value,unit,found_in,status
+revenue,FY2021,49328,RMB m,AR2021,found
+revenue,FY2022,53651,RMB m,AR2022,found
+revenue,FY2023,62356,RMB m,AR2023,found
+revenue,FY2024,70826,RMB m,AR2024,found
+revenue,FY2025,80219,RMB m,AR2025,found
+revenue,1H2025,38544,RMB m,IR2025,found
+revenue,1H2026,43507,RMB m,IR2026,found
+cogs,FY2021,18924,RMB m,AR2021,found
+cogs,FY2022,21333,RMB m,AR2022,found
+cogs,FY2023,23328,RMB m,AR2023,found
+cogs,FY2024,26794,RMB m,AR2024,found
+cogs,FY2025,30485,RMB m,AR2025,found
+cogs,1H2025,14119,RMB m,IR2025,found
+cogs,1H2026,15715,RMB m,IR2026,found
+gross_profit,FY2021,30404,RMB m,AR2021,found
+gross_profit,FY2022,32318,RMB m,AR2022,found
+gross_profit,FY2023,39028,RMB m,AR2023,found
+gross_profit,FY2024,44032,RMB m,AR2024,found
+gross_profit,FY2025,49734,RMB m,AR2025,found
+gross_profit,1H2025,24425,RMB m,IR2025,found
+gross_profit,1H2026,27792,RMB m,IR2026,found
+other_net_income,FY2021,1266,RMB m,AR2021,found
+other_net_income,FY2022,2128,RMB m,AR2022,found
+other_net_income,FY2023,1705,RMB m,AR2023,found
+other_net_income,FY2024,2408,RMB m,AR2024,found
+other_net_income,FY2025,2999,RMB m,AR2025,found
+other_net_income,1H2025,1315,RMB m,IR2025,found
+other_net_income,1H2026,1608,RMB m,IR2026,found
+selling_dist,FY2021,17753,RMB m,AR2021,found
+selling_dist,FY2022,19629,RMB m,AR2022,found
+selling_dist,FY2023,21673,RMB m,AR2023,found
+selling_dist,FY2024,25647,RMB m,AR2024,found
+selling_dist,FY2025,28456,RMB m,AR2025,found
+selling_dist,1H2025,13272,RMB m,IR2025,found
+selling_dist,1H2026,15099,RMB m,IR2026,found
+admin,FY2021,2928,RMB m,AR2021,found
+admin,FY2022,3587,RMB m,AR2022,found
+admin,FY2023,3693,RMB m,AR2023,found
+admin,FY2024,4198,RMB m,AR2024,found
+admin,FY2025,5186,RMB m,AR2025,found
+admin,1H2025,2337,RMB m,IR2025,found
+admin,1H2026,2541,RMB m,IR2026,found
+operating_profit,FY2021,10989,RMB m,AR2021,found
+operating_profit,FY2022,11230,RMB m,AR2022,found
+operating_profit,FY2023,15367,RMB m,AR2023,found
+operating_profit,FY2024,16595,RMB m,AR2024,found
+operating_profit,FY2025,19091,RMB m,AR2025,found
+operating_profit,1H2025,10131,RMB m,IR2025,found
+operating_profit,1H2026,11760,RMB m,IR2026,found
+net_finance_income,FY2021,332,RMB m,AR2021,found
+net_finance_income,FY2022,97,RMB m,AR2022,found
+net_finance_income,FY2023,991,RMB m,AR2023,found
+net_finance_income,FY2024,1388,RMB m,AR2024,found
+net_finance_income,FY2025,1151,RMB m,AR2025,found
+net_finance_income,1H2025,596,RMB m,IR2025,found
+net_finance_income,1H2026,507,RMB m,IR2026,found
+assoc_jv,FY2021,-81,RMB m,AR2021,found
+assoc_jv,FY2022,28,RMB m,AR2022,found
+assoc_jv,FY2023,-718,RMB m,AR2023,found
+assoc_jv,FY2024,198,RMB m,AR2024,found
+assoc_jv,FY2025,1203,RMB m,AR2025,found
+assoc_jv,1H2025,434,RMB m,IR2025,found
+assoc_jv,1H2026,708,RMB m,IR2026,found
+one_off_gains,FY2021,0,RMB m,AR2021,found
+one_off_gains,FY2022,0,RMB m,AR2022,found
+one_off_gains,FY2023,0,RMB m,AR2023,found
+one_off_gains,FY2024,3703,RMB m,,not printed (derived or reformatted)
+one_off_gains,FY2025,1,RMB m,AR2025,found
+one_off_gains,1H2025,0,RMB m,IR2025,found
+one_off_gains,1H2026,1549,RMB m,IR2026,found
+pbt,FY2021,11240,RMB m,AR2021,found
+pbt,FY2022,11355,RMB m,AR2022,found
+pbt,FY2023,15640,RMB m,AR2023,found
+pbt,FY2024,21884,RMB m,AR2024,found
+pbt,FY2025,21446,RMB m,AR2025,found
+pbt,1H2025,11161,RMB m,IR2025,found
+pbt,1H2026,14524,RMB m,IR2026,found
+tax,FY2021,3021,RMB m,AR2021,found
+tax,FY2022,3110,RMB m,AR2022,found
+tax,FY2023,4363,RMB m,AR2023,found
+tax,FY2024,4895,RMB m,AR2024,found
+tax,FY2025,5784,RMB m,AR2025,found
+tax,1H2025,3050,RMB m,IR2025,found
+tax,1H2026,3605,RMB m,IR2026,found
+profit,FY2021,8219,RMB m,AR2021,found
+profit,FY2022,8245,RMB m,AR2022,found
+profit,FY2023,11277,RMB m,AR2023,found
+profit,FY2024,16989,RMB m,AR2024,found
+profit,FY2025,15662,RMB m,AR2025,found
+profit,1H2025,8111,RMB m,IR2025,found
+profit,1H2026,10919,RMB m,IR2026,found
+nci_profit,FY2021,499,RMB m,AR2021,found
+nci_profit,FY2022,655,RMB m,AR2022,found
+nci_profit,FY2023,1041,RMB m,AR2023,found
+nci_profit,FY2024,1393,RMB m,AR2024,found
+nci_profit,FY2025,2074,RMB m,AR2025,found
+nci_profit,1H2025,1080,RMB m,IR2025,found
+nci_profit,1H2026,1432,RMB m,IR2026,found
+attrib_profit,FY2021,7720,RMB m,AR2021,found
+attrib_profit,FY2022,7590,RMB m,AR2022,found
+attrib_profit,FY2023,10236,RMB m,AR2023,found
+attrib_profit,FY2024,15596,RMB m,AR2024,found
+attrib_profit,FY2025,13588,RMB m,AR2025,found
+attrib_profit,1H2025,7031,RMB m,IR2025,found
+attrib_profit,1H2026,9487,RMB m,IR2026,found
+eps_basic,FY2021,2.87,RMB,AR2021,found
+eps_basic,FY2022,2.82,RMB,AR2022,found
+eps_basic,FY2023,3.69,RMB,AR2023,found
+eps_basic,FY2024,5.55,RMB,AR2024,found
+eps_basic,FY2025,4.89,RMB,AR2025,found
+eps_basic,1H2025,2.53,RMB,IR2025,found
+eps_basic,1H2026,3.42,RMB,IR2026,found
+eps_diluted,FY2021,2.81,RMB,AR2021,found
+eps_diluted,FY2022,2.76,RMB,AR2022,found
+eps_diluted,FY2023,3.60,RMB,AR2023,found
+eps_diluted,FY2024,5.41,RMB,AR2024,found
+eps_diluted,FY2025,4.80,RMB,AR2025,found
+eps_diluted,1H2025,2.48,RMB,IR2025,found
+eps_diluted,1H2026,3.34,RMB,IR2026,found
+dps_total,FY2021,158,HK cents,AR2021,found
+dps_total,FY2022,134,HK cents,AR2022,found
+dps_total,FY2023,197,HK cents,AR2023,found
+dps_total,FY2024,236,HK cents,AR2024,found
+dps_total,FY2025,245,HK cents,AR2025,found
+dps_total,1H2025,137,HK cents,IR2025,found
+dps_total,1H2026,151,HK cents,IR2026,found
+rev_anta,FY2021,24012,RMB m,AR2021,found
+rev_anta,FY2022,27723,RMB m,AR2022,found
+rev_anta,FY2023,30306,RMB m,AR2023,found
+rev_anta,FY2024,33522,RMB m,AR2024,found
+rev_anta,FY2025,34754,RMB m,AR2025,found
+rev_anta,1H2025,16950,RMB m,IR2025,found
+rev_anta,1H2026,17771,RMB m,IR2026,found
+rev_fila,FY2021,21822,RMB m,AR2021,found
+rev_fila,FY2022,21523,RMB m,AR2022,found
+rev_fila,FY2023,25103,RMB m,AR2023,found
+rev_fila,FY2024,26626,RMB m,AR2024,found
+rev_fila,FY2025,28469,RMB m,AR2025,found
+rev_fila,1H2025,14182,RMB m,IR2025,found
+rev_fila,1H2026,15045,RMB m,IR2026,found
+rev_other,FY2021,3494,RMB m,AR2021,found
+rev_other,FY2022,4405,RMB m,AR2022,found
+rev_other,FY2023,6947,RMB m,AR2023,found
+rev_other,FY2024,10678,RMB m,AR2024,found
+rev_other,FY2025,16996,RMB m,AR2025,found
+rev_other,1H2025,7412,RMB m,IR2025,found
+rev_other,1H2026,10691,RMB m,IR2026,found
+gp_anta,FY2021,12528,RMB m,AR2021,found
+gp_anta,FY2022,14872,RMB m,AR2022,found
+gp_anta,FY2023,16648,RMB m,AR2023,found
+gp_anta,FY2024,18274,RMB m,AR2024,found
+gp_anta,FY2025,18621,RMB m,AR2025,found
+gp_anta,1H2025,9308,RMB m,IR2025,found
+gp_anta,1H2026,9783,RMB m,IR2026,found
+gp_fila,FY2021,15394,RMB m,AR2021,found
+gp_fila,FY2022,14283,RMB m,AR2022,found
+gp_fila,FY2023,17315,RMB m,AR2023,found
+gp_fila,FY2024,18051,RMB m,AR2024,found
+gp_fila,FY2025,18916,RMB m,AR2025,found
+gp_fila,1H2025,9637,RMB m,IR2025,found
+gp_fila,1H2026,10194,RMB m,IR2026,found
+gp_other,FY2021,2482,RMB m,AR2021,found
+gp_other,FY2022,3163,RMB m,AR2022,found
+gp_other,FY2023,5065,RMB m,AR2023,found
+gp_other,FY2024,7707,RMB m,AR2024,found
+gp_other,FY2025,12197,RMB m,AR2025,found
+gp_other,1H2025,5480,RMB m,IR2025,found
+gp_other,1H2026,7815,RMB m,IR2026,found
+res_anta,FY2021,5145,RMB m,AR2021,found
+res_anta,FY2022,5925,RMB m,AR2022,found
+res_anta,FY2023,6731,RMB m,AR2023,found
+res_anta,FY2024,7035,RMB m,AR2024,found
+res_anta,FY2025,7211,RMB m,AR2025,found
+res_anta,1H2025,3946,RMB m,IR2025,found
+res_anta,1H2026,3992,RMB m,IR2026,found
+res_fila,FY2021,5339,RMB m,AR2021,found
+res_fila,FY2022,4301,RMB m,AR2022,found
+res_fila,FY2023,6916,RMB m,AR2023,found
+res_fila,FY2024,6738,RMB m,AR2024,found
+res_fila,FY2025,7418,RMB m,AR2025,found
+res_fila,1H2025,3935,RMB m,IR2025,found
+res_fila,1H2026,4315,RMB m,IR2026,found
+res_other,FY2021,644,RMB m,AR2021,found
+res_other,FY2022,907,RMB m,AR2022,found
+res_other,FY2023,1886,RMB m,AR2023,found
+res_other,FY2024,3050,RMB m,AR2024,found
+res_other,FY2025,4736,RMB m,AR2025,found
+res_other,1H2025,2458,RMB m,IR2025,found
+res_other,1H2026,3538,RMB m,IR2026,found
+res_hq,FY2021,-139,RMB m,AR2021,found
+res_hq,FY2022,97,RMB m,AR2022,found
+res_hq,FY2023,-166,RMB m,AR2023,found
+res_hq,FY2024,-228,RMB m,AR2024,found
+res_hq,FY2025,-274,RMB m,AR2025,found
+res_hq,1H2025,-208,RMB m,IR2025,found
+res_hq,1H2026,-85,RMB m,IR2026,found
+anta_dtc_old,FY2021,8554,RMB m,AR2021,found
+anta_dtc_old,FY2022,13687,RMB m,AR2022,found
+anta_dtc_old,FY2023,17005,RMB m,AR2023,found
+anta_dtc_old,FY2024,18238,RMB m,AR2024,found
+anta_ecom,FY2021,8221,RMB m,AR2021,found
+anta_ecom,FY2022,9677,RMB m,AR2022,found
+anta_ecom,FY2023,9931,RMB m,AR2023,found
+anta_ecom,FY2024,11985,RMB m,AR2024,found
+anta_ecom,FY2025,12863,RMB m,AR2025,found
+anta_ecom,1H2025,6131,RMB m,IR2025,found
+anta_ecom,1H2026,6949,RMB m,IR2026,found
+anta_wholesale_old,FY2021,7237,RMB m,AR2021,found
+anta_wholesale_old,FY2022,4359,RMB m,AR2022,found
+anta_wholesale_old,FY2023,3370,RMB m,AR2023,found
+anta_wholesale_old,FY2024,3299,RMB m,AR2024,found
+anta_wholesale_old,FY2025,3186,RMB m,AR2025,found
+anta_direct_retail,FY2024,11619,RMB m,AR2025,found
+anta_direct_retail,FY2025,12310,RMB m,AR2025,found
+anta_direct_retail,1H2025,6321,RMB m,IR2026,found
+anta_direct_retail,1H2026,6560,RMB m,IR2026,found
+anta_franchise,FY2024,6619,RMB m,AR2025,found
+anta_franchise,FY2025,6395,RMB m,AR2025,found
+anta_fw,FY2024,9918,RMB m,,not printed (derived or reformatted)
+anta_fw,FY2025,9581,RMB m,,not printed (derived or reformatted)
+anta_fw,1H2025,4498,RMB m,IR2026,found
+anta_fw,1H2026,4262,RMB m,IR2026,found
+rev_footwear,FY2021,19139,RMB m,AR2021,found
+rev_footwear,FY2022,22471,RMB m,AR2022,found
+rev_footwear,FY2023,25332,RMB m,AR2023,found
+rev_footwear,FY2024,29202,RMB m,AR2024,found
+rev_footwear,FY2025,31499,RMB m,AR2025,found
+rev_apparel,FY2021,28632,RMB m,AR2021,found
+rev_apparel,FY2022,29523,RMB m,AR2022,found
+rev_apparel,FY2023,35067,RMB m,AR2023,found
+rev_apparel,FY2024,39385,RMB m,AR2024,found
+rev_apparel,FY2025,45814,RMB m,AR2025,found
+rev_accessories,FY2021,1557,RMB m,AR2021,found
+rev_accessories,FY2022,1657,RMB m,AR2022,found
+rev_accessories,FY2023,1957,RMB m,AR2023,found
+rev_accessories,FY2024,2239,RMB m,AR2024,found
+rev_accessories,FY2025,2906,RMB m,AR2025,found
+gp_footwear,FY2024,17120,RMB m,AR2024,found
+gp_footwear,FY2025,18391,RMB m,AR2025,found
+gp_apparel,FY2024,25681,RMB m,AR2024,found
+gp_apparel,FY2025,29821,RMB m,AR2025,found
+gp_accessories,FY2024,1231,RMB m,AR2024,found
+gp_accessories,FY2025,1522,RMB m,AR2025,found
+jw_revenue,FY2025,1146,RMB m,AR2025,found
+jw_profit,FY2025,-302,RMB m,AR2025,found
+proforma_revenue,FY2025,80938,RMB m,AR2025,found
+cash,FY2021,17592,RMB m,AR2021,found
+cash,FY2022,17378,RMB m,AR2022,found
+cash,FY2023,15228,RMB m,AR2023,found
+cash,FY2024,11390,RMB m,AR2024,found
+cash,FY2025,12181,RMB m,AR2025,found
+cash,1H2026,16994,RMB m,IR2026,found
+fixed_deposits,FY2021,6985,RMB m,AR2021,found
+fixed_deposits,FY2022,10305,RMB m,AR2022,found
+fixed_deposits,FY2023,33284,RMB m,AR2023,found
+fixed_deposits,FY2024,40579,RMB m,AR2024,found
+fixed_deposits,FY2025,42128,RMB m,AR2025,found
+fixed_deposits,1H2026,45317,RMB m,IR2026,found
+pledged_deposits,FY2021,4,RMB m,AR2021,found
+pledged_deposits,FY2022,5,RMB m,AR2022,found
+pledged_deposits,FY2023,5,RMB m,AR2023,found
+pledged_deposits,FY2024,242,RMB m,AR2024,found
+pledged_deposits,FY2025,712,RMB m,AR2025,found
+pledged_deposits,1H2026,290,RMB m,IR2026,found
+borrowings,FY2021,13173,RMB m,AR2021,found
+borrowings,FY2022,12690,RMB m,AR2022,found
+borrowings,FY2023,14944,RMB m,AR2023,found
+borrowings,FY2024,20816,RMB m,AR2024,found
+borrowings,FY2025,23302,RMB m,AR2025,found
+borrowings,1H2026,23488,RMB m,IR2026,found
+lease_liabilities,FY2021,5145,RMB m,AR2021,found
+lease_liabilities,FY2022,6805,RMB m,AR2022,found
+lease_liabilities,FY2023,6525,RMB m,AR2023,found
+lease_liabilities,FY2024,7304,RMB m,AR2024,found
+lease_liabilities,FY2025,8462,RMB m,AR2025,found
+lease_liabilities,1H2026,7854,RMB m,,not printed (derived or reformatted)
+inventories,FY2021,7644,RMB m,AR2021,found
+inventories,FY2022,8490,RMB m,AR2022,found
+inventories,FY2023,7210,RMB m,AR2023,found
+inventories,FY2024,10760,RMB m,AR2024,found
+inventories,FY2025,12152,RMB m,AR2025,found
+inventories,1H2026,10354,RMB m,IR2026,found
+trade_receivables,FY2021,3296,RMB m,AR2021,found
+trade_receivables,FY2022,2978,RMB m,AR2022,found
+trade_receivables,FY2023,3732,RMB m,AR2023,found
+trade_receivables,FY2024,4463,RMB m,AR2024,found
+trade_receivables,FY2025,4616,RMB m,AR2025,found
+trade_receivables,1H2026,3788,RMB m,IR2026,found
+trade_payables,FY2021,3146,RMB m,AR2021,found
+trade_payables,FY2022,2750,RMB m,AR2022,found
+trade_payables,FY2023,3195,RMB m,AR2023,found
+trade_payables,FY2024,4332,RMB m,AR2024,found
+trade_payables,FY2025,4158,RMB m,AR2025,found
+trade_payables,1H2026,3527,RMB m,IR2026,found
+other_current_assets,FY2021,3618,RMB m,AR2021,found
+other_current_assets,FY2022,2822,RMB m,AR2022,found
+other_current_assets,FY2023,3135,RMB m,AR2023,found
+other_current_assets,FY2024,2762,RMB m,AR2024,found
+other_current_assets,FY2025,3744,RMB m,AR2025,found
+other_current_assets,1H2026,3531,RMB m,IR2026,found
+other_current_liabilities,FY2021,6930,RMB m,AR2021,found
+other_current_liabilities,FY2022,6145,RMB m,AR2022,found
+other_current_liabilities,FY2023,7813,RMB m,AR2023,found
+other_current_liabilities,FY2024,9017,RMB m,AR2024,found
+other_current_liabilities,FY2025,10224,RMB m,AR2025,found
+other_current_liabilities,1H2026,9326,RMB m,IR2026,found
+investments_associates,FY2021,9027,RMB m,AR2021,found
+investments_associates,FY2022,9343,RMB m,AR2022,found
+investments_associates,FY2023,9283,RMB m,AR2023,found
+investments_associates,FY2024,14669,RMB m,AR2024,found
+investments_associates,FY2025,16453,RMB m,AR2025,found
+investments_associates,1H2026,17911,RMB m,IR2026,found
+other_investments,FY2021,1485,RMB m,AR2021,found
+other_investments,FY2022,1683,RMB m,AR2022,found
+other_investments,FY2023,3229,RMB m,AR2023,found
+other_investments,FY2024,7033,RMB m,AR2024,found
+other_investments,FY2025,6348,RMB m,AR2025,found
+other_investments,1H2026,5157,RMB m,IR2026,found
+nci_equity,FY2021,2740,RMB m,AR2021,found
+nci_equity,FY2022,3439,RMB m,AR2022,found
+nci_equity,FY2023,4550,RMB m,AR2023,found
+nci_equity,FY2024,5010,RMB m,AR2024,found
+nci_equity,FY2025,6623,RMB m,AR2025,found
+nci_equity,1H2026,7774,RMB m,IR2026,found
+equity_attrib,FY2021,28923,RMB m,AR2021,found
+equity_attrib,FY2022,34400,RMB m,AR2022,found
+equity_attrib,FY2023,51460,RMB m,AR2023,found
+equity_attrib,FY2024,61729,RMB m,AR2024,found
+equity_attrib,FY2025,65782,RMB m,AR2025,found
+equity_attrib,1H2026,71673,RMB m,IR2026,found
+total_assets,FY2021,62668,RMB m,AR2021,found
+total_assets,FY2022,69195,RMB m,AR2022,found
+total_assets,FY2023,92228,RMB m,AR2023,found
+total_assets,FY2024,112615,RMB m,AR2024,found
+total_assets,FY2025,124295,RMB m,AR2025,found
+total_assets,1H2026,128946,RMB m,IR2026,found
+ocf,FY2021,11861,RMB m,AR2021,found
+ocf,FY2022,12147,RMB m,AR2022,found
+ocf,FY2023,19634,RMB m,AR2023,found
+ocf,FY2024,16741,RMB m,AR2024,found
+ocf,FY2025,20996,RMB m,AR2025,found
+ocf,1H2025,10931,RMB m,IR2025,found
+ocf,1H2026,13081,RMB m,IR2026,found
+capex,FY2021,1493,RMB m,AR2021,found
+capex,FY2022,1736,RMB m,AR2022,found
+capex,FY2023,1394,RMB m,AR2024,found
+capex,FY2024,3460,RMB m,AR2024,found
+capex,FY2025,2716,RMB m,AR2025,found
+capex,1H2025,1223,RMB m,IR2025,found
+capex,1H2026,1453,RMB m,IR2026,found
+lease_payments,FY2021,2637,RMB m,AR2021,found
+lease_payments,FY2022,3138,RMB m,AR2022,found
+lease_payments,FY2023,4151,RMB m,AR2023,found
+lease_payments,FY2024,4275,RMB m,AR2024,found
+lease_payments,FY2025,4700,RMB m,AR2025,found
+lease_payments,1H2025,2241,RMB m,IR2025,found
+lease_payments,1H2026,2350,RMB m,IR2026,found
+dep_ppe,FY2021,443,RMB m,AR2021,found
+dep_ppe,FY2022,860,RMB m,AR2022,found
+dep_ppe,FY2023,1018,RMB m,AR2023,found
+dep_ppe,FY2024,1023,RMB m,AR2024,found
+dep_ppe,FY2025,1371,RMB m,AR2025,found
+dep_ppe,1H2025,632,RMB m,IR2025,found
+dep_ppe,1H2026,786,RMB m,IR2026,found
+dep_rou,FY2021,2694,RMB m,AR2021,found
+dep_rou,FY2022,3481,RMB m,AR2022,found
+dep_rou,FY2023,3844,RMB m,AR2023,found
+dep_rou,FY2024,4305,RMB m,AR2024,found
+dep_rou,FY2025,4787,RMB m,AR2025,found
+dep_rou,1H2025,2271,RMB m,IR2025,found
+dep_rou,1H2026,2392,RMB m,IR2026,found
+amortisation,FY2021,129,RMB m,AR2021,found
+amortisation,FY2022,123,RMB m,AR2022,found
+amortisation,FY2023,125,RMB m,AR2023,found
+amortisation,FY2024,143,RMB m,AR2024,found
+amortisation,FY2025,177,RMB m,AR2025,found
+amortisation,1H2025,75,RMB m,IR2025,found
+amortisation,1H2026,108,RMB m,IR2026,found
+dividends_paid,FY2021,2411,RMB m,AR2021,found
+dividends_paid,FY2022,3752,RMB m,AR2022,found
+dividends_paid,FY2023,4022,RMB m,AR2023,found
+dividends_paid,FY2024,6072,RMB m,AR2024,found
+dividends_paid,FY2025,6585,RMB m,AR2025,found
+dividends_paid,1H2025,3043,RMB m,IR2025,found
+dividends_paid,1H2026,2624,RMB m,IR2026,found
+nci_dividends_paid,FY2024,957,RMB m,AR2024,found
+nci_dividends_paid,FY2025,1088,RMB m,AR2025,found
+nci_dividends_paid,1H2025,159,RMB m,IR2025,found
+nci_dividends_paid,1H2026,130,RMB m,IR2026,found
+interest_expense,FY2024,626,RMB m,AR2024,found
+interest_expense,FY2025,833,RMB m,AR2025,found
+lease_interest_1h,1H2025,161,RMB m,IR2025,found
+lease_interest_1h,1H2026,157,RMB m,IR2026,found
+stores_anta,FY2021,6832,stores,AR2022,found
+stores_anta,FY2022,6924,stores,AR2022,found
+stores_anta,FY2023,7053,stores,AR2023,found
+stores_anta,FY2024,7135,stores,AR2024,found
+stores_anta,FY2025,7203,stores,AR2025,found
+stores_anta,1H2026,7122,stores,IR2026,found
+stores_anta_kids,FY2021,2571,stores,AR2022,found
+stores_anta_kids,FY2022,2679,stores,AR2022,found
+stores_anta_kids,FY2023,2778,stores,AR2023,found
+stores_anta_kids,FY2024,2784,stores,AR2024,found
+stores_anta_kids,FY2025,2652,stores,AR2025,found
+stores_anta_kids,1H2026,2560,stores,IR2026,found
+stores_fila,FY2021,2054,stores,AR2021,found
+stores_fila,FY2022,1984,stores,AR2022,found
+stores_fila,FY2023,1972,stores,AR2023,found
+stores_fila,FY2024,2060,stores,,not printed (derived or reformatted)
+stores_fila,FY2025,2040,stores,,not printed (derived or reformatted)
+stores_fila,1H2026,1954,stores,,not printed (derived or reformatted)
+stores_descente,FY2021,182,stores,AR2021,found
+stores_descente,FY2022,191,stores,AR2022,found
+stores_descente,FY2023,187,stores,AR2023,found
+stores_descente,FY2024,226,stores,AR2024,found
+stores_descente,FY2025,256,stores,AR2025,found
+stores_descente,1H2026,261,stores,IR2026,found
+stores_kolon,FY2021,155,stores,AR2021,found
+stores_kolon,FY2022,161,stores,AR2022,found
+stores_kolon,FY2023,164,stores,AR2023,found
+stores_kolon,FY2024,191,stores,AR2024,found
+stores_kolon,FY2025,209,stores,AR2025,found
+stores_kolon,1H2026,212,stores,IR2026,found
+stores_maia,FY2024,47,stores,AR2024,found
+stores_maia,FY2025,52,stores,AR2025,found
+stores_maia,1H2026,53,stores,IR2026,found
+raw_materials_inventory,FY2024,280,RMB m,AR2024,found
+raw_materials_inventory,FY2025,298,RMB m,AR2025,found
+shares_weighted_basic,FY2024,2808.377,m,AR2024,found
+shares_weighted_basic,FY2025,2780.432,m,AR2025,found
+shares_weighted_basic,1H2026,2770.700,m,IR2026,found
+shares_issued,FY2025,2796.653,m,AR2025,found
+shares_issued,1H2026,2796.653,m,IR2026,found
+cb_conversion_shares,1H2026,122.557,m,,not printed (derived or reformatted)
+shares_diluted,FY2025,2903.996,m,AR2025,found
+cb_interest_addback,FY2025,357,RMB m,AR2025,found
+net_cash_reported,FY2025,31719,RMB m,AR2025,found
+net_cash_reported,1H2026,39113,RMB m,IR2026,found

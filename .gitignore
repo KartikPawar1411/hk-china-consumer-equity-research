@@ -1,0 +1,13 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# filing PDFs are public but large; download with src/data_processing/fetch_filings.py
+data/raw/anta/*.pdf
+data/interim/
+
+# Office lock / temp files
+~$*
+.~lock.*

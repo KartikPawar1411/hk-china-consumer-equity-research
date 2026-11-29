@@ -1,0 +1,1902 @@
+[
+ {
+  "key": "tsr",
+  "value": 0.165920413294024,
+  "text": "16.6%"
+ },
+ {
+  "key": "tp",
+  "value": 92.8,
+  "text": "92.8"
+ },
+ {
+  "key": "price",
+  "value": 82.4,
+  "text": "82.40"
+ },
+ {
+  "key": "rating",
+  "value": "BUY",
+  "text": "Buy"
+ },
+ {
+  "key": "yoy_cotton",
+  "value": 0.141388904268867,
+  "text": "range"
+ },
+ {
+  "key": "yoy_poly",
+  "value": 0.317892149424939,
+  "text": "range"
+ },
+ {
+  "key": "yoy_nr",
+  "value": 0.285391891891892,
+  "text": "range"
+ },
+ {
+  "key": "yoy_br",
+  "value": 0.576794310505359,
+  "text": "range"
+ },
+ {
+  "key": "yoy_lldpe",
+  "value": 0.341223018543811,
+  "text": "range"
+ },
+ {
+  "key": "row:IS:rev_g:2026",
+  "value": 0.0795916179458731,
+  "text": "8.0%"
+ },
+ {
+  "key": "row:IS:rev_g:2027",
+  "value": 0.055415010100037,
+  "text": "5.5%"
+ },
+ {
+  "key": "comm_bp_2027",
+  "value": -77.8636375606281,
+  "text": "78"
+ },
+ {
+  "key": "row:IS:opm:2027",
+  "value": 0.228936528862742,
+  "text": "22.9%"
+ },
+ {
+  "key": "row:IS:opm:2025",
+  "value": 0.237986013288622,
+  "text": "23.8%"
+ },
+ {
+  "key": "eps_adj_2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "peer_pe",
+  "value": 8.1878302338193,
+  "text": "8.2x"
+ },
+ {
+  "key": "val_ev",
+  "value": 61.3787830334717,
+  "text": "61.4"
+ },
+ {
+  "key": "val_pe",
+  "value": 69.672411917071,
+  "text": "69.7"
+ },
+ {
+  "key": "ke",
+  "value": 0.087707,
+  "text": "8.8%"
+ },
+ {
+  "key": "val_dcf",
+  "value": 131.660412695266,
+  "text": "131.7"
+ },
+ {
+  "key": "upside",
+  "value": 0.12621359223301,
+  "text": "12.6%"
+ },
+ {
+  "key": "div_yield",
+  "value": 0.0397068210610143,
+  "text": "4.0%"
+ },
+ {
+  "key": "tsr",
+  "value": 0.165920413294024,
+  "text": "16.6%"
+ },
+ {
+  "key": "run:bull:tp",
+  "value": 109.9,
+  "text": "109.9"
+ },
+ {
+  "key": "run:bear:tp",
+  "value": 69.5,
+  "text": "69.5"
+ },
+ {
+  "key": "mcap_hkd",
+  "value": 228289.1176,
+  "text": "228.3"
+ },
+ {
+  "key": "shares_out",
+  "value": 2770.499,
+  "text": "2,770"
+ },
+ {
+  "key": "stakes_ps",
+  "value": 22.5160662023116,
+  "text": "22.5"
+ },
+ {
+  "key": "upside",
+  "value": 0.12621359223301,
+  "text": "12.6%"
+ },
+ {
+  "key": "div_yield",
+  "value": 0.0397068210610143,
+  "text": "4.0%"
+ },
+ {
+  "key": "net_cash_26",
+  "value": 27096.0470186695,
+  "text": "27.1"
+ },
+ {
+  "key": "anta_pe_exstake",
+  "value": 11.4131260787385,
+  "text": "11.4x"
+ },
+ {
+  "key": "fx_base",
+  "value": 1.16849731245618,
+  "text": "1.1685"
+ },
+ {
+  "key": "pe_2027",
+  "value": 13.2174164256171,
+  "text": "13.2x"
+ },
+ {
+  "key": "row:IS:revenue:2024",
+  "value": 70826,
+  "text": "70,826"
+ },
+ {
+  "key": "row:IS:revenue:2025",
+  "value": 80219,
+  "text": "80,219"
+ },
+ {
+  "key": "row:IS:revenue:2026",
+  "value": 86603.76,
+  "text": "86,604"
+ },
+ {
+  "key": "row:IS:revenue:2027",
+  "value": 91402.9082351012,
+  "text": "91,403"
+ },
+ {
+  "key": "row:IS:revenue:2028",
+  "value": 96905.7020925428,
+  "text": "96,906"
+ },
+ {
+  "key": "row:IS:rev_g:2024",
+  "value": 0.135832959137854,
+  "text": "13.6%"
+ },
+ {
+  "key": "row:IS:rev_g:2025",
+  "value": 0.1326207889758,
+  "text": "13.3%"
+ },
+ {
+  "key": "row:IS:rev_g:2026",
+  "value": 0.0795916179458731,
+  "text": "8.0%"
+ },
+ {
+  "key": "row:IS:rev_g:2027",
+  "value": 0.055415010100037,
+  "text": "5.5%"
+ },
+ {
+  "key": "row:IS:rev_g:2028",
+  "value": 0.06020370646509,
+  "text": "6.0%"
+ },
+ {
+  "key": "row:IS:gm:2024",
+  "value": 0.621692598763166,
+  "text": "62.2%"
+ },
+ {
+  "key": "row:IS:gm:2025",
+  "value": 0.619977810743091,
+  "text": "62.0%"
+ },
+ {
+  "key": "row:IS:gm:2026",
+  "value": 0.62395233139993,
+  "text": "62.4%"
+ },
+ {
+  "key": "row:IS:gm:2027",
+  "value": 0.617035391808925,
+  "text": "61.7%"
+ },
+ {
+  "key": "row:IS:gm:2028",
+  "value": 0.623448725895559,
+  "text": "62.3%"
+ },
+ {
+  "key": "row:IS:op:2024",
+  "value": 16595,
+  "text": "16,595"
+ },
+ {
+  "key": "row:IS:op:2025",
+  "value": 19091,
+  "text": "19,091"
+ },
+ {
+  "key": "row:IS:op:2026",
+  "value": 20748.6216,
+  "text": "20,749"
+ },
+ {
+  "key": "row:IS:op:2027",
+  "value": 20925.4645393038,
+  "text": "20,925"
+ },
+ {
+  "key": "row:IS:op:2028",
+  "value": 22899.8230815668,
+  "text": "22,900"
+ },
+ {
+  "key": "row:IS:opm:2024",
+  "value": 0.234306610566741,
+  "text": "23.4%"
+ },
+ {
+  "key": "row:IS:opm:2025",
+  "value": 0.237986013288622,
+  "text": "23.8%"
+ },
+ {
+  "key": "row:IS:opm:2026",
+  "value": 0.239581071306835,
+  "text": "24.0%"
+ },
+ {
+  "key": "row:IS:opm:2027",
+  "value": 0.228936528862742,
+  "text": "22.9%"
+ },
+ {
+  "key": "row:IS:opm:2028",
+  "value": 0.236310377893945,
+  "text": "23.6%"
+ },
+ {
+  "key": "row:IS:attrib:2024",
+  "value": 15596,
+  "text": "15,596"
+ },
+ {
+  "key": "row:IS:attrib:2025",
+  "value": 13588,
+  "text": "13,588"
+ },
+ {
+  "key": "row:IS:attrib:2026",
+  "value": 16095.27584135,
+  "text": "16,095"
+ },
+ {
+  "key": "row:IS:attrib:2027",
+  "value": 14781.2470356421,
+  "text": "14,781"
+ },
+ {
+  "key": "row:IS:attrib:2028",
+  "value": 16253.7445578516,
+  "text": "16,254"
+ },
+ {
+  "key": "row:IS:adj_attrib:2024",
+  "value": 11893,
+  "text": "11,893"
+ },
+ {
+  "key": "row:IS:adj_attrib:2025",
+  "value": 13587,
+  "text": "13,587"
+ },
+ {
+  "key": "row:IS:adj_attrib:2026",
+  "value": 14546.27584135,
+  "text": "14,546"
+ },
+ {
+  "key": "row:IS:adj_attrib:2027",
+  "value": 14781.2470356421,
+  "text": "14,781"
+ },
+ {
+  "key": "row:IS:adj_attrib:2028",
+  "value": 16253.7445578516,
+  "text": "16,254"
+ },
+ {
+  "key": "row:IS:eps_adj:2024",
+  "value": 4.23483029522034,
+  "text": "4.23"
+ },
+ {
+  "key": "row:IS:eps_adj:2025",
+  "value": 4.88665070751596,
+  "text": "4.89"
+ },
+ {
+  "key": "row:IS:eps_adj:2026",
+  "value": 5.25022588657691,
+  "text": "5.25"
+ },
+ {
+  "key": "row:IS:eps_adj:2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "row:IS:eps_adj:2028",
+  "value": 5.86671884419839,
+  "text": "5.87"
+ },
+ {
+  "key": "row:IS:eps_adj_g:2024",
+  "value": 0.147650486509576,
+  "text": "14.8%"
+ },
+ {
+  "key": "row:IS:eps_adj_g:2025",
+  "value": 0.153918898009042,
+  "text": "15.4%"
+ },
+ {
+  "key": "row:IS:eps_adj_g:2026",
+  "value": 0.0744017120973595,
+  "text": "7.4%"
+ },
+ {
+  "key": "row:IS:eps_adj_g:2027",
+  "value": 0.0161900351391295,
+  "text": "1.6%"
+ },
+ {
+  "key": "row:IS:eps_adj_g:2028",
+  "value": 0.0996193026649845,
+  "text": "10.0%"
+ },
+ {
+  "key": "row:IS:dps_hkd:2024",
+  "value": 2.36,
+  "text": "2.36"
+ },
+ {
+  "key": "row:IS:dps_hkd:2025",
+  "value": 2.45,
+  "text": "2.45"
+ },
+ {
+  "key": "row:IS:dps_hkd:2026",
+  "value": 3.0674374191265,
+  "text": "3.07"
+ },
+ {
+  "key": "row:IS:dps_hkd:2027",
+  "value": 3.11709933872924,
+  "text": "3.12"
+ },
+ {
+  "key": "row:IS:dps_hkd:2028",
+  "value": 3.42762260119093,
+  "text": "3.43"
+ },
+ {
+  "key": "row:CF:fcf:2024",
+  "value": 9006,
+  "text": "9,006"
+ },
+ {
+  "key": "row:CF:fcf:2025",
+  "value": 13580,
+  "text": "13,580"
+ },
+ {
+  "key": "row:CF:fcf:2026",
+  "value": 13006.1001107945,
+  "text": "13,006"
+ },
+ {
+  "key": "row:CF:fcf:2027",
+  "value": 13070.6012498227,
+  "text": "13,071"
+ },
+ {
+  "key": "row:CF:fcf:2028",
+  "value": 14949.4791603716,
+  "text": "14,949"
+ },
+ {
+  "key": "row:CF:net_cash:2024",
+  "value": 31395,
+  "text": "31,395"
+ },
+ {
+  "key": "row:CF:net_cash:2025",
+  "value": 31719,
+  "text": "31,719"
+ },
+ {
+  "key": "row:CF:net_cash:2026",
+  "value": 27096.0470186695,
+  "text": "27,096"
+ },
+ {
+  "key": "row:CF:net_cash:2027",
+  "value": 31829.2973188469,
+  "text": "31,829"
+ },
+ {
+  "key": "row:CF:net_cash:2028",
+  "value": 38240.2452764337,
+  "text": "38,240"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2027",
+  "value": 0.01,
+  "text": "1.0%"
+ },
+ {
+  "key": "row:RB:anta_g:2027",
+  "value": 0.02064574951783,
+  "text": "2.1%"
+ },
+ {
+  "key": "row:IS:opm_fila:2025",
+  "value": 0.260564122378728,
+  "text": "26.1%"
+ },
+ {
+  "key": "row:RB:fila_g:2027",
+  "value": 0.0113283208020052,
+  "text": "1.1%"
+ },
+ {
+  "key": "row:RB:oth_g:2026",
+  "value": 0.305707225229466,
+  "text": "30.6%"
+ },
+ {
+  "key": "row:RB:oth_g:2027",
+  "value": 0.168528533061761,
+  "text": "16.9%"
+ },
+ {
+  "key": "row:IS:rev_oth:2028",
+  "value": 29377.142085,
+  "text": "share"
+ },
+ {
+  "key": "stakes_mkt_rmb",
+  "value": 53385.4363484275,
+  "text": "53.4"
+ },
+ {
+  "key": "stakes_ps",
+  "value": 22.5160662023116,
+  "text": "28.1"
+ },
+ {
+  "key": "tsr",
+  "value": 0.165920413294024,
+  "text": "16.6%"
+ },
+ {
+  "key": "pw_tp",
+  "value": 91.25,
+  "text": "91.25"
+ },
+ {
+  "key": "row:IS:revenue:2026",
+  "value": 86603.76,
+  "text": "86,604"
+ },
+ {
+  "key": "row:IS:revenue:2027",
+  "value": 91402.9082351012,
+  "text": "91,403"
+ },
+ {
+  "key": "row:IS:eps_adj:2026",
+  "value": 5.25022588657691,
+  "text": "5.25"
+ },
+ {
+  "key": "row:IS:eps_adj:2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "yoy_poly",
+  "value": 0.317892149424939,
+  "text": "31.8%"
+ },
+ {
+  "key": "cons_ratio",
+  "value": 0.653052877592755,
+  "text": "65.3%"
+ },
+ {
+  "key": "drop_through",
+  "value": 0.35,
+  "text": "35%"
+ },
+ {
+  "key": "revg_2331.HK",
+  "value": 0.0321667201383755,
+  "text": "3.2%"
+ },
+ {
+  "key": "gm_2331.HK",
+  "value": 0.489519562132577,
+  "text": "49.0%"
+ },
+ {
+  "key": "opm_2331.HK",
+  "value": 0.133502263666464,
+  "text": "13.4%"
+ },
+ {
+  "key": "roe_2331.HK",
+  "value": 0.109284735870407,
+  "text": "10.9%"
+ },
+ {
+  "key": "epsg_2331.HK",
+  "value": 0.165739575745536,
+  "text": "16.6%"
+ },
+ {
+  "key": "pe_2331.HK",
+  "value": 10.3872792857616,
+  "text": "10.4x"
+ },
+ {
+  "key": "ev_2331.HK",
+  "value": 2.2756191624642,
+  "text": "2.3x"
+ },
+ {
+  "key": "revg_1368.HK",
+  "value": 0.0422693928055857,
+  "text": "4.2%"
+ },
+ {
+  "key": "gm_1368.HK",
+  "value": 0.428447258517006,
+  "text": "42.8%"
+ },
+ {
+  "key": "opm_1368.HK",
+  "value": 0.127290457985598,
+  "text": "12.7%"
+ },
+ {
+  "key": "roe_1368.HK",
+  "value": 0.145103702175603,
+  "text": "14.5%"
+ },
+ {
+  "key": "epsg_1368.HK",
+  "value": 0.150725634162513,
+  "text": "15.1%"
+ },
+ {
+  "key": "pe_1368.HK",
+  "value": 6.57450758626577,
+  "text": "6.6x"
+ },
+ {
+  "key": "ev_1368.HK",
+  "value": 3.41590976153993,
+  "text": "3.4x"
+ },
+ {
+  "key": "revg_1361.HK",
+  "value": 0.106467464138581,
+  "text": "10.6%"
+ },
+ {
+  "key": "gm_1361.HK",
+  "value": 0.415261080208146,
+  "text": "41.5%"
+ },
+ {
+  "key": "opm_1361.HK",
+  "value": 0.150403732280639,
+  "text": "15.0%"
+ },
+ {
+  "key": "roe_1361.HK",
+  "value": 0.13457870901081,
+  "text": "13.5%"
+ },
+ {
+  "key": "epsg_1361.HK",
+  "value": 0.0948529411764705,
+  "text": "9.5%"
+ },
+ {
+  "key": "pe_1361.HK",
+  "value": 5.14399597044997,
+  "text": "5.1x"
+ },
+ {
+  "key": "ev_1361.HK",
+  "value": 2.76834189303113,
+  "text": "2.8x"
+ },
+ {
+  "key": "revg_3998.HK",
+  "value": 0.0559152488060628,
+  "text": "5.6%"
+ },
+ {
+  "key": "gm_3998.HK",
+  "value": 0.572241316270567,
+  "text": "57.2%"
+ },
+ {
+  "key": "opm_3998.HK",
+  "value": 0.198983546617916,
+  "text": "19.9%"
+ },
+ {
+  "key": "roe_3998.HK",
+  "value": 0.227050654964744,
+  "text": "22.7%"
+ },
+ {
+  "key": "epsg_3998.HK",
+  "value": 0.0664341355656319,
+  "text": "6.6%"
+ },
+ {
+  "key": "pe_3998.HK",
+  "value": 9.80115288137282,
+  "text": "9.8x"
+ },
+ {
+  "key": "ev_3998.HK",
+  "value": 4.65323467819069,
+  "text": "4.7x"
+ },
+ {
+  "key": "revg_6110.HK",
+  "value": -0.0471589499831563,
+  "text": "(4.7%)"
+ },
+ {
+  "key": "gm_6110.HK",
+  "value": 0.380146858852325,
+  "text": "38.0%"
+ },
+ {
+  "key": "opm_6110.HK",
+  "value": 0.0644702591398267,
+  "text": "6.4%"
+ },
+ {
+  "key": "roe_6110.HK",
+  "value": 0.143296683407991,
+  "text": "14.3%"
+ },
+ {
+  "key": "epsg_6110.HK",
+  "value": -0.252839136403345,
+  "text": "(25.3%)"
+ },
+ {
+  "key": "pe_6110.HK",
+  "value": 7.74658216506799,
+  "text": "7.7x"
+ },
+ {
+  "key": "ev_6110.HK",
+  "value": 2.53669261107229,
+  "text": "2.5x"
+ },
+ {
+  "key": "cell:TC:stat_med:H",
+  "value": 0.0490923208058243,
+  "text": "4.9%"
+ },
+ {
+  "key": "cell:TC:stat_med:I",
+  "value": 0.458983410324791,
+  "text": "45.9%"
+ },
+ {
+  "key": "cell:TC:stat_med:J",
+  "value": 0.141952997973551,
+  "text": "14.2%"
+ },
+ {
+  "key": "cell:TC:stat_med:M",
+  "value": 0.139841205593207,
+  "text": "14.0%"
+ },
+ {
+  "key": "cell:TC:stat_med:O",
+  "value": 0.122789287669492,
+  "text": "12.3%"
+ },
+ {
+  "key": "peer_pe",
+  "value": 8.1878302338193,
+  "text": "8.2x"
+ },
+ {
+  "key": "peer_ev",
+  "value": 3.09212582728553,
+  "text": "3.1x"
+ },
+ {
+  "key": "cell:TC:anta_ex:H",
+  "value": 0.1326207889758,
+  "text": "13.3%"
+ },
+ {
+  "key": "cell:TC:anta_ex:I",
+  "value": 0.619977810743091,
+  "text": "62.0%"
+ },
+ {
+  "key": "cell:TC:anta_ex:J",
+  "value": 0.237986013288622,
+  "text": "23.8%"
+ },
+ {
+  "key": "cell:TC:anta_ex:M",
+  "value": 0.213111025715428,
+  "text": "21.3%"
+ },
+ {
+  "key": "cell:TC:anta_ex:O",
+  "value": 0.0161900351391295,
+  "text": "1.6%"
+ },
+ {
+  "key": "anta_pe_exstake",
+  "value": 11.4131260787385,
+  "text": "11.4x"
+ },
+ {
+  "key": "anta_ev_exstake",
+  "value": 4.97910557205156,
+  "text": "5.0x"
+ },
+ {
+  "key": "cell:TC:anta_ex:M",
+  "value": 0.213111025715428,
+  "text": "21.3%"
+ },
+ {
+  "key": "cell:TC:anta_vs_med:P",
+  "value": 0.393913375438266,
+  "text": "39.4%"
+ },
+ {
+  "key": "row:RB:anta_stores:2024",
+  "value": 9919,
+  "text": "9,919"
+ },
+ {
+  "key": "row:RB:anta_stores:2025",
+  "value": 9855,
+  "text": "9,855"
+ },
+ {
+  "key": "row:RB:anta_stores:2026",
+  "value": 9620,
+  "text": "9,620"
+ },
+ {
+  "key": "row:RB:anta_stores:2027",
+  "value": 9550,
+  "text": "9,550"
+ },
+ {
+  "key": "row:RB:anta_stores:2028",
+  "value": 9500,
+  "text": "9,500"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2024",
+  "value": 0.0401181840490799,
+  "text": "4.0%"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2025",
+  "value": 0.0152031650363977,
+  "text": "1.5%"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2026",
+  "value": -0.0191952382116812,
+  "text": "(1.9%)"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2027",
+  "value": 0.01,
+  "text": "1.0%"
+ },
+ {
+  "key": "row:RB:anta_rps_g:2028",
+  "value": 0.02,
+  "text": "2.0%"
+ },
+ {
+  "key": "row:RB:anta_g:2024",
+  "value": 0.106117600475153,
+  "text": "10.6%"
+ },
+ {
+  "key": "row:RB:anta_g:2025",
+  "value": 0.0367519837718513,
+  "text": "3.7%"
+ },
+ {
+  "key": "row:RB:anta_g:2026",
+  "value": 0.0176008517005235,
+  "text": "1.8%"
+ },
+ {
+  "key": "row:RB:anta_g:2027",
+  "value": 0.02064574951783,
+  "text": "2.1%"
+ },
+ {
+  "key": "row:RB:anta_g:2028",
+  "value": 0.0288084885731419,
+  "text": "2.9%"
+ },
+ {
+  "key": "row:RB:fila_stores:2024",
+  "value": 2060,
+  "text": "2,060"
+ },
+ {
+  "key": "row:RB:fila_stores:2025",
+  "value": 2040,
+  "text": "2,040"
+ },
+ {
+  "key": "row:RB:fila_stores:2026",
+  "value": 1950,
+  "text": "1,950"
+ },
+ {
+  "key": "row:RB:fila_stores:2027",
+  "value": 1930,
+  "text": "1,930"
+ },
+ {
+  "key": "row:RB:fila_stores:2028",
+  "value": 1930,
+  "text": "1,930"
+ },
+ {
+  "key": "row:RB:fila_rps_g:2024",
+  "value": 0.0406772509957389,
+  "text": "4.1%"
+ },
+ {
+  "key": "row:RB:fila_rps_g:2025",
+  "value": 0.0514846848761434,
+  "text": "5.1%"
+ },
+ {
+  "key": "row:RB:fila_rps_g:2026",
+  "value": 0.0484047239177012,
+  "text": "4.8%"
+ },
+ {
+  "key": "row:RB:fila_rps_g:2027",
+  "value": 0.04,
+  "text": "4.0%"
+ },
+ {
+  "key": "row:RB:fila_rps_g:2028",
+  "value": 0.04,
+  "text": "4.0%"
+ },
+ {
+  "key": "row:RB:oth_g:2024",
+  "value": 0.537066359579675,
+  "text": "53.7%"
+ },
+ {
+  "key": "row:RB:oth_g:2025",
+  "value": 0.59168383592433,
+  "text": "59.2%"
+ },
+ {
+  "key": "row:RB:oth_g:2026",
+  "value": 0.305707225229466,
+  "text": "30.6%"
+ },
+ {
+  "key": "row:RB:oth_g:2027",
+  "value": 0.168528533061761,
+  "text": "16.9%"
+ },
+ {
+  "key": "row:RB:oth_g:2028",
+  "value": 0.132863782263223,
+  "text": "13.3%"
+ },
+ {
+  "key": "row:RB:group_ecom_share:2024",
+  "value": 0.351,
+  "text": "35.1%"
+ },
+ {
+  "key": "row:RB:group_ecom_share:2025",
+  "value": 0.358,
+  "text": "35.8%"
+ },
+ {
+  "key": "row:RB:group_ecom_share:2026",
+  "value": 0.371264261505505,
+  "text": "37.1%"
+ },
+ {
+  "key": "row:RB:group_ecom_share:2027",
+  "value": 0.376686083219837,
+  "text": "37.7%"
+ },
+ {
+  "key": "row:RB:group_ecom_share:2028",
+  "value": 0.382275900430499,
+  "text": "38.2%"
+ },
+ {
+  "key": "row:IS:gm_anta:2024",
+  "value": 0.545134538512022,
+  "text": "54.5%"
+ },
+ {
+  "key": "row:IS:gm_anta:2025",
+  "value": 0.535794440927663,
+  "text": "53.6%"
+ },
+ {
+  "key": "row:IS:gm_anta:2026",
+  "value": 0.535327845907193,
+  "text": "53.5%"
+ },
+ {
+  "key": "row:IS:gm_anta:2027",
+  "value": 0.525349496005501,
+  "text": "52.5%"
+ },
+ {
+  "key": "row:IS:gm_anta:2028",
+  "value": 0.529485426288858,
+  "text": "52.9%"
+ },
+ {
+  "key": "row:IS:opm_anta:2024",
+  "value": 0.209862180060856,
+  "text": "21.0%"
+ },
+ {
+  "key": "row:IS:opm_anta:2025",
+  "value": 0.207486907981815,
+  "text": "20.7%"
+ },
+ {
+  "key": "row:IS:opm_anta:2026",
+  "value": 0.194966464681881,
+  "text": "19.5%"
+ },
+ {
+  "key": "row:IS:opm_anta:2027",
+  "value": 0.185349496005501,
+  "text": "18.5%"
+ },
+ {
+  "key": "row:IS:opm_anta:2028",
+  "value": 0.192485426288858,
+  "text": "19.2%"
+ },
+ {
+  "key": "row:IS:opm_fila:2024",
+  "value": 0.253060917899797,
+  "text": "25.3%"
+ },
+ {
+  "key": "row:IS:opm_fila:2025",
+  "value": 0.260564122378728,
+  "text": "26.1%"
+ },
+ {
+  "key": "row:IS:opm_fila:2026",
+  "value": 0.261833919409934,
+  "text": "26.2%"
+ },
+ {
+  "key": "row:IS:opm_fila:2027",
+  "value": 0.252943717509399,
+  "text": "25.3%"
+ },
+ {
+  "key": "row:IS:opm_fila:2028",
+  "value": 0.255967838576799,
+  "text": "25.6%"
+ },
+ {
+  "key": "row:IS:opm_oth:2024",
+  "value": 0.285634013860274,
+  "text": "28.6%"
+ },
+ {
+  "key": "row:IS:opm_oth:2025",
+  "value": 0.278653800894328,
+  "text": "27.9%"
+ },
+ {
+  "key": "row:IS:opm_oth:2026",
+  "value": 0.288989626799088,
+  "text": "28.9%"
+ },
+ {
+  "key": "row:IS:opm_oth:2027",
+  "value": 0.273981406110958,
+  "text": "27.4%"
+ },
+ {
+  "key": "row:IS:opm_oth:2028",
+  "value": 0.281584522088583,
+  "text": "28.2%"
+ },
+ {
+  "key": "row:OD:inv_days:2024",
+  "value": 146.577591998209,
+  "text": "147"
+ },
+ {
+  "key": "row:OD:inv_days:2025",
+  "value": 145.497129735936,
+  "text": "145"
+ },
+ {
+  "key": "row:OD:inv_days:2026",
+  "value": 142,
+  "text": "142"
+ },
+ {
+  "key": "row:OD:inv_days:2027",
+  "value": 140,
+  "text": "140"
+ },
+ {
+  "key": "row:OD:inv_days:2028",
+  "value": 140,
+  "text": "140"
+ },
+ {
+  "key": "row:CF:capex:2024",
+  "value": -3460,
+  "text": "(3,460)"
+ },
+ {
+  "key": "row:CF:capex:2025",
+  "value": -2716,
+  "text": "(2,716)"
+ },
+ {
+  "key": "row:CF:capex:2026",
+  "value": -3031.1316,
+  "text": "(3,031)"
+ },
+ {
+  "key": "row:CF:capex:2027",
+  "value": -3199.10178822854,
+  "text": "(3,199)"
+ },
+ {
+  "key": "row:CF:capex:2028",
+  "value": -2907.17106277628,
+  "text": "(2,907)"
+ },
+ {
+  "key": "row:IS:nfi:2025",
+  "value": 1151,
+  "text": "1,151"
+ },
+ {
+  "key": "row:IS:nfi:2027",
+  "value": 410.667430485407,
+  "text": "411"
+ },
+ {
+  "key": "puma_cost_rmb",
+  "value": 11366.65033,
+  "text": "11.4"
+ },
+ {
+  "key": "row:IS:assoc_amer:2027",
+  "value": 2233.8,
+  "text": "2,234"
+ },
+ {
+  "key": "row:IS:assoc_puma:2027",
+  "value": 107,
+  "text": "107"
+ },
+ {
+  "key": "row:IS:nci:2027",
+  "value": -2708.20666290823,
+  "text": "2,708"
+ },
+ {
+  "key": "usdhkd",
+  "value": 7.83769572329984,
+  "text": "7.8377"
+ },
+ {
+  "key": "eurhkd",
+  "value": 8.56730544519748,
+  "text": "8.5673"
+ },
+ {
+  "key": "eps_2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "eps_2028",
+  "value": 5.86671884419839,
+  "text": "5.87"
+ },
+ {
+  "key": "eps_hkd_2027",
+  "value": 6.23419867745847,
+  "text": "6.23"
+ },
+ {
+  "key": "eps_hkd_2028",
+  "value": 6.85524520238185,
+  "text": "6.86"
+ },
+ {
+  "key": "pe_2027",
+  "value": 13.2174164256171,
+  "text": "13.2x"
+ },
+ {
+  "key": "pe_2028",
+  "value": 12.019993095414,
+  "text": "12.0x"
+ },
+ {
+  "key": "run:fx_m5:fx_eff",
+  "value": 1.11007244683337,
+  "text": "1.1101"
+ },
+ {
+  "key": "run:fx_m5:eps_hkd_2027",
+  "value": 5.97185200850158,
+  "text": "5.97"
+ },
+ {
+  "key": "run:fx_m5:pe_2027",
+  "value": 13.798064634337,
+  "text": "13.8x"
+ },
+ {
+  "key": "run:fx_m5:dcf_ps_hkd_now",
+  "value": 119.288516175944,
+  "text": "119.3"
+ },
+ {
+  "key": "run:fx_m5:tp",
+  "value": 89.9,
+  "text": "89.9"
+ },
+ {
+  "key": "run:fx_m3:fx_eff",
+  "value": 1.1334423930825,
+  "text": "1.1334"
+ },
+ {
+  "key": "run:fx_m3:eps_hkd_2027",
+  "value": 6.07679067608434,
+  "text": "6.08"
+ },
+ {
+  "key": "run:fx_m3:pe_2027",
+  "value": 13.5597891045172,
+  "text": "13.6x"
+ },
+ {
+  "key": "run:fx_m3:dcf_ps_hkd_now",
+  "value": 121.623638161466,
+  "text": "121.6"
+ },
+ {
+  "key": "run:fx_m3:tp",
+  "value": 91.1,
+  "text": "91.1"
+ },
+ {
+  "key": "fx_eff",
+  "value": 1.16849731245618,
+  "text": "1.1685"
+ },
+ {
+  "key": "eps_hkd_2027",
+  "value": 6.23419867745847,
+  "text": "6.23"
+ },
+ {
+  "key": "pe_2027",
+  "value": 13.2174164256171,
+  "text": "13.2x"
+ },
+ {
+  "key": "dcf_ps_hkd_now",
+  "value": 125.142104087643,
+  "text": "125.1"
+ },
+ {
+  "key": "tp",
+  "value": 92.8,
+  "text": "92.8"
+ },
+ {
+  "key": "run:fx_p3:fx_eff",
+  "value": 1.20355223182987,
+  "text": "1.2036"
+ },
+ {
+  "key": "run:fx_p3:eps_hkd_2027",
+  "value": 6.39160667883261,
+  "text": "6.39"
+ },
+ {
+  "key": "run:fx_p3:pe_2027",
+  "value": 12.8919071745901,
+  "text": "12.9x"
+ },
+ {
+  "key": "run:fx_p3:dcf_ps_hkd_now",
+  "value": 128.679517841555,
+  "text": "128.7"
+ },
+ {
+  "key": "run:fx_p3:tp",
+  "value": 94.5,
+  "text": "94.5"
+ },
+ {
+  "key": "run:fx_p5:fx_eff",
+  "value": 1.22692217807899,
+  "text": "1.2269"
+ },
+ {
+  "key": "run:fx_p5:eps_hkd_2027",
+  "value": 6.49654534641536,
+  "text": "6.50"
+ },
+ {
+  "key": "run:fx_p5:pe_2027",
+  "value": 12.6836642563368,
+  "text": "12.7x"
+ },
+ {
+  "key": "run:fx_p5:dcf_ps_hkd_now",
+  "value": 131.048324851992,
+  "text": "131.0"
+ },
+ {
+  "key": "run:fx_p5:tp",
+  "value": 95.7,
+  "text": "95.7"
+ },
+ {
+  "key": "run:fx_p5:eps_2027",
+  "value": 5.29499381663073,
+  "text": "5.29"
+ },
+ {
+  "key": "eps_2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "jw_share_26",
+  "value": 0.022611604854108,
+  "text": "2.3%"
+ },
+ {
+  "key": "run:fx_p5:tp",
+  "value": 95.7,
+  "text": "fx tp"
+ },
+ {
+  "key": "cell:OD:selfprod_fw_anta:H",
+  "value": 0.218,
+  "text": "22"
+ },
+ {
+  "key": "cell:OD:selfprod_ap_anta:H",
+  "value": 0.077,
+  "text": "8"
+ },
+ {
+  "key": "basket_C",
+  "value": 0.234865940109537,
+  "text": "23.5%"
+ },
+ {
+  "key": "basket_D",
+  "value": 0.207228450002188,
+  "text": "20.7%"
+ },
+ {
+  "key": "basket_E",
+  "value": 0.185600547560333,
+  "text": "18.6%"
+ },
+ {
+  "key": "run:comm_m20:cogs_2027",
+  "value": -34213.7244269442,
+  "text": "34,214"
+ },
+ {
+  "key": "run:comm_m20:gp_2027",
+  "value": 57189.183808157,
+  "text": "57,189"
+ },
+ {
+  "key": "run:comm_m20:gm_2027",
+  "value": 0.625682321409931,
+  "text": "62.6%"
+ },
+ {
+  "key": "run:comm_m20:op_2027",
+  "value": 21715.8190521399,
+  "text": "21,716"
+ },
+ {
+  "key": "run:comm_m20:attrib_2027",
+  "value": 15271.1212315744,
+  "text": "15,271"
+ },
+ {
+  "key": "run:comm_m20:eps_2027",
+  "value": 5.5120452017955,
+  "text": "5.51"
+ },
+ {
+  "key": "run:comm_m20:tp",
+  "value": 94.4,
+  "text": "94.4"
+ },
+ {
+  "key": "run:comm_m10:cogs_2027",
+  "value": -34608.9016833622,
+  "text": "34,609"
+ },
+ {
+  "key": "run:comm_m10:gp_2027",
+  "value": 56794.0065517389,
+  "text": "56,794"
+ },
+ {
+  "key": "run:comm_m10:gm_2027",
+  "value": 0.621358856609428,
+  "text": "62.1%"
+ },
+ {
+  "key": "run:comm_m10:op_2027",
+  "value": 21320.6417957218,
+  "text": "21,321"
+ },
+ {
+  "key": "run:comm_m10:attrib_2027",
+  "value": 15026.1841336083,
+  "text": "15,026"
+ },
+ {
+  "key": "run:comm_m10:eps_2027",
+  "value": 5.42363621498223,
+  "text": "5.42"
+ },
+ {
+  "key": "run:comm_m10:tp",
+  "value": 93.6,
+  "text": "93.6"
+ },
+ {
+  "key": "cogs_2027",
+  "value": -35004.0789397803,
+  "text": "35,004"
+ },
+ {
+  "key": "gp_2027",
+  "value": 56398.8292953209,
+  "text": "56,399"
+ },
+ {
+  "key": "gm_2027",
+  "value": 0.617035391808925,
+  "text": "61.7%"
+ },
+ {
+  "key": "op_2027",
+  "value": 20925.4645393038,
+  "text": "20,925"
+ },
+ {
+  "key": "attrib_2027",
+  "value": 14781.2470356421,
+  "text": "14,781"
+ },
+ {
+  "key": "eps_2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "tp",
+  "value": 92.8,
+  "text": "92.8"
+ },
+ {
+  "key": "run:comm_p10:cogs_2027",
+  "value": -35399.2561961983,
+  "text": "35,399"
+ },
+ {
+  "key": "run:comm_p10:gp_2027",
+  "value": 56003.6520389029,
+  "text": "56,004"
+ },
+ {
+  "key": "run:comm_p10:gm_2027",
+  "value": 0.612711927008423,
+  "text": "61.3%"
+ },
+ {
+  "key": "run:comm_p10:op_2027",
+  "value": 20530.2872828858,
+  "text": "20,530"
+ },
+ {
+  "key": "run:comm_p10:attrib_2027",
+  "value": 14536.3099376759,
+  "text": "14,536"
+ },
+ {
+  "key": "run:comm_p10:eps_2027",
+  "value": 5.24681824135569,
+  "text": "5.25"
+ },
+ {
+  "key": "run:comm_p10:tp",
+  "value": 92,
+  "text": "92.0"
+ },
+ {
+  "key": "run:comm_p20:cogs_2027",
+  "value": -35794.4334526164,
+  "text": "35,794"
+ },
+ {
+  "key": "run:comm_p20:gp_2027",
+  "value": 55608.4747824848,
+  "text": "55,608"
+ },
+ {
+  "key": "run:comm_p20:gm_2027",
+  "value": 0.60838846220792,
+  "text": "60.8%"
+ },
+ {
+  "key": "run:comm_p20:op_2027",
+  "value": 20135.1100264677,
+  "text": "20,135"
+ },
+ {
+  "key": "run:comm_p20:attrib_2027",
+  "value": 14291.3728397098,
+  "text": "14,291"
+ },
+ {
+  "key": "run:comm_p20:eps_2027",
+  "value": 5.15840925454242,
+  "text": "5.16"
+ },
+ {
+  "key": "run:comm_p20:tp",
+  "value": 91.2,
+  "text": "91.2"
+ },
+ {
+  "key": "comm_impact_2027",
+  "value": 711.696291880527,
+  "text": "712"
+ },
+ {
+  "key": "comm_bp_2027",
+  "value": -77.8636375606281,
+  "text": "(78)"
+ },
+ {
+  "key": "div12",
+  "value": 3.27184205542758,
+  "text": "3.27"
+ },
+ {
+  "key": "target_pe",
+  "value": 9.34823344942125,
+  "text": "9.3x"
+ },
+ {
+  "key": "peer_pe",
+  "value": 8.1878302338193,
+  "text": "8.2x"
+ },
+ {
+  "key": "premium",
+  "value": 0.141722920781746,
+  "text": "14%"
+ },
+ {
+  "key": "val_pe",
+  "value": 69.672411917071,
+  "text": "69.7"
+ },
+ {
+  "key": "w_pe",
+  "value": 0.4,
+  "text": "40%"
+ },
+ {
+  "key": "cell:VS:tri_pe:E",
+  "value": 27.8689647668284,
+  "text": "27.9"
+ },
+ {
+  "key": "target_ev",
+  "value": 3.53035093095311,
+  "text": "3.5x"
+ },
+ {
+  "key": "peer_ev",
+  "value": 3.09212582728553,
+  "text": "3.1x"
+ },
+ {
+  "key": "val_ev",
+  "value": 61.3787830334717,
+  "text": "61.4"
+ },
+ {
+  "key": "w_ev",
+  "value": 0.2,
+  "text": "20%"
+ },
+ {
+  "key": "cell:VS:tri_ev:E",
+  "value": 12.2757566066943,
+  "text": "12.3"
+ },
+ {
+  "key": "wacc",
+  "value": 0.0801989957101485,
+  "text": "8.0%"
+ },
+ {
+  "key": "ke",
+  "value": 0.087707,
+  "text": "8.8%"
+ },
+ {
+  "key": "dcf_tg",
+  "value": 0.02,
+  "text": "2.0%"
+ },
+ {
+  "key": "val_dcf",
+  "value": 131.660412695266,
+  "text": "131.7"
+ },
+ {
+  "key": "w_dcf",
+  "value": 0.4,
+  "text": "40%"
+ },
+ {
+  "key": "cell:VS:tri_dcf:E",
+  "value": 52.6641650781064,
+  "text": "52.7"
+ },
+ {
+  "key": "blended",
+  "value": 92.8088864516291,
+  "text": "92.81"
+ },
+ {
+  "key": "peer_pe",
+  "value": 8.1878302338193,
+  "text": "8.2x"
+ },
+ {
+  "key": "premium",
+  "value": 0.141722920781746,
+  "text": "14.2%"
+ },
+ {
+  "key": "target_pe",
+  "value": 9.34823344942125,
+  "text": "9.3x"
+ },
+ {
+  "key": "anta_pe_exstake",
+  "value": 11.4131260787385,
+  "text": "11.4x"
+ },
+ {
+  "key": "wacc",
+  "value": 0.0801989957101485,
+  "text": "8.0%"
+ },
+ {
+  "key": "dcf_rf",
+  "value": 0.01591,
+  "text": "1.59%"
+ },
+ {
+  "key": "dcf_beta",
+  "value": 1.105,
+  "text": "1.10"
+ },
+ {
+  "key": "dcf_erp",
+  "value": 0.0514,
+  "text": "5.14%"
+ },
+ {
+  "key": "dcf_offshore",
+  "value": 0.015,
+  "text": "1.5%"
+ },
+ {
+  "key": "ke",
+  "value": 0.087707,
+  "text": "8.77%"
+ },
+ {
+  "key": "dcf_kd",
+  "value": 0.023,
+  "text": "2.3%"
+ },
+ {
+  "key": "dcf_dv",
+  "value": 0.106561509713038,
+  "text": "10.7%"
+ },
+ {
+  "key": "dcf_tg",
+  "value": 0.02,
+  "text": "2.0%"
+ },
+ {
+  "key": "dcf_tv_share",
+  "value": 0.759486917707237,
+  "text": "76%"
+ },
+ {
+  "key": "dcf_exit_mult",
+  "value": 10.338566906257,
+  "text": "10.3x"
+ },
+ {
+  "key": "nci_pct",
+  "value": 0.182283914146634,
+  "text": "18.2%"
+ },
+ {
+  "key": "run:bear:revenue_2027",
+  "value": 82907.5160047252,
+  "text": "82,908"
+ },
+ {
+  "key": "revenue_2027",
+  "value": 91402.9082351012,
+  "text": "91,403"
+ },
+ {
+  "key": "run:bull:revenue_2027",
+  "value": 97637.8216028453,
+  "text": "97,638"
+ },
+ {
+  "key": "run:bear:rev_g_2027",
+  "value": -0.0173100607692379,
+  "text": "(1.7%)"
+ },
+ {
+  "key": "rev_g_2027",
+  "value": 0.055415010100037,
+  "text": "5.5%"
+ },
+ {
+  "key": "run:bull:rev_g_2027",
+  "value": 0.103086820799247,
+  "text": "10.3%"
+ },
+ {
+  "key": "run:bear:opm_2027",
+  "value": 0.186983643548178,
+  "text": "18.7%"
+ },
+ {
+  "key": "opm_2027",
+  "value": 0.228936528862742,
+  "text": "22.9%"
+ },
+ {
+  "key": "run:bull:opm_2027",
+  "value": 0.248250448127811,
+  "text": "24.8%"
+ },
+ {
+  "key": "run:bear:eps_2027",
+  "value": 3.97123187764367,
+  "text": "3.97"
+ },
+ {
+  "key": "eps_2027",
+  "value": 5.33522722816896,
+  "text": "5.34"
+ },
+ {
+  "key": "run:bull:eps_2027",
+  "value": 6.2167460749368,
+  "text": "6.22"
+ },
+ {
+  "key": "run:bear:val_pe",
+  "value": 52.6181621715102,
+  "text": "52.6"
+ },
+ {
+  "key": "val_pe",
+  "value": 69.672411917071,
+  "text": "69.7"
+ },
+ {
+  "key": "run:bull:val_pe",
+  "value": 81.1126409690639,
+  "text": "81.1"
+ },
+ {
+  "key": "run:bear:val_dcf",
+  "value": 91.7524682523207,
+  "text": "91.8"
+ },
+ {
+  "key": "val_dcf",
+  "value": 131.660412695266,
+  "text": "131.7"
+ },
+ {
+  "key": "run:bull:val_dcf",
+  "value": 162.45135599323,
+  "text": "162.5"
+ },
+ {
+  "key": "run:bear:tp",
+  "value": 69.5,
+  "text": "69.5"
+ },
+ {
+  "key": "tp",
+  "value": 92.8,
+  "text": "92.8"
+ },
+ {
+  "key": "run:bull:tp",
+  "value": 109.9,
+  "text": "109.9"
+ },
+ {
+  "key": "run:bear:tsr",
+  "value": -0.126016475709556,
+  "text": "(12.6%)"
+ },
+ {
+  "key": "tsr",
+  "value": 0.165920413294024,
+  "text": "16.6%"
+ },
+ {
+  "key": "run:bull:tsr",
+  "value": 0.379972680559905,
+  "text": "38.0%"
+ },
+ {
+  "key": "run:bear:rating",
+  "value": "SELL",
+  "text": "SELL"
+ },
+ {
+  "key": "rating",
+  "value": "BUY",
+  "text": "BUY"
+ },
+ {
+  "key": "run:bull:rating",
+  "value": "BUY",
+  "text": "BUY"
+ },
+ {
+  "key": "run:bear:rating",
+  "value": "SELL",
+  "text": "SELL"
+ },
+ {
+  "key": "run:bear:tp",
+  "value": 69.5,
+  "text": "69.5"
+ },
+ {
+  "key": "run:bull:rating",
+  "value": "BUY",
+  "text": "BUY"
+ },
+ {
+  "key": "run:bull:tp",
+  "value": 109.9,
+  "text": "109.9"
+ },
+ {
+  "key": "pw_tp",
+  "value": 91.25,
+  "text": "91.25"
+ }
+]

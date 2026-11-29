@@ -1,0 +1,9 @@
+# Python 3.12+ (developed on 3.15). LibreOffice is also required to recalculate the workbook
+# and to convert the note to PDF (https://www.libreoffice.org/).
+pandas==3.1.1
+openpyxl==3.1.5
+matplotlib==3.11.2
+python-docx==1.2.0
+pdfplumber==0.11.11
+yfinance==1.8.0
+pytest==9.2.0

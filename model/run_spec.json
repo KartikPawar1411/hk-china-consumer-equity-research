@@ -1,0 +1,4348 @@
+{
+ "workbook": "model/consumer_equity_model.xlsx",
+ "inputs": {
+  "scenario": "'Assumptions'!$K$2",
+  "fx_shock": "'FX Analysis'!$C$14",
+  "comm_shock": "'Commodity Analysis'!$C$34",
+  "offshore": "'DCF'!$C$27",
+  "tg": "'DCF'!$C$34",
+  "hold_disc": "'Valuation Summary'!$C$19",
+  "target_pe": "'Trading Comparables'!$C$35",
+  "target_ev": "'Trading Comparables'!$C$36"
+ },
+ "outputs": {
+  "eps_hkd_2027": "'FX Analysis'!$D$27",
+  "eps_hkd_2028": "'FX Analysis'!$E$27",
+  "pe_2027": "'FX Analysis'!$D$30",
+  "pe_2028": "'FX Analysis'!$E$30",
+  "fx_eff": "'FX Analysis'!$C$15",
+  "comm_impact_2027": "'Commodity Analysis'!$J$49",
+  "comm_bp_2027": "'Commodity Analysis'!$J$54",
+  "target_pe": "'Trading Comparables'!$C$35",
+  "target_ev": "'Trading Comparables'!$C$36",
+  "premium": "'Trading Comparables'!$C$34",
+  "peer_pe": "'Trading Comparables'!$P$20",
+  "peer_ev": "'Trading Comparables'!$Q$20",
+  "anta_pe_exstake": "'Trading Comparables'!$P$26",
+  "anta_pe_head": "'Trading Comparables'!$P$25",
+  "anta_ev_exstake": "'Trading Comparables'!$Q$26",
+  "pe_2331.HK": "'Trading Comparables'!$P$14",
+  "ev_2331.HK": "'Trading Comparables'!$Q$14",
+  "roe_2331.HK": "'Trading Comparables'!$M$14",
+  "gm_2331.HK": "'Trading Comparables'!$I$14",
+  "opm_2331.HK": "'Trading Comparables'!$J$14",
+  "revg_2331.HK": "'Trading Comparables'!$H$14",
+  "epsg_2331.HK": "'Trading Comparables'!$O$14",
+  "fwdroe_2331.HK": "'Trading Comparables'!$R$14",
+  "pe_1368.HK": "'Trading Comparables'!$P$15",
+  "ev_1368.HK": "'Trading Comparables'!$Q$15",
+  "roe_1368.HK": "'Trading Comparables'!$M$15",
+  "gm_1368.HK": "'Trading Comparables'!$I$15",
+  "opm_1368.HK": "'Trading Comparables'!$J$15",
+  "revg_1368.HK": "'Trading Comparables'!$H$15",
+  "epsg_1368.HK": "'Trading Comparables'!$O$15",
+  "fwdroe_1368.HK": "'Trading Comparables'!$R$15",
+  "pe_1361.HK": "'Trading Comparables'!$P$16",
+  "ev_1361.HK": "'Trading Comparables'!$Q$16",
+  "roe_1361.HK": "'Trading Comparables'!$M$16",
+  "gm_1361.HK": "'Trading Comparables'!$I$16",
+  "opm_1361.HK": "'Trading Comparables'!$J$16",
+  "revg_1361.HK": "'Trading Comparables'!$H$16",
+  "epsg_1361.HK": "'Trading Comparables'!$O$16",
+  "fwdroe_1361.HK": "'Trading Comparables'!$R$16",
+  "pe_3998.HK": "'Trading Comparables'!$P$17",
+  "ev_3998.HK": "'Trading Comparables'!$Q$17",
+  "roe_3998.HK": "'Trading Comparables'!$M$17",
+  "gm_3998.HK": "'Trading Comparables'!$I$17",
+  "opm_3998.HK": "'Trading Comparables'!$J$17",
+  "revg_3998.HK": "'Trading Comparables'!$H$17",
+  "epsg_3998.HK": "'Trading Comparables'!$O$17",
+  "fwdroe_3998.HK": "'Trading Comparables'!$R$17",
+  "pe_6110.HK": "'Trading Comparables'!$P$18",
+  "ev_6110.HK": "'Trading Comparables'!$Q$18",
+  "roe_6110.HK": "'Trading Comparables'!$M$18",
+  "gm_6110.HK": "'Trading Comparables'!$I$18",
+  "opm_6110.HK": "'Trading Comparables'!$J$18",
+  "revg_6110.HK": "'Trading Comparables'!$H$18",
+  "epsg_6110.HK": "'Trading Comparables'!$O$18",
+  "fwdroe_6110.HK": "'Trading Comparables'!$R$18",
+  "ke": "'DCF'!$C$28",
+  "wacc": "'DCF'!$C$33",
+  "dcf_ev": "'DCF'!$C$39",
+  "dcf_tv_share": "'DCF'!$C$40",
+  "dcf_exit_mult": "'DCF'!$C$41",
+  "dcf_ps_hkd_now": "'DCF'!$C$49",
+  "dcf_ps_hkd_12m": "'DCF'!$C$50",
+  "val_pe": "'Valuation Summary'!$C$58",
+  "val_ev": "'Valuation Summary'!$C$59",
+  "val_dcf": "'Valuation Summary'!$C$60",
+  "blended": "'Valuation Summary'!$E$61",
+  "tp": "'Valuation Summary'!$C$63",
+  "upside": "'Valuation Summary'!$C$64",
+  "div_yield": "'Valuation Summary'!$C$65",
+  "tsr": "'Valuation Summary'!$C$66",
+  "rating": "'Valuation Summary'!$C$69",
+  "price": "'Valuation Summary'!$C$5",
+  "impl_core_pe": "'Valuation Summary'!$C$72",
+  "stakes_ps": "'Valuation Summary'!$C$73",
+  "cash_ps": "'Valuation Summary'!$C$74",
+  "nci_pct": "'Valuation Summary'!$C$27",
+  "div12": "'Valuation Summary'!$C$29",
+  "stakes_mkt_rmb": "'Valuation Summary'!$C$18",
+  "stakes_net_rmb": "'Valuation Summary'!$C$20",
+  "net_cash_26": "'Valuation Summary'!$C$24",
+  "puma_cost_rmb": "'Valuation Summary'!$C$23",
+  "mcap_hkd": "'Valuation Summary'!$C$9",
+  "shares_out": "'Valuation Summary'!$C$8",
+  "pe_now": "'Valuation Summary'!$C$40",
+  "ev_now": "'Valuation Summary'!$C$51",
+  "pe_v12": "'Valuation Summary'!$C$41",
+  "ev_v12": "'Valuation Summary'!$C$52",
+  "dcf_v12": "'Valuation Summary'!$C$55",
+  "pe_core": "'Valuation Summary'!$C$38",
+  "pe_stk": "'Valuation Summary'!$C$39",
+  "ev_cev": "'Valuation Summary'!$C$45",
+  "w_pe": "'Valuation Summary'!$B$58",
+  "w_ev": "'Valuation Summary'!$B$59",
+  "w_dcf": "'Valuation Summary'!$B$60",
+  "pw_tp": "'Bull Base Bear'!$F$37",
+  "pw_up": "'Bull Base Bear'!$F$43",
+  "errors": "'Checks'!$C$48",
+  "revenue_2024": "'Income Statement'!$G$9",
+  "rev_g_2024": "'Income Statement'!$G$10",
+  "gm_2024": "'Income Statement'!$G$23",
+  "opm_2024": "'Income Statement'!$G$45",
+  "op_2024": "'Income Statement'!$G$42",
+  "attrib_2024": "'Income Statement'!$G$67",
+  "adj_attrib_2024": "'Income Statement'!$G$69",
+  "eps_2024": "'Income Statement'!$G$80",
+  "eps_adj_2024": "'Income Statement'!$G$83",
+  "cogs_2024": "'Income Statement'!$G$22",
+  "gp_2024": "'Income Statement'!$G$21",
+  "ebitda_2024": "'Income Statement'!$G$50",
+  "dps_hkd_2024": "'Income Statement'!$G$91",
+  "eps_ex_assoc_2024": "'Income Statement'!$G$85",
+  "core_npat_2024": "'Income Statement'!$G$72",
+  "nfi_2024": "'Income Statement'!$G$56",
+  "assoc_amer_2024": "'Income Statement'!$G$58",
+  "assoc_puma_2024": "'Income Statement'!$G$59",
+  "nci_2024": "'Income Statement'!$G$66",
+  "tax_2024": "'Income Statement'!$G$63",
+  "pbt_2024": "'Income Statement'!$G$61",
+  "eps_dil_2024": "'Income Statement'!$G$82",
+  "rev_anta_2024": "'Income Statement'!$G$6",
+  "rev_fila_2024": "'Income Statement'!$G$7",
+  "rev_oth_2024": "'Income Statement'!$G$8",
+  "gm_anta_2024": "'Income Statement'!$G$24",
+  "gm_fila_2024": "'Income Statement'!$G$25",
+  "gm_oth_2024": "'Income Statement'!$G$26",
+  "opm_anta_2024": "'Income Statement'!$G$46",
+  "opm_fila_2024": "'Income Statement'!$G$47",
+  "opm_oth_2024": "'Income Statement'!$G$48",
+  "net_cash_2024": "'Cash Flow'!$G$30",
+  "fcf_2024": "'Cash Flow'!$G$20",
+  "capex_2024": "'Cash Flow'!$G$18",
+  "ocf_2024": "'Cash Flow'!$G$16",
+  "rb_anta_stores_2024": "'Revenue Build'!$G$6",
+  "rb_fila_stores_2024": "'Revenue Build'!$G$21",
+  "rb_anta_rps_2024": "'Revenue Build'!$G$9",
+  "rb_fila_rps_2024": "'Revenue Build'!$G$24",
+  "rb_anta_ecom_2024": "'Revenue Build'!$G$16",
+  "rb_anta_dr_2024": "'Revenue Build'!$G$12",
+  "rb_anta_fw_2024": "'Revenue Build'!$G$13",
+  "rb_jw_rev_2024": "'Revenue Build'!$G$29",
+  "rb_oth_exjw_2024": "'Revenue Build'!$G$30",
+  "rb_group_ecom_share_2024": "'Revenue Build'!$G$49",
+  "rb_geo_intl_share_2024": "'Revenue Build'!$G$56",
+  "fcff_2024": "'DCF'!$G$18",
+  "inv_days_2024": "'Working Capital'!$G$16",
+  "revenue_2025": "'Income Statement'!$H$9",
+  "rev_g_2025": "'Income Statement'!$H$10",
+  "gm_2025": "'Income Statement'!$H$23",
+  "opm_2025": "'Income Statement'!$H$45",
+  "op_2025": "'Income Statement'!$H$42",
+  "attrib_2025": "'Income Statement'!$H$67",
+  "adj_attrib_2025": "'Income Statement'!$H$69",
+  "eps_2025": "'Income Statement'!$H$80",
+  "eps_adj_2025": "'Income Statement'!$H$83",
+  "cogs_2025": "'Income Statement'!$H$22",
+  "gp_2025": "'Income Statement'!$H$21",
+  "ebitda_2025": "'Income Statement'!$H$50",
+  "dps_hkd_2025": "'Income Statement'!$H$91",
+  "eps_ex_assoc_2025": "'Income Statement'!$H$85",
+  "core_npat_2025": "'Income Statement'!$H$72",
+  "nfi_2025": "'Income Statement'!$H$56",
+  "assoc_amer_2025": "'Income Statement'!$H$58",
+  "assoc_puma_2025": "'Income Statement'!$H$59",
+  "nci_2025": "'Income Statement'!$H$66",
+  "tax_2025": "'Income Statement'!$H$63",
+  "pbt_2025": "'Income Statement'!$H$61",
+  "eps_dil_2025": "'Income Statement'!$H$82",
+  "rev_anta_2025": "'Income Statement'!$H$6",
+  "rev_fila_2025": "'Income Statement'!$H$7",
+  "rev_oth_2025": "'Income Statement'!$H$8",
+  "gm_anta_2025": "'Income Statement'!$H$24",
+  "gm_fila_2025": "'Income Statement'!$H$25",
+  "gm_oth_2025": "'Income Statement'!$H$26",
+  "opm_anta_2025": "'Income Statement'!$H$46",
+  "opm_fila_2025": "'Income Statement'!$H$47",
+  "opm_oth_2025": "'Income Statement'!$H$48",
+  "net_cash_2025": "'Cash Flow'!$H$30",
+  "fcf_2025": "'Cash Flow'!$H$20",
+  "capex_2025": "'Cash Flow'!$H$18",
+  "ocf_2025": "'Cash Flow'!$H$16",
+  "rb_anta_stores_2025": "'Revenue Build'!$H$6",
+  "rb_fila_stores_2025": "'Revenue Build'!$H$21",
+  "rb_anta_rps_2025": "'Revenue Build'!$H$9",
+  "rb_fila_rps_2025": "'Revenue Build'!$H$24",
+  "rb_anta_ecom_2025": "'Revenue Build'!$H$16",
+  "rb_anta_dr_2025": "'Revenue Build'!$H$12",
+  "rb_anta_fw_2025": "'Revenue Build'!$H$13",
+  "rb_jw_rev_2025": "'Revenue Build'!$H$29",
+  "rb_oth_exjw_2025": "'Revenue Build'!$H$30",
+  "rb_group_ecom_share_2025": "'Revenue Build'!$H$49",
+  "rb_geo_intl_share_2025": "'Revenue Build'!$H$56",
+  "fcff_2025": "'DCF'!$H$18",
+  "inv_days_2025": "'Working Capital'!$H$16",
+  "revenue_2026": "'Income Statement'!$I$9",
+  "rev_g_2026": "'Income Statement'!$I$10",
+  "gm_2026": "'Income Statement'!$I$23",
+  "opm_2026": "'Income Statement'!$I$45",
+  "op_2026": "'Income Statement'!$I$42",
+  "attrib_2026": "'Income Statement'!$I$67",
+  "adj_attrib_2026": "'Income Statement'!$I$69",
+  "eps_2026": "'Income Statement'!$I$80",
+  "eps_adj_2026": "'Income Statement'!$I$83",
+  "cogs_2026": "'Income Statement'!$I$22",
+  "gp_2026": "'Income Statement'!$I$21",
+  "ebitda_2026": "'Income Statement'!$I$50",
+  "dps_hkd_2026": "'Income Statement'!$I$91",
+  "eps_ex_assoc_2026": "'Income Statement'!$I$85",
+  "core_npat_2026": "'Income Statement'!$I$72",
+  "nfi_2026": "'Income Statement'!$I$56",
+  "assoc_amer_2026": "'Income Statement'!$I$58",
+  "assoc_puma_2026": "'Income Statement'!$I$59",
+  "nci_2026": "'Income Statement'!$I$66",
+  "tax_2026": "'Income Statement'!$I$63",
+  "pbt_2026": "'Income Statement'!$I$61",
+  "eps_dil_2026": "'Income Statement'!$I$82",
+  "rev_anta_2026": "'Income Statement'!$I$6",
+  "rev_fila_2026": "'Income Statement'!$I$7",
+  "rev_oth_2026": "'Income Statement'!$I$8",
+  "gm_anta_2026": "'Income Statement'!$I$24",
+  "gm_fila_2026": "'Income Statement'!$I$25",
+  "gm_oth_2026": "'Income Statement'!$I$26",
+  "opm_anta_2026": "'Income Statement'!$I$46",
+  "opm_fila_2026": "'Income Statement'!$I$47",
+  "opm_oth_2026": "'Income Statement'!$I$48",
+  "net_cash_2026": "'Cash Flow'!$I$30",
+  "fcf_2026": "'Cash Flow'!$I$20",
+  "capex_2026": "'Cash Flow'!$I$18",
+  "ocf_2026": "'Cash Flow'!$I$16",
+  "rb_anta_stores_2026": "'Revenue Build'!$I$6",
+  "rb_fila_stores_2026": "'Revenue Build'!$I$21",
+  "rb_anta_rps_2026": "'Revenue Build'!$I$9",
+  "rb_fila_rps_2026": "'Revenue Build'!$I$24",
+  "rb_anta_ecom_2026": "'Revenue Build'!$I$16",
+  "rb_anta_dr_2026": "'Revenue Build'!$I$12",
+  "rb_anta_fw_2026": "'Revenue Build'!$I$13",
+  "rb_jw_rev_2026": "'Revenue Build'!$I$29",
+  "rb_oth_exjw_2026": "'Revenue Build'!$I$30",
+  "rb_group_ecom_share_2026": "'Revenue Build'!$I$49",
+  "rb_geo_intl_share_2026": "'Revenue Build'!$I$56",
+  "fcff_2026": "'DCF'!$I$18",
+  "inv_days_2026": "'Working Capital'!$I$16",
+  "revenue_2027": "'Income Statement'!$J$9",
+  "rev_g_2027": "'Income Statement'!$J$10",
+  "gm_2027": "'Income Statement'!$J$23",
+  "opm_2027": "'Income Statement'!$J$45",
+  "op_2027": "'Income Statement'!$J$42",
+  "attrib_2027": "'Income Statement'!$J$67",
+  "adj_attrib_2027": "'Income Statement'!$J$69",
+  "eps_2027": "'Income Statement'!$J$80",
+  "eps_adj_2027": "'Income Statement'!$J$83",
+  "cogs_2027": "'Income Statement'!$J$22",
+  "gp_2027": "'Income Statement'!$J$21",
+  "ebitda_2027": "'Income Statement'!$J$50",
+  "dps_hkd_2027": "'Income Statement'!$J$91",
+  "eps_ex_assoc_2027": "'Income Statement'!$J$85",
+  "core_npat_2027": "'Income Statement'!$J$72",
+  "nfi_2027": "'Income Statement'!$J$56",
+  "assoc_amer_2027": "'Income Statement'!$J$58",
+  "assoc_puma_2027": "'Income Statement'!$J$59",
+  "nci_2027": "'Income Statement'!$J$66",
+  "tax_2027": "'Income Statement'!$J$63",
+  "pbt_2027": "'Income Statement'!$J$61",
+  "eps_dil_2027": "'Income Statement'!$J$82",
+  "rev_anta_2027": "'Income Statement'!$J$6",
+  "rev_fila_2027": "'Income Statement'!$J$7",
+  "rev_oth_2027": "'Income Statement'!$J$8",
+  "gm_anta_2027": "'Income Statement'!$J$24",
+  "gm_fila_2027": "'Income Statement'!$J$25",
+  "gm_oth_2027": "'Income Statement'!$J$26",
+  "opm_anta_2027": "'Income Statement'!$J$46",
+  "opm_fila_2027": "'Income Statement'!$J$47",
+  "opm_oth_2027": "'Income Statement'!$J$48",
+  "net_cash_2027": "'Cash Flow'!$J$30",
+  "fcf_2027": "'Cash Flow'!$J$20",
+  "capex_2027": "'Cash Flow'!$J$18",
+  "ocf_2027": "'Cash Flow'!$J$16",
+  "rb_anta_stores_2027": "'Revenue Build'!$J$6",
+  "rb_fila_stores_2027": "'Revenue Build'!$J$21",
+  "rb_anta_rps_2027": "'Revenue Build'!$J$9",
+  "rb_fila_rps_2027": "'Revenue Build'!$J$24",
+  "rb_anta_ecom_2027": "'Revenue Build'!$J$16",
+  "rb_anta_dr_2027": "'Revenue Build'!$J$12",
+  "rb_anta_fw_2027": "'Revenue Build'!$J$13",
+  "rb_jw_rev_2027": "'Revenue Build'!$J$29",
+  "rb_oth_exjw_2027": "'Revenue Build'!$J$30",
+  "rb_group_ecom_share_2027": "'Revenue Build'!$J$49",
+  "rb_geo_intl_share_2027": "'Revenue Build'!$J$56",
+  "fcff_2027": "'DCF'!$J$18",
+  "inv_days_2027": "'Working Capital'!$J$16",
+  "revenue_2028": "'Income Statement'!$K$9",
+  "rev_g_2028": "'Income Statement'!$K$10",
+  "gm_2028": "'Income Statement'!$K$23",
+  "opm_2028": "'Income Statement'!$K$45",
+  "op_2028": "'Income Statement'!$K$42",
+  "attrib_2028": "'Income Statement'!$K$67",
+  "adj_attrib_2028": "'Income Statement'!$K$69",
+  "eps_2028": "'Income Statement'!$K$80",
+  "eps_adj_2028": "'Income Statement'!$K$83",
+  "cogs_2028": "'Income Statement'!$K$22",
+  "gp_2028": "'Income Statement'!$K$21",
+  "ebitda_2028": "'Income Statement'!$K$50",
+  "dps_hkd_2028": "'Income Statement'!$K$91",
+  "eps_ex_assoc_2028": "'Income Statement'!$K$85",
+  "core_npat_2028": "'Income Statement'!$K$72",
+  "nfi_2028": "'Income Statement'!$K$56",
+  "assoc_amer_2028": "'Income Statement'!$K$58",
+  "assoc_puma_2028": "'Income Statement'!$K$59",
+  "nci_2028": "'Income Statement'!$K$66",
+  "tax_2028": "'Income Statement'!$K$63",
+  "pbt_2028": "'Income Statement'!$K$61",
+  "eps_dil_2028": "'Income Statement'!$K$82",
+  "rev_anta_2028": "'Income Statement'!$K$6",
+  "rev_fila_2028": "'Income Statement'!$K$7",
+  "rev_oth_2028": "'Income Statement'!$K$8",
+  "gm_anta_2028": "'Income Statement'!$K$24",
+  "gm_fila_2028": "'Income Statement'!$K$25",
+  "gm_oth_2028": "'Income Statement'!$K$26",
+  "opm_anta_2028": "'Income Statement'!$K$46",
+  "opm_fila_2028": "'Income Statement'!$K$47",
+  "opm_oth_2028": "'Income Statement'!$K$48",
+  "net_cash_2028": "'Cash Flow'!$K$30",
+  "fcf_2028": "'Cash Flow'!$K$20",
+  "capex_2028": "'Cash Flow'!$K$18",
+  "ocf_2028": "'Cash Flow'!$K$16",
+  "rb_anta_stores_2028": "'Revenue Build'!$K$6",
+  "rb_fila_stores_2028": "'Revenue Build'!$K$21",
+  "rb_anta_rps_2028": "'Revenue Build'!$K$9",
+  "rb_fila_rps_2028": "'Revenue Build'!$K$24",
+  "rb_anta_ecom_2028": "'Revenue Build'!$K$16",
+  "rb_anta_dr_2028": "'Revenue Build'!$K$12",
+  "rb_anta_fw_2028": "'Revenue Build'!$K$13",
+  "rb_jw_rev_2028": "'Revenue Build'!$K$29",
+  "rb_oth_exjw_2028": "'Revenue Build'!$K$30",
+  "rb_group_ecom_share_2028": "'Revenue Build'!$K$49",
+  "rb_geo_intl_share_2028": "'Revenue Build'!$K$56",
+  "fcff_2028": "'DCF'!$K$18",
+  "inv_days_2028": "'Working Capital'!$K$16",
+  "revenue_2029": "'Income Statement'!$L$9",
+  "rev_g_2029": "'Income Statement'!$L$10",
+  "gm_2029": "'Income Statement'!$L$23",
+  "opm_2029": "'Income Statement'!$L$45",
+  "op_2029": "'Income Statement'!$L$42",
+  "attrib_2029": "'Income Statement'!$L$67",
+  "adj_attrib_2029": "'Income Statement'!$L$69",
+  "eps_2029": "'Income Statement'!$L$80",
+  "eps_adj_2029": "'Income Statement'!$L$83",
+  "cogs_2029": "'Income Statement'!$L$22",
+  "gp_2029": "'Income Statement'!$L$21",
+  "ebitda_2029": "'Income Statement'!$L$50",
+  "dps_hkd_2029": "'Income Statement'!$L$91",
+  "eps_ex_assoc_2029": "'Income Statement'!$L$85",
+  "core_npat_2029": "'Income Statement'!$L$72",
+  "nfi_2029": "'Income Statement'!$L$56",
+  "assoc_amer_2029": "'Income Statement'!$L$58",
+  "assoc_puma_2029": "'Income Statement'!$L$59",
+  "nci_2029": "'Income Statement'!$L$66",
+  "tax_2029": "'Income Statement'!$L$63",
+  "pbt_2029": "'Income Statement'!$L$61",
+  "eps_dil_2029": "'Income Statement'!$L$82",
+  "rev_anta_2029": "'Income Statement'!$L$6",
+  "rev_fila_2029": "'Income Statement'!$L$7",
+  "rev_oth_2029": "'Income Statement'!$L$8",
+  "gm_anta_2029": "'Income Statement'!$L$24",
+  "gm_fila_2029": "'Income Statement'!$L$25",
+  "gm_oth_2029": "'Income Statement'!$L$26",
+  "opm_anta_2029": "'Income Statement'!$L$46",
+  "opm_fila_2029": "'Income Statement'!$L$47",
+  "opm_oth_2029": "'Income Statement'!$L$48",
+  "net_cash_2029": "'Cash Flow'!$L$30",
+  "fcf_2029": "'Cash Flow'!$L$20",
+  "capex_2029": "'Cash Flow'!$L$18",
+  "ocf_2029": "'Cash Flow'!$L$16",
+  "rb_anta_stores_2029": "'Revenue Build'!$L$6",
+  "rb_fila_stores_2029": "'Revenue Build'!$L$21",
+  "rb_anta_rps_2029": "'Revenue Build'!$L$9",
+  "rb_fila_rps_2029": "'Revenue Build'!$L$24",
+  "rb_anta_ecom_2029": "'Revenue Build'!$L$16",
+  "rb_anta_dr_2029": "'Revenue Build'!$L$12",
+  "rb_anta_fw_2029": "'Revenue Build'!$L$13",
+  "rb_jw_rev_2029": "'Revenue Build'!$L$29",
+  "rb_oth_exjw_2029": "'Revenue Build'!$L$30",
+  "rb_group_ecom_share_2029": "'Revenue Build'!$L$49",
+  "rb_geo_intl_share_2029": "'Revenue Build'!$L$56",
+  "fcff_2029": "'DCF'!$L$18",
+  "inv_days_2029": "'Working Capital'!$L$16",
+  "revenue_2030": "'Income Statement'!$M$9",
+  "rev_g_2030": "'Income Statement'!$M$10",
+  "gm_2030": "'Income Statement'!$M$23",
+  "opm_2030": "'Income Statement'!$M$45",
+  "op_2030": "'Income Statement'!$M$42",
+  "attrib_2030": "'Income Statement'!$M$67",
+  "adj_attrib_2030": "'Income Statement'!$M$69",
+  "eps_2030": "'Income Statement'!$M$80",
+  "eps_adj_2030": "'Income Statement'!$M$83",
+  "cogs_2030": "'Income Statement'!$M$22",
+  "gp_2030": "'Income Statement'!$M$21",
+  "ebitda_2030": "'Income Statement'!$M$50",
+  "dps_hkd_2030": "'Income Statement'!$M$91",
+  "eps_ex_assoc_2030": "'Income Statement'!$M$85",
+  "core_npat_2030": "'Income Statement'!$M$72",
+  "nfi_2030": "'Income Statement'!$M$56",
+  "assoc_amer_2030": "'Income Statement'!$M$58",
+  "assoc_puma_2030": "'Income Statement'!$M$59",
+  "nci_2030": "'Income Statement'!$M$66",
+  "tax_2030": "'Income Statement'!$M$63",
+  "pbt_2030": "'Income Statement'!$M$61",
+  "eps_dil_2030": "'Income Statement'!$M$82",
+  "rev_anta_2030": "'Income Statement'!$M$6",
+  "rev_fila_2030": "'Income Statement'!$M$7",
+  "rev_oth_2030": "'Income Statement'!$M$8",
+  "gm_anta_2030": "'Income Statement'!$M$24",
+  "gm_fila_2030": "'Income Statement'!$M$25",
+  "gm_oth_2030": "'Income Statement'!$M$26",
+  "opm_anta_2030": "'Income Statement'!$M$46",
+  "opm_fila_2030": "'Income Statement'!$M$47",
+  "opm_oth_2030": "'Income Statement'!$M$48",
+  "net_cash_2030": "'Cash Flow'!$M$30",
+  "fcf_2030": "'Cash Flow'!$M$20",
+  "capex_2030": "'Cash Flow'!$M$18",
+  "ocf_2030": "'Cash Flow'!$M$16",
+  "rb_anta_stores_2030": "'Revenue Build'!$M$6",
+  "rb_fila_stores_2030": "'Revenue Build'!$M$21",
+  "rb_anta_rps_2030": "'Revenue Build'!$M$9",
+  "rb_fila_rps_2030": "'Revenue Build'!$M$24",
+  "rb_anta_ecom_2030": "'Revenue Build'!$M$16",
+  "rb_anta_dr_2030": "'Revenue Build'!$M$12",
+  "rb_anta_fw_2030": "'Revenue Build'!$M$13",
+  "rb_jw_rev_2030": "'Revenue Build'!$M$29",
+  "rb_oth_exjw_2030": "'Revenue Build'!$M$30",
+  "rb_group_ecom_share_2030": "'Revenue Build'!$M$49",
+  "rb_geo_intl_share_2030": "'Revenue Build'!$M$56",
+  "fcff_2030": "'DCF'!$M$18",
+  "inv_days_2030": "'Working Capital'!$M$16",
+  "revenue_2031": "'Income Statement'!$N$9",
+  "rev_g_2031": "'Income Statement'!$N$10",
+  "gm_2031": "'Income Statement'!$N$23",
+  "opm_2031": "'Income Statement'!$N$45",
+  "op_2031": "'Income Statement'!$N$42",
+  "attrib_2031": "'Income Statement'!$N$67",
+  "adj_attrib_2031": "'Income Statement'!$N$69",
+  "eps_2031": "'Income Statement'!$N$80",
+  "eps_adj_2031": "'Income Statement'!$N$83",
+  "cogs_2031": "'Income Statement'!$N$22",
+  "gp_2031": "'Income Statement'!$N$21",
+  "ebitda_2031": "'Income Statement'!$N$50",
+  "dps_hkd_2031": "'Income Statement'!$N$91",
+  "eps_ex_assoc_2031": "'Income Statement'!$N$85",
+  "core_npat_2031": "'Income Statement'!$N$72",
+  "nfi_2031": "'Income Statement'!$N$56",
+  "assoc_amer_2031": "'Income Statement'!$N$58",
+  "assoc_puma_2031": "'Income Statement'!$N$59",
+  "nci_2031": "'Income Statement'!$N$66",
+  "tax_2031": "'Income Statement'!$N$63",
+  "pbt_2031": "'Income Statement'!$N$61",
+  "eps_dil_2031": "'Income Statement'!$N$82",
+  "rev_anta_2031": "'Income Statement'!$N$6",
+  "rev_fila_2031": "'Income Statement'!$N$7",
+  "rev_oth_2031": "'Income Statement'!$N$8",
+  "gm_anta_2031": "'Income Statement'!$N$24",
+  "gm_fila_2031": "'Income Statement'!$N$25",
+  "gm_oth_2031": "'Income Statement'!$N$26",
+  "opm_anta_2031": "'Income Statement'!$N$46",
+  "opm_fila_2031": "'Income Statement'!$N$47",
+  "opm_oth_2031": "'Income Statement'!$N$48",
+  "net_cash_2031": "'Cash Flow'!$N$30",
+  "fcf_2031": "'Cash Flow'!$N$20",
+  "capex_2031": "'Cash Flow'!$N$18",
+  "ocf_2031": "'Cash Flow'!$N$16",
+  "rb_anta_stores_2031": "'Revenue Build'!$N$6",
+  "rb_fila_stores_2031": "'Revenue Build'!$N$21",
+  "rb_anta_rps_2031": "'Revenue Build'!$N$9",
+  "rb_fila_rps_2031": "'Revenue Build'!$N$24",
+  "rb_anta_ecom_2031": "'Revenue Build'!$N$16",
+  "rb_anta_dr_2031": "'Revenue Build'!$N$12",
+  "rb_anta_fw_2031": "'Revenue Build'!$N$13",
+  "rb_jw_rev_2031": "'Revenue Build'!$N$29",
+  "rb_oth_exjw_2031": "'Revenue Build'!$N$30",
+  "rb_group_ecom_share_2031": "'Revenue Build'!$N$49",
+  "rb_geo_intl_share_2031": "'Revenue Build'!$N$56",
+  "fcff_2031": "'DCF'!$N$18",
+  "inv_days_2031": "'Working Capital'!$N$16",
+  "dcf_sum_pv": "'DCF'!$C$36",
+  "dcf_pv_tv": "'DCF'!$C$38",
+  "dcf_eq": "'DCF'!$C$46",
+  "dcf_ps_rmb": "'DCF'!$C$47",
+  "dcf_rf": "'DCF'!$C$24",
+  "dcf_beta": "'DCF'!$C$25",
+  "dcf_erp": "'DCF'!$C$26",
+  "dcf_offshore": "'DCF'!$C$27",
+  "dcf_tg": "'DCF'!$C$34",
+  "dcf_dv": "'DCF'!$C$32",
+  "dcf_kd": "'DCF'!$C$29",
+  "dcf_nci_val": "'DCF'!$C$42",
+  "fx_base": "'FX Analysis'!$C$11",
+  "usdhkd": "'FX Analysis'!$C$16",
+  "eurhkd": "'FX Analysis'!$C$17",
+  "cfets_hkdcny": "'FX Analysis'!$C$6",
+  "yahoo_cnyhkd": "'FX Analysis'!$C$9",
+  "jw_share_26": "'FX Analysis'!$C$54",
+  "assoc_share_27": "'FX Analysis'!$C$55",
+  "cons_ratio": "'Macro Bridge'!$C$19",
+  "cons_ratio_py": "'Macro Bridge'!$C$20",
+  "drop_through": "'Macro Bridge'!$C$6",
+  "chg_cotton": "'Commodity Analysis'!$E$12",
+  "yoy_cotton": "'Commodity Analysis'!$H$12",
+  "px26_cotton": "'Commodity Analysis'!$C$12",
+  "px27_cotton": "'Commodity Analysis'!$D$12",
+  "chg_poly": "'Commodity Analysis'!$E$13",
+  "yoy_poly": "'Commodity Analysis'!$H$13",
+  "px26_poly": "'Commodity Analysis'!$C$13",
+  "px27_poly": "'Commodity Analysis'!$D$13",
+  "chg_nr": "'Commodity Analysis'!$E$14",
+  "yoy_nr": "'Commodity Analysis'!$H$14",
+  "px26_nr": "'Commodity Analysis'!$C$14",
+  "px27_nr": "'Commodity Analysis'!$D$14",
+  "chg_br": "'Commodity Analysis'!$E$15",
+  "yoy_br": "'Commodity Analysis'!$H$15",
+  "px26_br": "'Commodity Analysis'!$C$15",
+  "px27_br": "'Commodity Analysis'!$D$15",
+  "chg_lldpe": "'Commodity Analysis'!$E$16",
+  "yoy_lldpe": "'Commodity Analysis'!$H$16",
+  "px26_lldpe": "'Commodity Analysis'!$C$16",
+  "px27_lldpe": "'Commodity Analysis'!$D$16",
+  "basket_C": "'Commodity Analysis'!$C$26",
+  "basket_D": "'Commodity Analysis'!$D$26",
+  "basket_E": "'Commodity Analysis'!$E$26",
+  "comm_eps_2027": "'Commodity Analysis'!$J$55",
+  "comm_net_2027": "'Commodity Analysis'!$J$49",
+  "comm_eps_2028": "'Commodity Analysis'!$K$55",
+  "comm_net_2028": "'Commodity Analysis'!$K$49",
+  "grid_center": "'Sensitivities'!$D$19"
+ },
+ "tables": [
+  {
+   "sheet": "FX Analysis",
+   "cell": "C41",
+   "run": "fx_p5",
+   "out": "fx_eff"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "D41",
+   "run": "fx_p5",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "E41",
+   "run": "fx_p5",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "F41",
+   "run": "fx_p5",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "G41",
+   "run": "fx_p5",
+   "out": "dcf_ps_hkd_now"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "H41",
+   "run": "fx_p5",
+   "out": "tp"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "C42",
+   "run": "fx_p3",
+   "out": "fx_eff"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "D42",
+   "run": "fx_p3",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "E42",
+   "run": "fx_p3",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "F42",
+   "run": "fx_p3",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "G42",
+   "run": "fx_p3",
+   "out": "dcf_ps_hkd_now"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "H42",
+   "run": "fx_p3",
+   "out": "tp"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "C43",
+   "run": "base",
+   "out": "fx_eff"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "D43",
+   "run": "base",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "E43",
+   "run": "base",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "F43",
+   "run": "base",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "G43",
+   "run": "base",
+   "out": "dcf_ps_hkd_now"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "H43",
+   "run": "base",
+   "out": "tp"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "C44",
+   "run": "fx_m3",
+   "out": "fx_eff"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "D44",
+   "run": "fx_m3",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "E44",
+   "run": "fx_m3",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "F44",
+   "run": "fx_m3",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "G44",
+   "run": "fx_m3",
+   "out": "dcf_ps_hkd_now"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "H44",
+   "run": "fx_m3",
+   "out": "tp"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "C45",
+   "run": "fx_m5",
+   "out": "fx_eff"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "D45",
+   "run": "fx_m5",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "E45",
+   "run": "fx_m5",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "F45",
+   "run": "fx_m5",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "G45",
+   "run": "fx_m5",
+   "out": "dcf_ps_hkd_now"
+  },
+  {
+   "sheet": "FX Analysis",
+   "cell": "H45",
+   "run": "fx_m5",
+   "out": "tp"
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "C59",
+   "run": "comm_m20",
+   "out": "cogs_2027",
+   "sign": -1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "D59",
+   "run": "comm_m20",
+   "out": "gp_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "E59",
+   "run": "comm_m20",
+   "out": "gm_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "F59",
+   "run": "comm_m20",
+   "out": "op_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "G59",
+   "run": "comm_m20",
+   "out": "attrib_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "H59",
+   "run": "comm_m20",
+   "out": "eps_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "I59",
+   "run": "comm_m20",
+   "out": "tp",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "C60",
+   "run": "comm_m10",
+   "out": "cogs_2027",
+   "sign": -1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "D60",
+   "run": "comm_m10",
+   "out": "gp_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "E60",
+   "run": "comm_m10",
+   "out": "gm_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "F60",
+   "run": "comm_m10",
+   "out": "op_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "G60",
+   "run": "comm_m10",
+   "out": "attrib_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "H60",
+   "run": "comm_m10",
+   "out": "eps_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "I60",
+   "run": "comm_m10",
+   "out": "tp",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "C61",
+   "run": "base",
+   "out": "cogs_2027",
+   "sign": -1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "D61",
+   "run": "base",
+   "out": "gp_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "E61",
+   "run": "base",
+   "out": "gm_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "F61",
+   "run": "base",
+   "out": "op_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "G61",
+   "run": "base",
+   "out": "attrib_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "H61",
+   "run": "base",
+   "out": "eps_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "I61",
+   "run": "base",
+   "out": "tp",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "C62",
+   "run": "comm_p10",
+   "out": "cogs_2027",
+   "sign": -1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "D62",
+   "run": "comm_p10",
+   "out": "gp_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "E62",
+   "run": "comm_p10",
+   "out": "gm_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "F62",
+   "run": "comm_p10",
+   "out": "op_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "G62",
+   "run": "comm_p10",
+   "out": "attrib_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "H62",
+   "run": "comm_p10",
+   "out": "eps_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "I62",
+   "run": "comm_p10",
+   "out": "tp",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "C63",
+   "run": "comm_p20",
+   "out": "cogs_2027",
+   "sign": -1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "D63",
+   "run": "comm_p20",
+   "out": "gp_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "E63",
+   "run": "comm_p20",
+   "out": "gm_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "F63",
+   "run": "comm_p20",
+   "out": "op_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "G63",
+   "run": "comm_p20",
+   "out": "attrib_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "H63",
+   "run": "comm_p20",
+   "out": "eps_2027",
+   "sign": 1
+  },
+  {
+   "sheet": "Commodity Analysis",
+   "cell": "I63",
+   "run": "comm_p20",
+   "out": "tp",
+   "sign": 1
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C21",
+   "run": "bear",
+   "out": "revenue_2026"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D21",
+   "run": "base",
+   "out": "revenue_2026"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E21",
+   "run": "bull",
+   "out": "revenue_2026"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C22",
+   "run": "bear",
+   "out": "revenue_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D22",
+   "run": "base",
+   "out": "revenue_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E22",
+   "run": "bull",
+   "out": "revenue_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C23",
+   "run": "bear",
+   "out": "revenue_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D23",
+   "run": "base",
+   "out": "revenue_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E23",
+   "run": "bull",
+   "out": "revenue_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C24",
+   "run": "bear",
+   "out": "rev_g_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D24",
+   "run": "base",
+   "out": "rev_g_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E24",
+   "run": "bull",
+   "out": "rev_g_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C25",
+   "run": "bear",
+   "out": "rev_g_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D25",
+   "run": "base",
+   "out": "rev_g_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E25",
+   "run": "bull",
+   "out": "rev_g_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C26",
+   "run": "bear",
+   "out": "gm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D26",
+   "run": "base",
+   "out": "gm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E26",
+   "run": "bull",
+   "out": "gm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C27",
+   "run": "bear",
+   "out": "opm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D27",
+   "run": "base",
+   "out": "opm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E27",
+   "run": "bull",
+   "out": "opm_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C28",
+   "run": "bear",
+   "out": "adj_attrib_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D28",
+   "run": "base",
+   "out": "adj_attrib_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E28",
+   "run": "bull",
+   "out": "adj_attrib_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C29",
+   "run": "bear",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D29",
+   "run": "base",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E29",
+   "run": "bull",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C30",
+   "run": "bear",
+   "out": "eps_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D30",
+   "run": "base",
+   "out": "eps_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E30",
+   "run": "bull",
+   "out": "eps_2028"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C31",
+   "run": "bear",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D31",
+   "run": "base",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E31",
+   "run": "bull",
+   "out": "eps_hkd_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C32",
+   "run": "bear",
+   "out": "target_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D32",
+   "run": "base",
+   "out": "target_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E32",
+   "run": "bull",
+   "out": "target_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C33",
+   "run": "bear",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D33",
+   "run": "base",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E33",
+   "run": "bull",
+   "out": "pe_2027"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C34",
+   "run": "bear",
+   "out": "val_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D34",
+   "run": "base",
+   "out": "val_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E34",
+   "run": "bull",
+   "out": "val_pe"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C35",
+   "run": "bear",
+   "out": "val_ev"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D35",
+   "run": "base",
+   "out": "val_ev"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E35",
+   "run": "bull",
+   "out": "val_ev"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C36",
+   "run": "bear",
+   "out": "val_dcf"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D36",
+   "run": "base",
+   "out": "val_dcf"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E36",
+   "run": "bull",
+   "out": "val_dcf"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C37",
+   "run": "bear",
+   "out": "tp"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D37",
+   "run": "base",
+   "out": "tp"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E37",
+   "run": "bull",
+   "out": "tp"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C38",
+   "run": "bear",
+   "out": "upside"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D38",
+   "run": "base",
+   "out": "upside"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E38",
+   "run": "bull",
+   "out": "upside"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C39",
+   "run": "bear",
+   "out": "tsr"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D39",
+   "run": "base",
+   "out": "tsr"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E39",
+   "run": "bull",
+   "out": "tsr"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "C40",
+   "run": "bear",
+   "out": "rating"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "D40",
+   "run": "base",
+   "out": "rating"
+  },
+  {
+   "sheet": "Bull Base Bear",
+   "cell": "E40",
+   "run": "bull",
+   "out": "rating"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B6",
+   "run": "flex_anta_prod_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C6",
+   "run": "flex_anta_prod_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D6",
+   "run": "flex_anta_prod_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E6",
+   "run": "flex_anta_prod_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B7",
+   "run": "flex_fila_prod_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C7",
+   "run": "flex_fila_prod_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D7",
+   "run": "flex_fila_prod_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E7",
+   "run": "flex_fila_prod_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B8",
+   "run": "flex_oth_g_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C8",
+   "run": "flex_oth_g_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D8",
+   "run": "flex_oth_g_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E8",
+   "run": "flex_oth_g_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B9",
+   "run": "flex_opm_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C9",
+   "run": "flex_opm_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D9",
+   "run": "flex_opm_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E9",
+   "run": "flex_opm_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B10",
+   "run": "flex_gm_anta_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C10",
+   "run": "flex_gm_anta_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D10",
+   "run": "flex_gm_anta_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E10",
+   "run": "flex_gm_anta_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B11",
+   "run": "flex_offshore_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C11",
+   "run": "flex_offshore_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D11",
+   "run": "flex_offshore_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E11",
+   "run": "flex_offshore_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B12",
+   "run": "flex_tg_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C12",
+   "run": "flex_tg_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D12",
+   "run": "flex_tg_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E12",
+   "run": "flex_tg_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B13",
+   "run": "flex_hold_disc_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C13",
+   "run": "flex_hold_disc_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D13",
+   "run": "flex_hold_disc_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E13",
+   "run": "flex_hold_disc_hi",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "B14",
+   "run": "flex_premium_lo",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "C14",
+   "run": "flex_premium_hi",
+   "out": "eps_2027"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "D14",
+   "run": "flex_premium_lo",
+   "out": "tp"
+  },
+  {
+   "sheet": "Sensitivities",
+   "cell": "E14",
+   "run": "flex_premium_hi",
+   "out": "tp"
+  }
+ ],
+ "runs": {
+  "base": {},
+  "fx_p5": {
+   "fx_shock": 0.05
+  },
+  "fx_p3": {
+   "fx_shock": 0.03
+  },
+  "fx_m3": {
+   "fx_shock": -0.03
+  },
+  "fx_m5": {
+   "fx_shock": -0.05
+  },
+  "comm_m20": {
+   "comm_shock": -0.2
+  },
+  "comm_m10": {
+   "comm_shock": -0.1
+  },
+  "comm_p10": {
+   "comm_shock": 0.1
+  },
+  "comm_p20": {
+   "comm_shock": 0.2
+  },
+  "bear": {
+   "scenario": 1
+  },
+  "bull": {
+   "scenario": 3
+  },
+  "flex_anta_prod_lo": {
+   "cells": {
+    "'Assumptions'!J24": -0.01,
+    "'Assumptions'!K24": 0.0,
+    "'Assumptions'!L24": 0.0,
+    "'Assumptions'!M24": 0.0,
+    "'Assumptions'!N24": 0.0
+   }
+  },
+  "flex_anta_prod_hi": {
+   "cells": {
+    "'Assumptions'!J24": 0.03,
+    "'Assumptions'!K24": 0.04,
+    "'Assumptions'!L24": 0.04,
+    "'Assumptions'!M24": 0.04,
+    "'Assumptions'!N24": 0.04
+   }
+  },
+  "flex_fila_prod_lo": {
+   "cells": {
+    "'Assumptions'!J38": 0.02,
+    "'Assumptions'!K38": 0.02,
+    "'Assumptions'!L38": 0.01,
+    "'Assumptions'!M38": 0.01,
+    "'Assumptions'!N38": 0.01
+   }
+  },
+  "flex_fila_prod_hi": {
+   "cells": {
+    "'Assumptions'!J38": 0.06,
+    "'Assumptions'!K38": 0.06,
+    "'Assumptions'!L38": 0.05,
+    "'Assumptions'!M38": 0.05,
+    "'Assumptions'!N38": 0.05
+   }
+  },
+  "flex_oth_g_lo": {
+   "cells": {
+    "'Assumptions'!J46": 0.13,
+    "'Assumptions'!K46": 0.09,
+    "'Assumptions'!L46": 0.06,
+    "'Assumptions'!M46": 0.04,
+    "'Assumptions'!N46": 0.02
+   }
+  },
+  "flex_oth_g_hi": {
+   "cells": {
+    "'Assumptions'!J46": 0.23,
+    "'Assumptions'!K46": 0.19,
+    "'Assumptions'!L46": 0.16,
+    "'Assumptions'!M46": 0.14,
+    "'Assumptions'!N46": 0.12
+   }
+  },
+  "flex_opm_lo": {
+   "cells": {
+    "'Assumptions'!J70": 0.185,
+    "'Assumptions'!K70": 0.188,
+    "'Assumptions'!L70": 0.19,
+    "'Assumptions'!M70": 0.19,
+    "'Assumptions'!N70": 0.19,
+    "'Assumptions'!J74": 0.25,
+    "'Assumptions'!K74": 0.25,
+    "'Assumptions'!L74": 0.25,
+    "'Assumptions'!M74": 0.25,
+    "'Assumptions'!N74": 0.25,
+    "'Assumptions'!J78": 0.27,
+    "'Assumptions'!K78": 0.275,
+    "'Assumptions'!L78": 0.28,
+    "'Assumptions'!M78": 0.28,
+    "'Assumptions'!N78": 0.28
+   }
+  },
+  "flex_opm_hi": {
+   "cells": {
+    "'Assumptions'!J70": 0.205,
+    "'Assumptions'!K70": 0.208,
+    "'Assumptions'!L70": 0.21,
+    "'Assumptions'!M70": 0.21,
+    "'Assumptions'!N70": 0.21,
+    "'Assumptions'!J74": 0.27,
+    "'Assumptions'!K74": 0.27,
+    "'Assumptions'!L74": 0.27,
+    "'Assumptions'!M74": 0.27,
+    "'Assumptions'!N74": 0.27,
+    "'Assumptions'!J78": 0.29,
+    "'Assumptions'!K78": 0.295,
+    "'Assumptions'!L78": 0.3,
+    "'Assumptions'!M78": 0.3,
+    "'Assumptions'!N78": 0.3
+   }
+  },
+  "flex_gm_anta_lo": {
+   "cells": {
+    "'Assumptions'!J58": 0.525,
+    "'Assumptions'!K58": 0.525,
+    "'Assumptions'!L58": 0.527,
+    "'Assumptions'!M58": 0.528,
+    "'Assumptions'!N58": 0.53,
+    "'Assumptions'!J70": 0.185,
+    "'Assumptions'!K70": 0.188,
+    "'Assumptions'!L70": 0.19,
+    "'Assumptions'!M70": 0.19,
+    "'Assumptions'!N70": 0.19
+   }
+  },
+  "flex_gm_anta_hi": {
+   "cells": {
+    "'Assumptions'!J58": 0.545,
+    "'Assumptions'!K58": 0.545,
+    "'Assumptions'!L58": 0.547,
+    "'Assumptions'!M58": 0.548,
+    "'Assumptions'!N58": 0.55,
+    "'Assumptions'!J70": 0.205,
+    "'Assumptions'!K70": 0.208,
+    "'Assumptions'!L70": 0.21,
+    "'Assumptions'!M70": 0.21,
+    "'Assumptions'!N70": 0.21
+   }
+  },
+  "flex_offshore_lo": {
+   "scalar": {
+    "offshore": -0.01
+   }
+  },
+  "flex_offshore_hi": {
+   "scalar": {
+    "offshore": 0.01
+   }
+  },
+  "flex_tg_lo": {
+   "scalar": {
+    "tg": -0.005
+   }
+  },
+  "flex_tg_hi": {
+   "scalar": {
+    "tg": 0.005
+   }
+  },
+  "flex_hold_disc_lo": {
+   "scalar": {
+    "hold_disc": -0.1
+   }
+  },
+  "flex_hold_disc_hi": {
+   "scalar": {
+    "hold_disc": 0.1
+   }
+  },
+  "flex_premium_lo": {
+   "mult_shift": -1.0
+  },
+  "flex_premium_hi": {
+   "mult_shift": 1.0
+  }
+ },
+ "rows": {
+  "HF:revenue": [
+   "Historical Financials",
+   6
+  ],
+  "HF:cogs": [
+   "Historical Financials",
+   7
+  ],
+  "HF:gross_profit": [
+   "Historical Financials",
+   8
+  ],
+  "HF:other_net_income": [
+   "Historical Financials",
+   9
+  ],
+  "HF:selling_dist": [
+   "Historical Financials",
+   10
+  ],
+  "HF:admin": [
+   "Historical Financials",
+   11
+  ],
+  "HF:operating_profit": [
+   "Historical Financials",
+   12
+  ],
+  "HF:net_finance_income": [
+   "Historical Financials",
+   13
+  ],
+  "HF:assoc_jv": [
+   "Historical Financials",
+   14
+  ],
+  "HF:one_off_gains": [
+   "Historical Financials",
+   15
+  ],
+  "HF:pbt": [
+   "Historical Financials",
+   16
+  ],
+  "HF:tax": [
+   "Historical Financials",
+   17
+  ],
+  "HF:profit": [
+   "Historical Financials",
+   18
+  ],
+  "HF:nci_profit": [
+   "Historical Financials",
+   19
+  ],
+  "HF:attrib_profit": [
+   "Historical Financials",
+   20
+  ],
+  "HF:eps_basic": [
+   "Historical Financials",
+   21
+  ],
+  "HF:eps_diluted": [
+   "Historical Financials",
+   22
+  ],
+  "HF:dps_total": [
+   "Historical Financials",
+   23
+  ],
+  "HF:rd_ratio": [
+   "Historical Financials",
+   24
+  ],
+  "HF:rev_anta": [
+   "Historical Financials",
+   26
+  ],
+  "HF:rev_fila": [
+   "Historical Financials",
+   27
+  ],
+  "HF:rev_other": [
+   "Historical Financials",
+   28
+  ],
+  "HF:gp_anta": [
+   "Historical Financials",
+   29
+  ],
+  "HF:gp_fila": [
+   "Historical Financials",
+   30
+  ],
+  "HF:gp_other": [
+   "Historical Financials",
+   31
+  ],
+  "HF:res_anta": [
+   "Historical Financials",
+   32
+  ],
+  "HF:res_fila": [
+   "Historical Financials",
+   33
+  ],
+  "HF:res_other": [
+   "Historical Financials",
+   34
+  ],
+  "HF:res_hq": [
+   "Historical Financials",
+   35
+  ],
+  "HF:anta_dtc_old": [
+   "Historical Financials",
+   37
+  ],
+  "HF:anta_ecom": [
+   "Historical Financials",
+   38
+  ],
+  "HF:anta_wholesale_old": [
+   "Historical Financials",
+   39
+  ],
+  "HF:anta_direct_retail": [
+   "Historical Financials",
+   40
+  ],
+  "HF:anta_franchise": [
+   "Historical Financials",
+   41
+  ],
+  "HF:anta_fw": [
+   "Historical Financials",
+   42
+  ],
+  "HF:group_ecom_share": [
+   "Historical Financials",
+   44
+  ],
+  "HF:rev_footwear": [
+   "Historical Financials",
+   46
+  ],
+  "HF:rev_apparel": [
+   "Historical Financials",
+   47
+  ],
+  "HF:rev_accessories": [
+   "Historical Financials",
+   48
+  ],
+  "HF:gp_footwear": [
+   "Historical Financials",
+   49
+  ],
+  "HF:gp_apparel": [
+   "Historical Financials",
+   50
+  ],
+  "HF:gp_accessories": [
+   "Historical Financials",
+   51
+  ],
+  "HF:jw_revenue": [
+   "Historical Financials",
+   53
+  ],
+  "HF:jw_profit": [
+   "Historical Financials",
+   54
+  ],
+  "HF:proforma_revenue": [
+   "Historical Financials",
+   55
+  ],
+  "HF:cash": [
+   "Historical Financials",
+   57
+  ],
+  "HF:fixed_deposits": [
+   "Historical Financials",
+   58
+  ],
+  "HF:pledged_deposits": [
+   "Historical Financials",
+   59
+  ],
+  "HF:borrowings": [
+   "Historical Financials",
+   60
+  ],
+  "HF:lease_liabilities": [
+   "Historical Financials",
+   61
+  ],
+  "HF:inventories": [
+   "Historical Financials",
+   62
+  ],
+  "HF:trade_receivables": [
+   "Historical Financials",
+   63
+  ],
+  "HF:trade_payables": [
+   "Historical Financials",
+   64
+  ],
+  "HF:other_current_assets": [
+   "Historical Financials",
+   65
+  ],
+  "HF:other_current_liabilities": [
+   "Historical Financials",
+   66
+  ],
+  "HF:investments_associates": [
+   "Historical Financials",
+   67
+  ],
+  "HF:other_investments": [
+   "Historical Financials",
+   68
+  ],
+  "HF:nci_equity": [
+   "Historical Financials",
+   69
+  ],
+  "HF:equity_attrib": [
+   "Historical Financials",
+   70
+  ],
+  "HF:total_assets": [
+   "Historical Financials",
+   71
+  ],
+  "HF:ocf": [
+   "Historical Financials",
+   73
+  ],
+  "HF:capex": [
+   "Historical Financials",
+   74
+  ],
+  "HF:lease_payments": [
+   "Historical Financials",
+   75
+  ],
+  "HF:dep_ppe": [
+   "Historical Financials",
+   76
+  ],
+  "HF:dep_rou": [
+   "Historical Financials",
+   77
+  ],
+  "HF:amortisation": [
+   "Historical Financials",
+   78
+  ],
+  "HF:dividends_paid": [
+   "Historical Financials",
+   79
+  ],
+  "HF:nci_dividends_paid": [
+   "Historical Financials",
+   80
+  ],
+  "HF:interest_expense": [
+   "Historical Financials",
+   81
+  ],
+  "HF:lease_interest_1h": [
+   "Historical Financials",
+   82
+  ],
+  "HF:stores_anta": [
+   "Historical Financials",
+   84
+  ],
+  "HF:stores_anta_kids": [
+   "Historical Financials",
+   85
+  ],
+  "HF:stores_fila": [
+   "Historical Financials",
+   86
+  ],
+  "HF:stores_descente": [
+   "Historical Financials",
+   87
+  ],
+  "HF:stores_kolon": [
+   "Historical Financials",
+   88
+  ],
+  "HF:stores_maia": [
+   "Historical Financials",
+   89
+  ],
+  "HF:selfprod_fw_anta": [
+   "Historical Financials",
+   91
+  ],
+  "HF:selfprod_ap_anta": [
+   "Historical Financials",
+   92
+  ],
+  "HF:selfprod_fw_fila": [
+   "Historical Financials",
+   93
+  ],
+  "HF:selfprod_ap_fila": [
+   "Historical Financials",
+   94
+  ],
+  "HF:raw_materials_inventory": [
+   "Historical Financials",
+   95
+  ],
+  "HF:shares_weighted_basic": [
+   "Historical Financials",
+   97
+  ],
+  "HF:shares_issued": [
+   "Historical Financials",
+   98
+  ],
+  "HF:cb_conversion_shares": [
+   "Historical Financials",
+   99
+  ],
+  "HF:shares_diluted": [
+   "Historical Financials",
+   100
+  ],
+  "HF:cb_interest_addback": [
+   "Historical Financials",
+   101
+  ],
+  "HF:net_cash_reported": [
+   "Historical Financials",
+   102
+  ],
+  "AS:anta_dr_g_2h": [
+   "Assumptions",
+   6
+  ],
+  "AS:anta_dr_g_2h__bear": [
+   "Assumptions",
+   7
+  ],
+  "AS:anta_dr_g_2h__base": [
+   "Assumptions",
+   8
+  ],
+  "AS:anta_dr_g_2h__bull": [
+   "Assumptions",
+   9
+  ],
+  "AS:anta_fw_g_2h": [
+   "Assumptions",
+   10
+  ],
+  "AS:anta_fw_g_2h__bear": [
+   "Assumptions",
+   11
+  ],
+  "AS:anta_fw_g_2h__base": [
+   "Assumptions",
+   12
+  ],
+  "AS:anta_fw_g_2h__bull": [
+   "Assumptions",
+   13
+  ],
+  "AS:anta_ec_g": [
+   "Assumptions",
+   14
+  ],
+  "AS:anta_ec_g__bear": [
+   "Assumptions",
+   15
+  ],
+  "AS:anta_ec_g__base": [
+   "Assumptions",
+   16
+  ],
+  "AS:anta_ec_g__bull": [
+   "Assumptions",
+   17
+  ],
+  "AS:anta_stores": [
+   "Assumptions",
+   18
+  ],
+  "AS:anta_stores__bear": [
+   "Assumptions",
+   19
+  ],
+  "AS:anta_stores__base": [
+   "Assumptions",
+   20
+  ],
+  "AS:anta_stores__bull": [
+   "Assumptions",
+   21
+  ],
+  "AS:anta_prod_g": [
+   "Assumptions",
+   22
+  ],
+  "AS:anta_prod_g__bear": [
+   "Assumptions",
+   23
+  ],
+  "AS:anta_prod_g__base": [
+   "Assumptions",
+   24
+  ],
+  "AS:anta_prod_g__bull": [
+   "Assumptions",
+   25
+  ],
+  "AS:anta_dr_share": [
+   "Assumptions",
+   26
+  ],
+  "AS:fila_stores": [
+   "Assumptions",
+   28
+  ],
+  "AS:fila_stores__bear": [
+   "Assumptions",
+   29
+  ],
+  "AS:fila_stores__base": [
+   "Assumptions",
+   30
+  ],
+  "AS:fila_stores__bull": [
+   "Assumptions",
+   31
+  ],
+  "AS:fila_g_2h": [
+   "Assumptions",
+   32
+  ],
+  "AS:fila_g_2h__bear": [
+   "Assumptions",
+   33
+  ],
+  "AS:fila_g_2h__base": [
+   "Assumptions",
+   34
+  ],
+  "AS:fila_g_2h__bull": [
+   "Assumptions",
+   35
+  ],
+  "AS:fila_prod_g": [
+   "Assumptions",
+   36
+  ],
+  "AS:fila_prod_g__bear": [
+   "Assumptions",
+   37
+  ],
+  "AS:fila_prod_g__base": [
+   "Assumptions",
+   38
+  ],
+  "AS:fila_prod_g__bull": [
+   "Assumptions",
+   39
+  ],
+  "AS:oth_g_2h": [
+   "Assumptions",
+   40
+  ],
+  "AS:oth_g_2h__bear": [
+   "Assumptions",
+   41
+  ],
+  "AS:oth_g_2h__base": [
+   "Assumptions",
+   42
+  ],
+  "AS:oth_g_2h__bull": [
+   "Assumptions",
+   43
+  ],
+  "AS:oth_org_g": [
+   "Assumptions",
+   44
+  ],
+  "AS:oth_org_g__bear": [
+   "Assumptions",
+   45
+  ],
+  "AS:oth_org_g__base": [
+   "Assumptions",
+   46
+  ],
+  "AS:oth_org_g__bull": [
+   "Assumptions",
+   47
+  ],
+  "AS:jw_g": [
+   "Assumptions",
+   48
+  ],
+  "AS:jw_g__bear": [
+   "Assumptions",
+   49
+  ],
+  "AS:jw_g__base": [
+   "Assumptions",
+   50
+  ],
+  "AS:jw_g__bull": [
+   "Assumptions",
+   51
+  ],
+  "AS:nonanta_ecom_share": [
+   "Assumptions",
+   52
+  ],
+  "AS:mix_fw": [
+   "Assumptions",
+   53
+  ],
+  "AS:mix_ap": [
+   "Assumptions",
+   54
+  ],
+  "AS:gm_anta": [
+   "Assumptions",
+   56
+  ],
+  "AS:gm_anta__bear": [
+   "Assumptions",
+   57
+  ],
+  "AS:gm_anta__base": [
+   "Assumptions",
+   58
+  ],
+  "AS:gm_anta__bull": [
+   "Assumptions",
+   59
+  ],
+  "AS:gm_fila": [
+   "Assumptions",
+   60
+  ],
+  "AS:gm_fila__bear": [
+   "Assumptions",
+   61
+  ],
+  "AS:gm_fila__base": [
+   "Assumptions",
+   62
+  ],
+  "AS:gm_fila__bull": [
+   "Assumptions",
+   63
+  ],
+  "AS:gm_oth": [
+   "Assumptions",
+   64
+  ],
+  "AS:gm_oth__bear": [
+   "Assumptions",
+   65
+  ],
+  "AS:gm_oth__base": [
+   "Assumptions",
+   66
+  ],
+  "AS:gm_oth__bull": [
+   "Assumptions",
+   67
+  ],
+  "AS:opm_anta": [
+   "Assumptions",
+   68
+  ],
+  "AS:opm_anta__bear": [
+   "Assumptions",
+   69
+  ],
+  "AS:opm_anta__base": [
+   "Assumptions",
+   70
+  ],
+  "AS:opm_anta__bull": [
+   "Assumptions",
+   71
+  ],
+  "AS:opm_fila": [
+   "Assumptions",
+   72
+  ],
+  "AS:opm_fila__bear": [
+   "Assumptions",
+   73
+  ],
+  "AS:opm_fila__base": [
+   "Assumptions",
+   74
+  ],
+  "AS:opm_fila__bull": [
+   "Assumptions",
+   75
+  ],
+  "AS:opm_oth": [
+   "Assumptions",
+   76
+  ],
+  "AS:opm_oth__bear": [
+   "Assumptions",
+   77
+  ],
+  "AS:opm_oth__base": [
+   "Assumptions",
+   78
+  ],
+  "AS:opm_oth__bull": [
+   "Assumptions",
+   79
+  ],
+  "AS:hq_cost": [
+   "Assumptions",
+   80
+  ],
+  "AS:hq_cost__bear": [
+   "Assumptions",
+   81
+  ],
+  "AS:hq_cost__base": [
+   "Assumptions",
+   82
+  ],
+  "AS:hq_cost__bull": [
+   "Assumptions",
+   83
+  ],
+  "AS:other_inc_pct": [
+   "Assumptions",
+   84
+  ],
+  "AS:other_inc_pct__bear": [
+   "Assumptions",
+   85
+  ],
+  "AS:other_inc_pct__base": [
+   "Assumptions",
+   86
+  ],
+  "AS:other_inc_pct__bull": [
+   "Assumptions",
+   87
+  ],
+  "AS:admin_pct": [
+   "Assumptions",
+   88
+  ],
+  "AS:admin_pct__bear": [
+   "Assumptions",
+   89
+  ],
+  "AS:admin_pct__base": [
+   "Assumptions",
+   90
+  ],
+  "AS:admin_pct__bull": [
+   "Assumptions",
+   91
+  ],
+  "AS:nfi_2h": [
+   "Assumptions",
+   93
+  ],
+  "AS:nfi_2h__bear": [
+   "Assumptions",
+   94
+  ],
+  "AS:nfi_2h__base": [
+   "Assumptions",
+   95
+  ],
+  "AS:nfi_2h__bull": [
+   "Assumptions",
+   96
+  ],
+  "AS:dep_yield": [
+   "Assumptions",
+   97
+  ],
+  "AS:borrow_cost": [
+   "Assumptions",
+   98
+  ],
+  "AS:lease_rate": [
+   "Assumptions",
+   99
+  ],
+  "AS:assoc_amer_g": [
+   "Assumptions",
+   100
+  ],
+  "AS:assoc_amer_g__bear": [
+   "Assumptions",
+   101
+  ],
+  "AS:assoc_amer_g__base": [
+   "Assumptions",
+   102
+  ],
+  "AS:assoc_amer_g__bull": [
+   "Assumptions",
+   103
+  ],
+  "AS:assoc_puma": [
+   "Assumptions",
+   104
+  ],
+  "AS:assoc_puma__bear": [
+   "Assumptions",
+   105
+  ],
+  "AS:assoc_puma__base": [
+   "Assumptions",
+   106
+  ],
+  "AS:assoc_puma__bull": [
+   "Assumptions",
+   107
+  ],
+  "AS:tax_rate": [
+   "Assumptions",
+   108
+  ],
+  "AS:tax_rate__bear": [
+   "Assumptions",
+   109
+  ],
+  "AS:tax_rate__base": [
+   "Assumptions",
+   110
+  ],
+  "AS:tax_rate__bull": [
+   "Assumptions",
+   111
+  ],
+  "AS:nci_fila": [
+   "Assumptions",
+   112
+  ],
+  "AS:nci_oth": [
+   "Assumptions",
+   113
+  ],
+  "AS:shares_basic": [
+   "Assumptions",
+   115
+  ],
+  "AS:payout": [
+   "Assumptions",
+   116
+  ],
+  "AS:interim_share": [
+   "Assumptions",
+   117
+  ],
+  "AS:nci_div_payout": [
+   "Assumptions",
+   118
+  ],
+  "AS:inv_days": [
+   "Assumptions",
+   120
+  ],
+  "AS:inv_days__bear": [
+   "Assumptions",
+   121
+  ],
+  "AS:inv_days__base": [
+   "Assumptions",
+   122
+  ],
+  "AS:inv_days__bull": [
+   "Assumptions",
+   123
+  ],
+  "AS:rec_days": [
+   "Assumptions",
+   124
+  ],
+  "AS:pay_days": [
+   "Assumptions",
+   125
+  ],
+  "AS:oca_pct": [
+   "Assumptions",
+   126
+  ],
+  "AS:ocl_pct": [
+   "Assumptions",
+   127
+  ],
+  "AS:capex_pct": [
+   "Assumptions",
+   128
+  ],
+  "AS:lease_pay_pct": [
+   "Assumptions",
+   129
+  ],
+  "AS:lease_liab_pct": [
+   "Assumptions",
+   130
+  ],
+  "AS:dep_ppe_pct": [
+   "Assumptions",
+   131
+  ],
+  "AS:dep_rou_pct": [
+   "Assumptions",
+   132
+  ],
+  "AS:amort_pct": [
+   "Assumptions",
+   133
+  ],
+  "AS:comm_scn": [
+   "Assumptions",
+   135
+  ],
+  "AS:comm_scn__bear": [
+   "Assumptions",
+   136
+  ],
+  "AS:comm_scn__base": [
+   "Assumptions",
+   137
+  ],
+  "AS:comm_scn__bull": [
+   "Assumptions",
+   138
+  ],
+  "AS:cons_pass": [
+   "Assumptions",
+   139
+  ],
+  "AS:cons_pass__bear": [
+   "Assumptions",
+   140
+  ],
+  "AS:cons_pass__base": [
+   "Assumptions",
+   141
+  ],
+  "AS:cons_pass__bull": [
+   "Assumptions",
+   142
+  ],
+  "AS:fx_scn": [
+   "Assumptions",
+   143
+  ],
+  "AS:fx_scn__bear": [
+   "Assumptions",
+   144
+  ],
+  "AS:fx_scn__base": [
+   "Assumptions",
+   145
+  ],
+  "AS:fx_scn__bull": [
+   "Assumptions",
+   146
+  ],
+  "BR:anta_dr": [
+   "FY26 Bridge",
+   6
+  ],
+  "BR:anta_fw": [
+   "FY26 Bridge",
+   7
+  ],
+  "BR:anta_ec": [
+   "FY26 Bridge",
+   8
+  ],
+  "BR:anta_off": [
+   "FY26 Bridge",
+   9
+  ],
+  "BR:anta": [
+   "FY26 Bridge",
+   10
+  ],
+  "BR:fila": [
+   "FY26 Bridge",
+   11
+  ],
+  "BR:oth": [
+   "FY26 Bridge",
+   12
+  ],
+  "BR:revenue": [
+   "FY26 Bridge",
+   13
+  ],
+  "BR:rev_chk": [
+   "FY26 Bridge",
+   14
+  ],
+  "BR:gp_anta": [
+   "FY26 Bridge",
+   16
+  ],
+  "BR:gp_fila": [
+   "FY26 Bridge",
+   17
+  ],
+  "BR:gp_oth": [
+   "FY26 Bridge",
+   18
+  ],
+  "BR:gp": [
+   "FY26 Bridge",
+   19
+  ],
+  "BR:res_anta": [
+   "FY26 Bridge",
+   20
+  ],
+  "BR:res_fila": [
+   "FY26 Bridge",
+   21
+  ],
+  "BR:res_oth": [
+   "FY26 Bridge",
+   22
+  ],
+  "BR:res_hq": [
+   "FY26 Bridge",
+   23
+  ],
+  "BR:op": [
+   "FY26 Bridge",
+   24
+  ],
+  "BR:op_chk": [
+   "FY26 Bridge",
+   25
+  ],
+  "BR:other_inc": [
+   "FY26 Bridge",
+   26
+  ],
+  "BR:admin": [
+   "FY26 Bridge",
+   27
+  ],
+  "BR:nfi": [
+   "FY26 Bridge",
+   29
+  ],
+  "BR:assoc": [
+   "FY26 Bridge",
+   30
+  ],
+  "BR:puma": [
+   "FY26 Bridge",
+   31
+  ],
+  "BR:one_off": [
+   "FY26 Bridge",
+   32
+  ],
+  "BR:pbt": [
+   "FY26 Bridge",
+   33
+  ],
+  "BR:pbt_chk": [
+   "FY26 Bridge",
+   34
+  ],
+  "BR:tax": [
+   "FY26 Bridge",
+   35
+  ],
+  "BR:nci": [
+   "FY26 Bridge",
+   36
+  ],
+  "BR:attrib": [
+   "FY26 Bridge",
+   37
+  ],
+  "BR:attrib_chk": [
+   "FY26 Bridge",
+   38
+  ],
+  "RB:anta_stores": [
+   "Revenue Build",
+   6
+  ],
+  "RB:anta_avg_stores": [
+   "Revenue Build",
+   7
+  ],
+  "RB:anta_offline": [
+   "Revenue Build",
+   8
+  ],
+  "RB:anta_rps": [
+   "Revenue Build",
+   9
+  ],
+  "RB:anta_rps_g": [
+   "Revenue Build",
+   10
+  ],
+  "RB:anta_dr_share": [
+   "Revenue Build",
+   11
+  ],
+  "RB:anta_dr": [
+   "Revenue Build",
+   12
+  ],
+  "RB:anta_fw": [
+   "Revenue Build",
+   13
+  ],
+  "RB:anta_dtc_old": [
+   "Revenue Build",
+   14
+  ],
+  "RB:anta_wh_old": [
+   "Revenue Build",
+   15
+  ],
+  "RB:anta_ecom": [
+   "Revenue Build",
+   16
+  ],
+  "RB:anta_rev": [
+   "Revenue Build",
+   17
+  ],
+  "RB:anta_g": [
+   "Revenue Build",
+   18
+  ],
+  "RB:anta_ecom_share": [
+   "Revenue Build",
+   19
+  ],
+  "RB:fila_stores": [
+   "Revenue Build",
+   21
+  ],
+  "RB:fila_avg_stores": [
+   "Revenue Build",
+   22
+  ],
+  "RB:fila_rev": [
+   "Revenue Build",
+   23
+  ],
+  "RB:fila_rps": [
+   "Revenue Build",
+   24
+  ],
+  "RB:fila_rps_g": [
+   "Revenue Build",
+   25
+  ],
+  "RB:fila_g": [
+   "Revenue Build",
+   26
+  ],
+  "RB:jw_rev_pf": [
+   "Revenue Build",
+   28
+  ],
+  "RB:jw_rev": [
+   "Revenue Build",
+   29
+  ],
+  "RB:oth_exjw": [
+   "Revenue Build",
+   30
+  ],
+  "RB:oth_rev": [
+   "Revenue Build",
+   31
+  ],
+  "RB:oth_g": [
+   "Revenue Build",
+   32
+  ],
+  "RB:revenue": [
+   "Revenue Build",
+   34
+  ],
+  "RB:revenue_reported": [
+   "Revenue Build",
+   35
+  ],
+  "RB:rev_diff": [
+   "Revenue Build",
+   36
+  ],
+  "RB:revenue_g": [
+   "Revenue Build",
+   37
+  ],
+  "RB:ch_anta_dr": [
+   "Revenue Build",
+   39
+  ],
+  "RB:ch_anta_fw": [
+   "Revenue Build",
+   40
+  ],
+  "RB:ch_anta_dtc_old": [
+   "Revenue Build",
+   41
+  ],
+  "RB:ch_anta_wh_old": [
+   "Revenue Build",
+   42
+  ],
+  "RB:ch_anta_ec": [
+   "Revenue Build",
+   43
+  ],
+  "RB:ch_other_ec": [
+   "Revenue Build",
+   44
+  ],
+  "RB:ch_other_off": [
+   "Revenue Build",
+   45
+  ],
+  "RB:ch_total": [
+   "Revenue Build",
+   46
+  ],
+  "RB:ch_diff": [
+   "Revenue Build",
+   47
+  ],
+  "RB:group_ecom": [
+   "Revenue Build",
+   48
+  ],
+  "RB:group_ecom_share": [
+   "Revenue Build",
+   49
+  ],
+  "RB:nonanta_ecom_share": [
+   "Revenue Build",
+   50
+  ],
+  "RB:geo_intl": [
+   "Revenue Build",
+   52
+  ],
+  "RB:geo_china": [
+   "Revenue Build",
+   53
+  ],
+  "RB:geo_total": [
+   "Revenue Build",
+   54
+  ],
+  "RB:geo_diff": [
+   "Revenue Build",
+   55
+  ],
+  "RB:geo_intl_share": [
+   "Revenue Build",
+   56
+  ],
+  "RB:prod_fw": [
+   "Revenue Build",
+   58
+  ],
+  "RB:prod_ap": [
+   "Revenue Build",
+   59
+  ],
+  "RB:prod_acc": [
+   "Revenue Build",
+   60
+  ],
+  "RB:prod_total": [
+   "Revenue Build",
+   61
+  ],
+  "RB:prod_diff": [
+   "Revenue Build",
+   62
+  ],
+  "IS:rev_anta": [
+   "Income Statement",
+   6
+  ],
+  "IS:rev_fila": [
+   "Income Statement",
+   7
+  ],
+  "IS:rev_oth": [
+   "Income Statement",
+   8
+  ],
+  "IS:revenue": [
+   "Income Statement",
+   9
+  ],
+  "IS:rev_g": [
+   "Income Statement",
+   10
+  ],
+  "IS:gp_pre_anta": [
+   "Income Statement",
+   12
+  ],
+  "IS:gp_pre_fila": [
+   "Income Statement",
+   13
+  ],
+  "IS:gp_pre_oth": [
+   "Income Statement",
+   14
+  ],
+  "IS:comm_anta": [
+   "Income Statement",
+   15
+  ],
+  "IS:comm_fila": [
+   "Income Statement",
+   16
+  ],
+  "IS:comm_oth": [
+   "Income Statement",
+   17
+  ],
+  "IS:gp_anta": [
+   "Income Statement",
+   18
+  ],
+  "IS:gp_fila": [
+   "Income Statement",
+   19
+  ],
+  "IS:gp_oth": [
+   "Income Statement",
+   20
+  ],
+  "IS:gross_profit": [
+   "Income Statement",
+   21
+  ],
+  "IS:cogs": [
+   "Income Statement",
+   22
+  ],
+  "IS:gm": [
+   "Income Statement",
+   23
+  ],
+  "IS:gm_anta": [
+   "Income Statement",
+   24
+  ],
+  "IS:gm_fila": [
+   "Income Statement",
+   25
+  ],
+  "IS:gm_oth": [
+   "Income Statement",
+   26
+  ],
+  "IS:other_inc": [
+   "Income Statement",
+   28
+  ],
+  "IS:selling": [
+   "Income Statement",
+   29
+  ],
+  "IS:admin": [
+   "Income Statement",
+   30
+  ],
+  "IS:sd_pct": [
+   "Income Statement",
+   31
+  ],
+  "IS:admin_pct": [
+   "Income Statement",
+   32
+  ],
+  "IS:rd_pct": [
+   "Income Statement",
+   33
+  ],
+  "IS:res_pre_anta": [
+   "Income Statement",
+   35
+  ],
+  "IS:res_pre_fila": [
+   "Income Statement",
+   36
+  ],
+  "IS:res_pre_oth": [
+   "Income Statement",
+   37
+  ],
+  "IS:res_anta": [
+   "Income Statement",
+   38
+  ],
+  "IS:res_fila": [
+   "Income Statement",
+   39
+  ],
+  "IS:res_oth": [
+   "Income Statement",
+   40
+  ],
+  "IS:res_hq": [
+   "Income Statement",
+   41
+  ],
+  "IS:op": [
+   "Income Statement",
+   42
+  ],
+  "IS:op_reported": [
+   "Income Statement",
+   43
+  ],
+  "IS:op_chk": [
+   "Income Statement",
+   44
+  ],
+  "IS:opm": [
+   "Income Statement",
+   45
+  ],
+  "IS:opm_anta": [
+   "Income Statement",
+   46
+  ],
+  "IS:opm_fila": [
+   "Income Statement",
+   47
+  ],
+  "IS:opm_oth": [
+   "Income Statement",
+   48
+  ],
+  "IS:da": [
+   "Income Statement",
+   49
+  ],
+  "IS:ebitda": [
+   "Income Statement",
+   50
+  ],
+  "IS:ebitda_m": [
+   "Income Statement",
+   51
+  ],
+  "IS:int_income": [
+   "Income Statement",
+   53
+  ],
+  "IS:int_borrow": [
+   "Income Statement",
+   54
+  ],
+  "IS:int_lease": [
+   "Income Statement",
+   55
+  ],
+  "IS:nfi": [
+   "Income Statement",
+   56
+  ],
+  "IS:assoc_base": [
+   "Income Statement",
+   57
+  ],
+  "IS:assoc_amer": [
+   "Income Statement",
+   58
+  ],
+  "IS:assoc_puma": [
+   "Income Statement",
+   59
+  ],
+  "IS:one_off": [
+   "Income Statement",
+   60
+  ],
+  "IS:pbt": [
+   "Income Statement",
+   61
+  ],
+  "IS:pbt_reported": [
+   "Income Statement",
+   62
+  ],
+  "IS:tax": [
+   "Income Statement",
+   63
+  ],
+  "IS:tax_rate_eff": [
+   "Income Statement",
+   64
+  ],
+  "IS:profit": [
+   "Income Statement",
+   65
+  ],
+  "IS:nci": [
+   "Income Statement",
+   66
+  ],
+  "IS:attrib": [
+   "Income Statement",
+   67
+  ],
+  "IS:attrib_reported": [
+   "Income Statement",
+   68
+  ],
+  "IS:adj_attrib": [
+   "Income Statement",
+   69
+  ],
+  "IS:adj_g": [
+   "Income Statement",
+   70
+  ],
+  "IS:ni_ex_assoc": [
+   "Income Statement",
+   71
+  ],
+  "IS:core_npat": [
+   "Income Statement",
+   72
+  ],
+  "IS:nm": [
+   "Income Statement",
+   73
+  ],
+  "IS:shares_basic": [
+   "Income Statement",
+   75
+  ],
+  "IS:cb_shares": [
+   "Income Statement",
+   76
+  ],
+  "IS:other_dil": [
+   "Income Statement",
+   77
+  ],
+  "IS:shares_dil": [
+   "Income Statement",
+   78
+  ],
+  "IS:cb_int": [
+   "Income Statement",
+   79
+  ],
+  "IS:eps_basic": [
+   "Income Statement",
+   80
+  ],
+  "IS:eps_basic_calc": [
+   "Income Statement",
+   81
+  ],
+  "IS:eps_dil": [
+   "Income Statement",
+   82
+  ],
+  "IS:eps_adj": [
+   "Income Statement",
+   83
+  ],
+  "IS:eps_adj_g": [
+   "Income Statement",
+   84
+  ],
+  "IS:eps_ex_assoc": [
+   "Income Statement",
+   85
+  ],
+  "IS:eps_core": [
+   "Income Statement",
+   86
+  ],
+  "IS:dps_rmb": [
+   "Income Statement",
+   88
+  ],
+  "IS:dps_interim_rmb": [
+   "Income Statement",
+   89
+  ],
+  "IS:dps_final_rmb": [
+   "Income Statement",
+   90
+  ],
+  "IS:dps_hkd": [
+   "Income Statement",
+   91
+  ],
+  "IS:payout_calc": [
+   "Income Statement",
+   92
+  ],
+  "WC:revenue": [
+   "Working Capital",
+   5
+  ],
+  "WC:cogs": [
+   "Working Capital",
+   6
+  ],
+  "WC:inv": [
+   "Working Capital",
+   8
+  ],
+  "WC:rec": [
+   "Working Capital",
+   9
+  ],
+  "WC:oca": [
+   "Working Capital",
+   10
+  ],
+  "WC:pay": [
+   "Working Capital",
+   11
+  ],
+  "WC:ocl": [
+   "Working Capital",
+   12
+  ],
+  "WC:nwc": [
+   "Working Capital",
+   13
+  ],
+  "WC:d_nwc": [
+   "Working Capital",
+   14
+  ],
+  "WC:inv_days": [
+   "Working Capital",
+   16
+  ],
+  "WC:rec_days": [
+   "Working Capital",
+   17
+  ],
+  "WC:pay_days": [
+   "Working Capital",
+   18
+  ],
+  "WC:ccc": [
+   "Working Capital",
+   19
+  ],
+  "WC:oca_pct": [
+   "Working Capital",
+   20
+  ],
+  "WC:ocl_pct": [
+   "Working Capital",
+   21
+  ],
+  "WC:nwc_pct": [
+   "Working Capital",
+   22
+  ],
+  "CF:dep_ppe": [
+   "Cash Flow",
+   6
+  ],
+  "CF:dep_rou": [
+   "Cash Flow",
+   7
+  ],
+  "CF:amort": [
+   "Cash Flow",
+   8
+  ],
+  "CF:da_total": [
+   "Cash Flow",
+   9
+  ],
+  "CF:op": [
+   "Cash Flow",
+   11
+  ],
+  "CF:ebitda": [
+   "Cash Flow",
+   12
+  ],
+  "CF:tax_paid": [
+   "Cash Flow",
+   13
+  ],
+  "CF:d_nwc": [
+   "Cash Flow",
+   14
+  ],
+  "CF:ocf_model": [
+   "Cash Flow",
+   15
+  ],
+  "CF:ocf": [
+   "Cash Flow",
+   16
+  ],
+  "CF:ocf_diff": [
+   "Cash Flow",
+   17
+  ],
+  "CF:capex": [
+   "Cash Flow",
+   18
+  ],
+  "CF:lease_pay": [
+   "Cash Flow",
+   19
+  ],
+  "CF:fcf": [
+   "Cash Flow",
+   20
+  ],
+  "CF:net_int": [
+   "Cash Flow",
+   21
+  ],
+  "CF:div_paid": [
+   "Cash Flow",
+   22
+  ],
+  "CF:nci_div": [
+   "Cash Flow",
+   23
+  ],
+  "CF:acq": [
+   "Cash Flow",
+   24
+  ],
+  "CF:buyback": [
+   "Cash Flow",
+   25
+  ],
+  "CF:other_hist": [
+   "Cash Flow",
+   26
+  ],
+  "CF:chg_net_cash": [
+   "Cash Flow",
+   27
+  ],
+  "CF:net_cash_open": [
+   "Cash Flow",
+   29
+  ],
+  "CF:net_cash": [
+   "Cash Flow",
+   30
+  ],
+  "CF:borrowings": [
+   "Cash Flow",
+   31
+  ],
+  "CF:gross_cash": [
+   "Cash Flow",
+   32
+  ],
+  "CF:lease_liab": [
+   "Cash Flow",
+   33
+  ],
+  "CF:net_cash_leases": [
+   "Cash Flow",
+   34
+  ],
+  "CF:other_inv": [
+   "Cash Flow",
+   35
+  ],
+  "CF:capex_pct": [
+   "Cash Flow",
+   37
+  ],
+  "CF:lease_pay_pct": [
+   "Cash Flow",
+   38
+  ],
+  "CF:fcf_conv": [
+   "Cash Flow",
+   39
+  ],
+  "FX:eps_rmb": [
+   "FX Analysis",
+   24
+  ],
+  "FX:eps_adj_rmb": [
+   "FX Analysis",
+   25
+  ],
+  "FX:fx_used": [
+   "FX Analysis",
+   26
+  ],
+  "FX:eps_hkd": [
+   "FX Analysis",
+   27
+  ],
+  "FX:eps_adj_hkd": [
+   "FX Analysis",
+   28
+  ],
+  "FX:price_used": [
+   "FX Analysis",
+   29
+  ],
+  "FX:pe": [
+   "FX Analysis",
+   30
+  ],
+  "FX:pe_adj": [
+   "FX Analysis",
+   31
+  ],
+  "FX:mech_+5": [
+   "FX Analysis",
+   34
+  ],
+  "FX:mech_+3": [
+   "FX Analysis",
+   35
+  ],
+  "FX:mech_+0": [
+   "FX Analysis",
+   36
+  ],
+  "FX:mech_-3": [
+   "FX Analysis",
+   37
+  ],
+  "FX:mech_-5": [
+   "FX Analysis",
+   38
+  ],
+  "FX:full_fx_p5": [
+   "FX Analysis",
+   41
+  ],
+  "FX:full_fx_p3": [
+   "FX Analysis",
+   42
+  ],
+  "FX:full_base": [
+   "FX Analysis",
+   43
+  ],
+  "FX:full_fx_m3": [
+   "FX Analysis",
+   44
+  ],
+  "FX:full_fx_m5": [
+   "FX Analysis",
+   45
+  ],
+  "CM:px_cotton": [
+   "Commodity Analysis",
+   12
+  ],
+  "CM:px_poly": [
+   "Commodity Analysis",
+   13
+  ],
+  "CM:px_nr": [
+   "Commodity Analysis",
+   14
+  ],
+  "CM:px_br": [
+   "Commodity Analysis",
+   15
+  ],
+  "CM:px_lldpe": [
+   "Commodity Analysis",
+   16
+  ],
+  "CM:w_cotton": [
+   "Commodity Analysis",
+   19
+  ],
+  "CM:w_poly": [
+   "Commodity Analysis",
+   20
+  ],
+  "CM:w_nr": [
+   "Commodity Analysis",
+   21
+  ],
+  "CM:w_br": [
+   "Commodity Analysis",
+   22
+  ],
+  "CM:w_lldpe": [
+   "Commodity Analysis",
+   23
+  ],
+  "CM:w_other": [
+   "Commodity Analysis",
+   24
+  ],
+  "CM:w_sum": [
+   "Commodity Analysis",
+   25
+  ],
+  "CM:basket_chg": [
+   "Commodity Analysis",
+   26
+  ],
+  "CM:cogs_share": [
+   "Commodity Analysis",
+   27
+  ],
+  "CM:mat_share": [
+   "Commodity Analysis",
+   28
+  ],
+  "CM:transmit": [
+   "Commodity Analysis",
+   29
+  ],
+  "CM:self_share": [
+   "Commodity Analysis",
+   30
+  ],
+  "CM:oem_absorb": [
+   "Commodity Analysis",
+   31
+  ],
+  "CM:eff_absorb": [
+   "Commodity Analysis",
+   32
+  ],
+  "CM:hedge": [
+   "Commodity Analysis",
+   33
+  ],
+  "CM:lvl_fw": [
+   "Commodity Analysis",
+   37
+  ],
+  "CM:lvl_ap": [
+   "Commodity Analysis",
+   38
+  ],
+  "CM:lvl_acc": [
+   "Commodity Analysis",
+   39
+  ],
+  "CM:cogs_pre": [
+   "Commodity Analysis",
+   40
+  ],
+  "CM:mat_fw": [
+   "Commodity Analysis",
+   41
+  ],
+  "CM:mat_ap": [
+   "Commodity Analysis",
+   42
+  ],
+  "CM:mat_acc": [
+   "Commodity Analysis",
+   43
+  ],
+  "CM:gross_fw": [
+   "Commodity Analysis",
+   44
+  ],
+  "CM:gross_ap": [
+   "Commodity Analysis",
+   45
+  ],
+  "CM:gross_acc": [
+   "Commodity Analysis",
+   46
+  ],
+  "CM:gross_total": [
+   "Commodity Analysis",
+   47
+  ],
+  "CM:pass": [
+   "Commodity Analysis",
+   48
+  ],
+  "CM:net_total": [
+   "Commodity Analysis",
+   49
+  ],
+  "CM:imp_anta": [
+   "Commodity Analysis",
+   50
+  ],
+  "CM:imp_fila": [
+   "Commodity Analysis",
+   51
+  ],
+  "CM:imp_oth": [
+   "Commodity Analysis",
+   52
+  ],
+  "CM:imp_chk": [
+   "Commodity Analysis",
+   53
+  ],
+  "CM:gm_bp": [
+   "Commodity Analysis",
+   54
+  ],
+  "CM:eps_effect": [
+   "Commodity Analysis",
+   55
+  ],
+  "CM:cs_comm_m20": [
+   "Commodity Analysis",
+   59
+  ],
+  "CM:cs_comm_m10": [
+   "Commodity Analysis",
+   60
+  ],
+  "CM:cs_base": [
+   "Commodity Analysis",
+   61
+  ],
+  "CM:cs_comm_p10": [
+   "Commodity Analysis",
+   62
+  ],
+  "CM:cs_comm_p20": [
+   "Commodity Analysis",
+   63
+  ],
+  "CM:cs_live": [
+   "Commodity Analysis",
+   64
+  ],
+  "TC:in_2331.HK": [
+   "Trading Comparables",
+   6
+  ],
+  "TC:in_1368.HK": [
+   "Trading Comparables",
+   7
+  ],
+  "TC:in_1361.HK": [
+   "Trading Comparables",
+   8
+  ],
+  "TC:in_3998.HK": [
+   "Trading Comparables",
+   9
+  ],
+  "TC:in_6110.HK": [
+   "Trading Comparables",
+   10
+  ],
+  "TC:m_2331.HK": [
+   "Trading Comparables",
+   14
+  ],
+  "TC:m_1368.HK": [
+   "Trading Comparables",
+   15
+  ],
+  "TC:m_1361.HK": [
+   "Trading Comparables",
+   16
+  ],
+  "TC:m_3998.HK": [
+   "Trading Comparables",
+   17
+  ],
+  "TC:m_6110.HK": [
+   "Trading Comparables",
+   18
+  ],
+  "TC:stat_med": [
+   "Trading Comparables",
+   20
+  ],
+  "TC:stat_avg": [
+   "Trading Comparables",
+   21
+  ],
+  "TC:stat_med_all": [
+   "Trading Comparables",
+   22
+  ],
+  "TC:anta_head": [
+   "Trading Comparables",
+   25
+  ],
+  "TC:anta_ex": [
+   "Trading Comparables",
+   26
+  ],
+  "TC:anta_vs_med": [
+   "Trading Comparables",
+   27
+  ],
+  "TC:anta_cons": [
+   "Trading Comparables",
+   28
+  ],
+  "DCF:revenue": [
+   "DCF",
+   5
+  ],
+  "DCF:rev_g": [
+   "DCF",
+   6
+  ],
+  "DCF:ebit": [
+   "DCF",
+   7
+  ],
+  "DCF:dep_rou": [
+   "DCF",
+   8
+  ],
+  "DCF:lease_pay": [
+   "DCF",
+   9
+  ],
+  "DCF:ebit_la": [
+   "DCF",
+   10
+  ],
+  "DCF:ebit_m": [
+   "DCF",
+   11
+  ],
+  "DCF:tax_rate": [
+   "DCF",
+   12
+  ],
+  "DCF:tax": [
+   "DCF",
+   13
+  ],
+  "DCF:nopat": [
+   "DCF",
+   14
+  ],
+  "DCF:da": [
+   "DCF",
+   15
+  ],
+  "DCF:capex": [
+   "DCF",
+   16
+  ],
+  "DCF:d_nwc": [
+   "DCF",
+   17
+  ],
+  "DCF:fcff": [
+   "DCF",
+   18
+  ],
+  "DCF:period": [
+   "DCF",
+   19
+  ],
+  "DCF:df": [
+   "DCF",
+   20
+  ],
+  "DCF:pv": [
+   "DCF",
+   21
+  ],
+  "VS:tri_pe": [
+   "Valuation Summary",
+   58
+  ],
+  "VS:tri_ev": [
+   "Valuation Summary",
+   59
+  ],
+  "VS:tri_dcf": [
+   "Valuation Summary",
+   60
+  ],
+  "VS:tri_total": [
+   "Valuation Summary",
+   61
+  ],
+  "BBB:o_revenue_2026": [
+   "Bull Base Bear",
+   21
+  ],
+  "BBB:o_revenue_2027": [
+   "Bull Base Bear",
+   22
+  ],
+  "BBB:o_revenue_2028": [
+   "Bull Base Bear",
+   23
+  ],
+  "BBB:o_rev_g_2027": [
+   "Bull Base Bear",
+   24
+  ],
+  "BBB:o_rev_g_2028": [
+   "Bull Base Bear",
+   25
+  ],
+  "BBB:o_gm_2027": [
+   "Bull Base Bear",
+   26
+  ],
+  "BBB:o_opm_2027": [
+   "Bull Base Bear",
+   27
+  ],
+  "BBB:o_adj_attrib_2027": [
+   "Bull Base Bear",
+   28
+  ],
+  "BBB:o_eps_2027": [
+   "Bull Base Bear",
+   29
+  ],
+  "BBB:o_eps_2028": [
+   "Bull Base Bear",
+   30
+  ],
+  "BBB:o_eps_hkd_2027": [
+   "Bull Base Bear",
+   31
+  ],
+  "BBB:o_target_pe": [
+   "Bull Base Bear",
+   32
+  ],
+  "BBB:o_pe_2027": [
+   "Bull Base Bear",
+   33
+  ],
+  "BBB:o_val_pe": [
+   "Bull Base Bear",
+   34
+  ],
+  "BBB:o_val_ev": [
+   "Bull Base Bear",
+   35
+  ],
+  "BBB:o_val_dcf": [
+   "Bull Base Bear",
+   36
+  ],
+  "BBB:o_tp": [
+   "Bull Base Bear",
+   37
+  ],
+  "BBB:o_upside": [
+   "Bull Base Bear",
+   38
+  ],
+  "BBB:o_tsr": [
+   "Bull Base Bear",
+   39
+  ],
+  "BBB:o_rating": [
+   "Bull Base Bear",
+   40
+  ],
+  "BBB:prob": [
+   "Bull Base Bear",
+   42
+  ],
+  "BBB:pw_up": [
+   "Bull Base Bear",
+   43
+  ],
+  "SE:tor_anta_prod": [
+   "Sensitivities",
+   6
+  ],
+  "SE:tor_fila_prod": [
+   "Sensitivities",
+   7
+  ],
+  "SE:tor_oth_g": [
+   "Sensitivities",
+   8
+  ],
+  "SE:tor_opm": [
+   "Sensitivities",
+   9
+  ],
+  "SE:tor_gm_anta": [
+   "Sensitivities",
+   10
+  ],
+  "SE:tor_offshore": [
+   "Sensitivities",
+   11
+  ],
+  "SE:tor_tg": [
+   "Sensitivities",
+   12
+  ],
+  "SE:tor_hold_disc": [
+   "Sensitivities",
+   13
+  ],
+  "SE:tor_premium": [
+   "Sensitivities",
+   14
+  ],
+  "MB:q_Q2-2025": [
+   "Macro Bridge",
+   29
+  ],
+  "MB:q_Q3-2025": [
+   "Macro Bridge",
+   30
+  ],
+  "MB:q_Q4-2025": [
+   "Macro Bridge",
+   31
+  ],
+  "MB:q_Q1-2026": [
+   "Macro Bridge",
+   32
+  ],
+  "MB:q_Q2-2026": [
+   "Macro Bridge",
+   33
+  ],
+  "MB:q_Q3-2026": [
+   "Macro Bridge",
+   34
+  ],
+  "OD:stores_anta": [
+   "Operating Drivers",
+   6
+  ],
+  "OD:stores_anta_kids": [
+   "Operating Drivers",
+   7
+  ],
+  "OD:stores_fila": [
+   "Operating Drivers",
+   8
+  ],
+  "OD:stores_descente": [
+   "Operating Drivers",
+   9
+  ],
+  "OD:stores_kolon": [
+   "Operating Drivers",
+   10
+  ],
+  "OD:stores_maia": [
+   "Operating Drivers",
+   11
+  ],
+  "OD:anta_total": [
+   "Operating Drivers",
+   12
+  ],
+  "OD:anta_net": [
+   "Operating Drivers",
+   13
+  ],
+  "OD:fila_total": [
+   "Operating Drivers",
+   14
+  ],
+  "OD:fila_net": [
+   "Operating Drivers",
+   15
+  ],
+  "OD:anta_rps": [
+   "Operating Drivers",
+   17
+  ],
+  "OD:fila_rps": [
+   "Operating Drivers",
+   18
+  ],
+  "OD:anta_ec_share": [
+   "Operating Drivers",
+   19
+  ],
+  "OD:grp_ec_share": [
+   "Operating Drivers",
+   20
+  ],
+  "OD:dr_share": [
+   "Operating Drivers",
+   21
+  ],
+  "OD:intl_share": [
+   "Operating Drivers",
+   22
+  ],
+  "OD:anta_g": [
+   "Operating Drivers",
+   24
+  ],
+  "OD:fila_g": [
+   "Operating Drivers",
+   25
+  ],
+  "OD:oth_g": [
+   "Operating Drivers",
+   26
+  ],
+  "OD:revenue_g": [
+   "Operating Drivers",
+   27
+  ],
+  "OD:gm": [
+   "Operating Drivers",
+   28
+  ],
+  "OD:gm_anta": [
+   "Operating Drivers",
+   29
+  ],
+  "OD:gm_fila": [
+   "Operating Drivers",
+   30
+  ],
+  "OD:gm_oth": [
+   "Operating Drivers",
+   31
+  ],
+  "OD:opm": [
+   "Operating Drivers",
+   32
+  ],
+  "OD:opm_anta": [
+   "Operating Drivers",
+   33
+  ],
+  "OD:opm_fila": [
+   "Operating Drivers",
+   34
+  ],
+  "OD:opm_oth": [
+   "Operating Drivers",
+   35
+  ],
+  "OD:ebitda_m": [
+   "Operating Drivers",
+   36
+  ],
+  "OD:nm": [
+   "Operating Drivers",
+   37
+  ],
+  "OD:eps_g": [
+   "Operating Drivers",
+   38
+  ],
+  "OD:inv_days": [
+   "Operating Drivers",
+   40
+  ],
+  "OD:rec_days": [
+   "Operating Drivers",
+   41
+  ],
+  "OD:pay_days": [
+   "Operating Drivers",
+   42
+  ],
+  "OD:selfprod_fw_anta": [
+   "Operating Drivers",
+   43
+  ],
+  "OD:selfprod_ap_anta": [
+   "Operating Drivers",
+   44
+  ],
+  "OD:selfprod_fw_fila": [
+   "Operating Drivers",
+   45
+  ],
+  "OD:selfprod_ap_fila": [
+   "Operating Drivers",
+   46
+  ],
+  "CK:ck_1": [
+   "Checks",
+   5
+  ],
+  "CK:ck_2a": [
+   "Checks",
+   6
+  ],
+  "CK:ck_2b": [
+   "Checks",
+   7
+  ],
+  "CK:ck_2c": [
+   "Checks",
+   8
+  ],
+  "CK:ck_3a": [
+   "Checks",
+   9
+  ],
+  "CK:ck_3b": [
+   "Checks",
+   10
+  ],
+  "CK:ck_3c": [
+   "Checks",
+   11
+  ],
+  "CK:ck_4a": [
+   "Checks",
+   12
+  ],
+  "CK:ck_4b": [
+   "Checks",
+   13
+  ],
+  "CK:ck_5a": [
+   "Checks",
+   14
+  ],
+  "CK:ck_5b": [
+   "Checks",
+   15
+  ],
+  "CK:ck_6a": [
+   "Checks",
+   16
+  ],
+  "CK:ck_6b": [
+   "Checks",
+   17
+  ],
+  "CK:ck_6c": [
+   "Checks",
+   18
+  ],
+  "CK:ck_6d": [
+   "Checks",
+   19
+  ],
+  "CK:ck_7a": [
+   "Checks",
+   20
+  ],
+  "CK:ck_7b": [
+   "Checks",
+   21
+  ],
+  "CK:ck_8a": [
+   "Checks",
+   22
+  ],
+  "CK:ck_8b": [
+   "Checks",
+   23
+  ],
+  "CK:ck_8c": [
+   "Checks",
+   24
+  ],
+  "CK:ck_8d": [
+   "Checks",
+   25
+  ],
+  "CK:ck_9": [
+   "Checks",
+   26
+  ],
+  "CK:ck_9b": [
+   "Checks",
+   27
+  ],
+  "CK:ck_10": [
+   "Checks",
+   28
+  ],
+  "CK:ck_11a": [
+   "Checks",
+   29
+  ],
+  "CK:ck_11b": [
+   "Checks",
+   30
+  ],
+  "CK:ck_11c": [
+   "Checks",
+   31
+  ],
+  "CK:ck_12a": [
+   "Checks",
+   32
+  ],
+  "CK:ck_12b": [
+   "Checks",
+   33
+  ],
+  "CK:ck_12c": [
+   "Checks",
+   34
+  ],
+  "CK:ck_12d": [
+   "Checks",
+   35
+  ],
+  "CK:ck_13": [
+   "Checks",
+   36
+  ],
+  "CK:ck_14a": [
+   "Checks",
+   37
+  ],
+  "CK:ck_14b": [
+   "Checks",
+   38
+  ],
+  "CK:ck_15a": [
+   "Checks",
+   39
+  ],
+  "CK:ck_15b": [
+   "Checks",
+   40
+  ],
+  "CK:ck_15c": [
+   "Checks",
+   41
+  ],
+  "CK:ck_15d": [
+   "Checks",
+   42
+  ],
+  "CK:ck_15e": [
+   "Checks",
+   43
+  ],
+  "CK:ck_X1": [
+   "Checks",
+   44
+  ],
+  "CK:ck_X2": [
+   "Checks",
+   45
+  ],
+  "CK:ck_X3": [
+   "Checks",
+   46
+  ],
+  "SE:grid_r1": [
+   "Sensitivities",
+   17
+  ],
+  "SE:grid_r5": [
+   "Sensitivities",
+   21
+  ]
+ }
+}

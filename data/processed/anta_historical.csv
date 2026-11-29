@@ -1,0 +1,88 @@
+key,label,unit,FY2021,FY2022,FY2023,FY2024,FY2025,1H2025,1H2026,source_ids,note
+revenue,Revenue,RMB m,49328,53651,62356,70826,80219,38544,43507,S02;S04;S05;S07,Consolidated statement of profit or loss
+cogs,Cost of sales,RMB m,18924,21333,23328,26794,30485,14119,15715,S02;S04;S05;S07,
+gross_profit,Gross profit,RMB m,30404,32318,39028,44032,49734,24425,27792,S02;S04;S05;S07,
+other_net_income,Other net income,RMB m,1266,2128,1705,2408,2999,1315,1608,S02;S04;S05;S07,Mainly government grants
+selling_dist,Selling and distribution expenses,RMB m,17753,19629,21673,25647,28456,13272,15099,S02;S04;S05;S07,
+admin,Administrative expenses,RMB m,2928,3587,3693,4198,5186,2337,2541,S02;S04;S05;S07,Includes R&D
+operating_profit,Profit from operations,RMB m,10989,11230,15367,16595,19091,10131,11760,S02;S04;S05;S07,Company-defined operating profit
+net_finance_income,Net finance income,RMB m,332,97,991,1388,1151,596,507,S02;S04;S05;S07,
+assoc_jv,Share of results of associates / JV,RMB m,-81,28,-718,198,1203,434,708,S02;S04;S05;S07,Amer Sports was a JV until its Feb-2024 IPO and an associate thereafter
+one_off_gains,Amer Sports dilution gains and CB repurchase gains,RMB m,0,0,0,3703,1,0,1549,S04;S05;S07,FY24: 1579+2090+34; FY25: CB repurchase gain 1; 1H26: Amer Sports Placing 2026 gain
+pbt,Profit before taxation,RMB m,11240,11355,15640,21884,21446,11161,14524,S02;S04;S05;S07,
+tax,Taxation,RMB m,3021,3110,4363,4895,5784,3050,3605,S02;S03;S05;S07,
+profit,Profit for the year,RMB m,8219,8245,11277,16989,15662,8111,10919,S02;S04;S05;S07,
+nci_profit,Profit attributable to non-controlling interests,RMB m,499,655,1041,1393,2074,1080,1432,S02;S04;S05;S07,
+attrib_profit,Profit attributable to equity shareholders,RMB m,7720,7590,10236,15596,13588,7031,9487,S05;S07,Five-year summary
+eps_basic,Basic EPS,RMB,2.87,2.82,3.69,5.55,4.89,2.53,3.42,S05;S07,
+eps_diluted,Diluted EPS,RMB,2.81,2.76,3.60,5.41,4.80,2.48,3.34,S05;S07,
+dps_total,Dividend per share (interim + final + special),HK cents,158,134,197,236,245,137,151,S05;S07,1H columns show the interim dividend only
+rd_ratio,R&D costs / revenue,%,2.3,2.4,2.6,2.8,2.7,,,S05,Five-year summary
+rev_anta,ANTA brand revenue,RMB m,24012,27723,30306,33522,34754,16950,17771,S02;S03;S04;S05;S07,Segment note
+rev_fila,FILA brand revenue,RMB m,21822,21523,25103,26626,28469,14182,15045,S02;S03;S04;S05;S07,Segment note
+rev_other,All other brands revenue,RMB m,3494,4405,6947,10678,16996,7412,10691,S02;S03;S04;S05;S07,DESCENTE; KOLON SPORT; MAIA ACTIVE; JACK WOLFSKIN (from 31-May-2025)
+gp_anta,ANTA brand gross profit,RMB m,12528,14872,16648,18274,18621,9308,9783,S02;S04;S05;S07,
+gp_fila,FILA brand gross profit,RMB m,15394,14283,17315,18051,18916,9637,10194,S02;S04;S05;S07,
+gp_other,All other brands gross profit,RMB m,2482,3163,5065,7707,12197,5480,7815,S02;S04;S05;S07,
+res_anta,ANTA brand segment results,RMB m,5145,5925,6731,7035,7211,3946,3992,S02;S04;S05;S07,Segment operating profit
+res_fila,FILA brand segment results,RMB m,5339,4301,6916,6738,7418,3935,4315,S02;S04;S05;S07,
+res_other,All other brands segment results,RMB m,644,907,1886,3050,4736,2458,3538,S02;S04;S05;S07,
+res_hq,Headquarters and unallocated,RMB m,-139,97,-166,-228,-274,-208,-85,S02;S04;S05;S07,
+anta_dtc_old,ANTA brand DTC incl. franchise (old basis),RMB m,8554,13687,17005,18238,,,,S02;S03;S04,FY2025 old-basis equivalent = direct retail + DTC franchise
+anta_ecom,ANTA brand e-commerce,RMB m,8221,9677,9931,11985,12863,6131,6949,S02;S03;S04;S05;S07,
+anta_wholesale_old,ANTA brand traditional wholesale (old basis),RMB m,7237,4359,3370,3299,3186,,,S02;S03;S04;S05,
+anta_direct_retail,ANTA brand DTC direct retail,RMB m,,,,11619,12310,6321,6560,S05;S07,Disclosed from FY2024
+anta_franchise,ANTA brand DTC franchise,RMB m,,,,6619,6395,,,S05,1H2026 report merges franchise into wholesale and others
+anta_fw,ANTA brand franchise + wholesale and others (new basis),RMB m,,,,9918,9581,4498,4262,S05;S07,FY = franchise + traditional wholesale; 1H as reported
+group_ecom_share,E-commerce share of group revenue,%,28.6,34.3,32.8,35.1,35.8,34.8,35.7,S02;S03;S04;S05;S07,
+rev_footwear,Footwear revenue,RMB m,19139,22471,25332,29202,31499,,,S02;S03;S05,Disaggregation of revenue note 1(a)
+rev_apparel,Apparel revenue,RMB m,28632,29523,35067,39385,45814,,,S02;S03;S05,
+rev_accessories,Accessories revenue,RMB m,1557,1657,1957,2239,2906,,,S02;S03;S05,FY2021 derived as revenue less footwear and apparel
+gp_footwear,Footwear gross profit,RMB m,,,,17120,18391,,,S05,MD&A
+gp_apparel,Apparel gross profit,RMB m,,,,25681,29821,,,S05,MD&A
+gp_accessories,Accessories gross profit,RMB m,,,,1231,1522,,,S05,MD&A
+jw_revenue,JACK WOLFSKIN revenue contributed since acquisition,RMB m,,,,,1146,,,S05,Note 31: 7 months to 31-Dec-2025; pro forma full-year group revenue RMB80938m
+jw_profit,JACK WOLFSKIN loss contributed since acquisition,RMB m,,,,,-302,,,S05,Note 31
+proforma_revenue,Pro forma revenue if JW acquired 1-Jan-2025,RMB m,,,,,80938,,,S05,Note 31
+cash,Cash and cash equivalents,RMB m,17592,17378,15228,11390,12181,,16994,S02;S04;S05;S07,1H2026 column = 30-Jun-2026
+fixed_deposits,Fixed deposits >3 months (current + non-current),RMB m,6985,10305,33284,40579,42128,,45317,S02;S04;S05;S07,
+pledged_deposits,Pledged deposits (current + non-current),RMB m,4,5,5,242,712,,290,S02;S04;S05;S07,
+borrowings,Borrowings incl. convertible bonds (current + non-current),RMB m,13173,12690,14944,20816,23302,,23488,S02;S04;S05;S07,
+lease_liabilities,Lease liabilities (current + non-current),RMB m,5145,6805,6525,7304,8462,,7854,S02;S04;S05;S07,
+inventories,Inventories,RMB m,7644,8490,7210,10760,12152,,10354,S02;S04;S05;S07,
+trade_receivables,Trade receivables,RMB m,3296,2978,3732,4463,4616,,3788,S02;S04;S05;S07,
+trade_payables,Trade payables,RMB m,3146,2750,3195,4332,4158,,3527,S02;S04;S05;S07,
+other_current_assets,Other current assets,RMB m,3618,2822,3135,2762,3744,,3531,S02;S04;S05;S07,
+other_current_liabilities,Other current liabilities,RMB m,6930,6145,7813,9017,10224,,9326,S02;S04;S05;S07,
+investments_associates,Investments in associates / JV,RMB m,9027,9343,9283,14669,16453,,17911,S02;S04;S05;S07,Amer Sports carrying amount RMB17744m at 30-Jun-2026
+other_investments,Other investments (current + non-current),RMB m,1485,1683,3229,7033,6348,,5157,S02;S04;S05;S07,
+nci_equity,Non-controlling interests (balance sheet),RMB m,2740,3439,4550,5010,6623,,7774,S05;S07,
+equity_attrib,Equity attributable to shareholders,RMB m,28923,34400,51460,61729,65782,,71673,S05;S07,
+total_assets,Total assets,RMB m,62668,69195,92228,112615,124295,,128946,S05;S07,
+ocf,Net cash generated from operating activities,RMB m,11861,12147,19634,16741,20996,10931,13081,S02;S03;S05;S07,
+capex,Capital expenditure (PP&E + CIP + intangibles + land),RMB m,1493,1736,1394,3460,2716,1223,1453,S02;S03;S04;S05;S07,Sum of cash-flow statement capex lines
+lease_payments,Payments of lease liabilities,RMB m,2637,3138,4151,4275,4700,2241,2350,S02;S03;S05;S07,Principal and interest
+dep_ppe,Depreciation of PP&E,RMB m,443,860,1018,1023,1371,632,786,S02;S03;S05;S07,
+dep_rou,Depreciation of right-of-use assets,RMB m,2694,3481,3844,4305,4787,2271,2392,S02;S03;S05;S07,
+amortisation,Amortisation of intangible assets,RMB m,129,123,125,143,177,75,108,S02;S03;S05;S07,
+dividends_paid,Dividends paid to equity shareholders,RMB m,2411,3752,4022,6072,6585,3043,2624,S02;S03;S04;S05;S07,
+nci_dividends_paid,Dividends paid to non-controlling interests,RMB m,,,,957,1088,159,130,S05;S07,
+interest_expense,Interest expense (incl. lease interest),RMB m,,,,626,833,,,S05,
+lease_interest_1h,Interest on lease liabilities,RMB m,,,,,,161,157,S07,
+stores_anta,ANTA stores (year/period end),stores,6832,6924,7053,7135,7203,,7122,S02;S03;S05;S07,In China and overseas
+stores_anta_kids,ANTA KIDS stores,stores,2571,2679,2778,2784,2652,,2560,S02;S03;S05;S07,
+stores_fila,FILA stores incl. FILA KIDS and FILA FUSION,stores,2054,1984,1972,2060,2040,,1954,S02;S03;S05;S07,FY2024-1H2026 = sum of three formats
+stores_descente,DESCENTE stores,stores,182,191,187,226,256,,261,S02;S03;S05;S07,
+stores_kolon,KOLON SPORT stores,stores,155,161,164,191,209,,212,S02;S03;S05;S07,
+stores_maia,MAIA ACTIVE stores,stores,,,,47,52,,53,S05;S07,
+selfprod_fw_anta,Self-produced share of ANTA footwear quantities,%,,,,26.7,21.8,,,S05,Supply chain management section
+selfprod_ap_anta,Self-produced share of ANTA apparel quantities,%,,,,10.5,7.7,,,S05,
+selfprod_fw_fila,Self-produced share of FILA footwear quantities,%,,,,10.0,10.9,,,S05,
+selfprod_ap_fila,Self-produced share of FILA apparel quantities,%,,,,3.9,3.4,,,S05,
+raw_materials_inventory,Raw materials inventory,RMB m,,,,280,298,,,S05,Note 17
+shares_weighted_basic,Weighted average shares (basic),m,,,,2808.377,2780.432,,2770.700,S05;S07,1H2026 = 2796.653 issued less 26.154 award-scheme shares plus 0.201 vested
+shares_issued,Issued shares at period end,m,,,,,2796.653,,2796.653,S05;S07,
+cb_conversion_shares,2029 CB conversion shares at HK$99.80,m,,,,,,,122.557,S07,EUR1.5bn zero-coupon due Dec-2029
+shares_diluted,Weighted average shares (diluted),m,,,,,2903.996,,,S05,Note 8(b): includes 2029 CB conversion shares
+cb_interest_addback,CB interest (net of tax) added back for diluted EPS,RMB m,,,,,357,,,S05,Note 8(b)
+net_cash_reported,Net cash as reported in MD&A (cash + deposits - borrowings),RMB m,,,,,31719,,39113,S07,IR2026 MD&A financial position table (p.37)
