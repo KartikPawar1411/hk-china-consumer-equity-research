@@ -111,6 +111,6 @@ selected company is in `data/source_register.csv`.
 The listed Amer Sports and PUMA stakes make the valuation less mechanical. Separating the operating business
 from the stakes is the main analytical judgement in the note.
 
-Two known weaknesses are disclosed rather than hidden:
+The note discloses two known weaknesses:
 - Geography cannot be split beyond "China plus JACK WOLFSKIN".
 - The commodity share of COGS is an analyst estimate.

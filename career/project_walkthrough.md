@@ -61,7 +61,7 @@ year ago. After supplier absorption and partial pass-through, I model a 78bp gro
 operating margin falling to 22.9%. FY27E EPS is RMB5.34, rising 10% to RMB5.87 in FY28E as pass-through catches up.
 
 **5. Valuation (75 seconds).**
-- **The methods disagree, and I show that rather than hide it.** On peer P/E, adjusted for ANTA's higher ROE
+- **The methods disagree.** On peer P/E, adjusted for ANTA's higher ROE
   (9.3x against an 8.2x median), the shares are worth HK$70. On EV/EBITDA they are worth HK$61.
 - **Why the DCF is higher.** The DCF (8.8% cost of equity, 2% terminal growth) gives HK$132 because it credits
   the premium brands' runway. Its implied exit multiple is 10.3x EBITDA, against about 3x for peers, so the

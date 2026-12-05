@@ -28,7 +28,7 @@ For a mass-market sportswear brand with about 9,600 stores, these conditions mea
 and discounting risk. They favour e-commerce, which was 35.8% of ANTA's FY25A revenue, and niche premium brands.
 
 **Consumer confidence.** The NBS consumer confidence index could not be verified from a primary 2026 release in
-the series used here. It is not used. The consumption/income ratio from S11 serves as the behavioural proxy.
+the series used here. It is not used. The consumption/income ratio from S11 is the behavioural proxy.
 
 ## 2. Macro-to-earnings bridge
 

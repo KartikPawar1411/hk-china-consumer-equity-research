@@ -46,8 +46,8 @@ Our FY27E adjusted EPS of RMB5.34 is 4.6% below Yahoo consensus (RMB5.59).
 | **Blended → TP** | **92.8** | 100% |
 
 The methods disagree sharply. The multiples methods are anchored on a sector that trades at very low P/Es.
-The DCF credits the longer runway of the smaller brands, and its implied exit multiple is 10.3x EV/EBITDA. We
-kept the pre-committed weights rather than tuning them toward a rating.
+The DCF credits the longer runway of the smaller brands, and its implied exit multiple is 10.3x EV/EBITDA. The
+weights were fixed before the valuations were run and have not been changed.
 
 ## Scenarios
 

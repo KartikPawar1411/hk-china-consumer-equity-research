@@ -320,7 +320,7 @@ def build():
               '(NYSE: AS) and, since October 2026, 29.06% of PUMA SE. Almost all revenue and assets are in '
               'China (AR2025 note 1(a)).', space_after=4)
     h2(doc, 'Thesis in three points')
-    bullet(doc, [('1. Execution is best-in-class, but the core is maturing. ', True),
+    bullet(doc, [('1. The ANTA brand is maturing; FILA carries the profit. ', True),
                  (f'ANTA brand revenue grew 3.7% in FY25A after 10.6% in FY24A, and the store base is shrinking '
                   f'(9,855 ANTA + KIDS stores at FY25A). We assume store productivity growth of '
                   f'{P("row:RB:anta_rps_g:2027")} in FY27E and ANTA brand growth of {P("row:RB:anta_g:2027")}. '
@@ -342,7 +342,7 @@ def build():
     para(doc, f'Our rating rule is fixed in advance: Buy if the 12-month total shareholder return (TP upside plus '
               f'dividend yield) is above 15%, Sell if below -5%, Neutral otherwise. The base case gives '
               f'{P("tsr")}, {abs(margin_pp):.1f}pp from the nearest threshold, so the rule gives '
-              f'{rating.title()}. We report it as stated rather than adjusting weights or inputs. The call is '
+              f'{rating.title()}. The call is '
               f'finely balanced: in our tornado analysis one side of {len(flip_drivers)} of the {n_drivers} '
               f'drivers changes the rating, and the probability-weighted TP (25/50/25 bear/base/bull) of '
               f'HK${N("pw_tp", 2)} implies a TSR of {pw_tsr * 100:.1f}%, which would be {pw_rating}. The case for '
