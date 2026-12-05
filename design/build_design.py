@@ -100,7 +100,7 @@ K.deck(ROOT / "design" / "slides", "ANTA Sports (2020.HK) - Initiation of covera
 
 kp = [("Rating", "Buy", "low conviction"), ("Target price", hk("tp"), f"{T['upside']} upside"), ("TSR", T["tsr"], "15% Buy hurdle"),
       ("FY27E P / E", T["pe_2027"], f"{T['anta_pe_exstake']} ex-stakes"), ("Dividend yield", T["div_yield"], "12-month")]
-onepager = {"page_title": "ANTA Sports initiation summary", "h": 1240, "board": "Research one-pager", "eyebrow": "Equity research initiation · HKEX: 2020",
+onepager = {"page_title": "ANTA Sports initiation summary", "h": 850, "board": "Research one-pager", "eyebrow": "Equity research initiation · HKEX: 2020",
             "title": f"ANTA Sports: Buy, target {hk('tp')}",
             "subline": "Data to 29-Nov-2026 · price at the 27-Nov-2026 close · RMB for financials, HK$ per share for values",
             "rec_title": "Analyst view (judgement)", "rec_lines": [("Rating:", "Buy, low conviction"), ("Scenarios:", f"{hk('run:bear:tp')} bear to {hk('run:bull:tp')} bull")],
@@ -115,7 +115,7 @@ onepager = {"page_title": "ANTA Sports initiation summary", "h": 1240, "board": 
             "boxes": [("Sources", "ANTA reports, NBS, CFETS, Amer Sports 6-K, peer filings; Yahoo for prices and consensus"),
                       ("Judgement", "Forecasts, raw-material assumptions, weights and the rating are the author's estimates")],
             "foot": FOOT}
-dash = {"page_title": "ANTA Sports research dashboard concept", "h": 1420, "board": "Research dashboard concept", "brand": "Equity research · ANTA Sports", "tag": "2020.HK",
+dash = {"page_title": "ANTA Sports research dashboard concept", "h": 1160, "board": "Research dashboard concept", "brand": "Equity research · ANTA Sports", "tag": "2020.HK",
         "toggles": ["Base", "Bear", "Bull"], "toggle_label": "Scenario",
         "nav": ["Overview", "Forecast", "Valuation", "Peers", "FX", "Input costs", "Scenarios", "Sources"],
         "side_note": ("Model checks", "42 checks, 0 errors", "Excel and LibreOffice agree on 531 outputs"),

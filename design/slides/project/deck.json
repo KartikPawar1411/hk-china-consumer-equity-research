@@ -2,7 +2,7 @@
  "v": 5,
  "createdOnFiles": {
   "v": 1,
-  "at": "2026-12-05T12:20:31Z"
+  "at": "2026-12-05T16:17:59Z"
  },
  "lists": "css",
  "format": {
@@ -14,6 +14,7 @@
  "title": "ANTA Sports (2020.HK) - Initiation of coverage",
  "order": [
   "cover",
+  "contents",
   "summary",
   "valuation",
   "scenarios",
@@ -44,9 +45,9 @@
   }
  },
  "faces": {
-  "plex": {
-   "family": "IBM Plex Sans",
-   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+  "arimo": {
+   "family": "Arimo",
+   "href": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap"
   }
  },
  "designSystems": []
