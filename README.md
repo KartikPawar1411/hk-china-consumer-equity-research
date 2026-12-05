@@ -18,6 +18,7 @@ Deliverables:
 - [report/initiation_note.pdf](report/initiation_note.pdf) and [report/initiation_note.docx](report/initiation_note.docx)
 - [model/consumer_equity_model.xlsx](model/consumer_equity_model.xlsx)
 - [QUALITY_CONTROL.md](QUALITY_CONTROL.md)
+- [design/](design/): a 10-slide web deck, a research one-pager and a dashboard concept (see [Presentation design](#presentation-design))
 
 ---
 
@@ -168,7 +169,23 @@ src/        data_processing/ (fetch_filings, fetch_market_data, verify_filings)
             valuation/ (export_outputs)   reporting/ (model_data, charts, build_report)   run_all.py
 tests/      test_model_integrity.py
 career/     resume_bullets, interview_talking_points, project_walkthrough
+design/     build_design.py, corp_kit.py; slides/ (web deck), canvas/ (one-pager, dashboard), preview/
 ```
+
+### Presentation design
+
+`design/` adds a presentation layer in the same navy and blue palette as the charts, note and workbook.
+`python design/build_design.py` regenerates all of it from `report/report_numbers.json`:
+
+- `design/slides/project/`: a 10-slide web deck (one HTML file per slide plus a shared `deck.css`)
+- `design/canvas/project/`: a research one-pager (`Main.dc.html`) and a dashboard concept (`Dashboard.dc.html`)
+
+Every figure is read from the model outputs. The rating, target price, forecasts and valuation weights are the
+author's analyst view and are labelled as such.
+
+| One-pager | Deck |
+|---|---|
+| ![Research one-pager](design/preview/one_pager.png) | ![Deck slides](design/preview/deck_slides_1.png) |
 
 ## 11. How to reproduce
 
@@ -185,6 +202,9 @@ python -m venv .venv
 ```
 ```powershell
 .venv\Scripts\python src\run_all.py
+```
+```powershell
+.venv\Scripts\python design\build_design.py
 ```
 
 `run_all.py` runs these steps in order:

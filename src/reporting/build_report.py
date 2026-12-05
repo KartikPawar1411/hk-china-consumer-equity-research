@@ -29,7 +29,7 @@ import model_data as m  # noqa: E402
 ROOT = m.ROOT
 REPORT = ROOT / 'report'
 DOCX = REPORT / 'initiation_note.docx'
-NAVY, GREY, INK = RGBColor(0x1F, 0x38, 0x64), RGBColor(0x52, 0x51, 0x4E), RGBColor(0x0B, 0x0B, 0x0B)
+NAVY, GREY, INK = RGBColor(0x0A, 0x25, 0x40), RGBColor(0x5E, 0x68, 0x78), RGBColor(0x0A, 0x25, 0x40)
 RECORD: list[dict] = []
 YRS = [2024, 2025, 2026, 2027, 2028]
 
@@ -148,7 +148,7 @@ def table(doc, rows, widths=None, header_rows=1, size=7.5, first_col_bold=False,
             if i < header_rows:
                 r.bold = True
                 r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
-                shade(c, '1F3864')
+                shade(c, '0A2540')
             else:
                 if j == 0 and first_col_bold:
                     r.bold = True
@@ -168,7 +168,7 @@ def table(doc, rows, widths=None, header_rows=1, size=7.5, first_col_bold=False,
         b = OxmlElement(f'w:{e}')
         b.set(qn('w:val'), 'single')
         b.set(qn('w:sz'), '2')
-        b.set(qn('w:color'), 'BFBFBF')
+        b.set(qn('w:color'), 'C3CCD8')
         borders.append(b)
     tblPr.append(borders)
     para(doc, space_after=2)

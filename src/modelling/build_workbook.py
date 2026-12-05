@@ -2213,7 +2213,7 @@ def build_cover():
     ws = b.ws[a]
     for L, w in zip('ABCDEFGH', [44, 14, 14, 14, 14, 14, 14, 14]):
         ws.column_dimensions[L].width = w
-    b.text(a, 'A1', 'ANTA Sports Products Ltd (2020.HK) - initiation model', bold=True, size=14, color='FF1F3864')
+    b.text(a, 'A1', 'ANTA Sports Products Ltd (2020.HK) - initiation model', bold=True, size=14, color='FF0A2540')
     b.text(a, 'A2', 'Independent equity research project. Research cut-off 29-Nov-2026; prices as of 27-Nov-2026 close. '
                     'Not investment advice.', italic=True, color=GREY)
     b.next_row[a] = 4
@@ -2275,7 +2275,7 @@ def build_instructions():
     ws = b.ws[a]
     ws.column_dimensions['A'].width = 4
     ws.column_dimensions['B'].width = 130
-    b.text(a, 'A1', 'Instructions and model map', bold=True, size=12, color='FF1F3864')
+    b.text(a, 'A1', 'Instructions and model map', bold=True, size=12, color='FF0A2540')
     lines = [
         ('Purpose', 'Driver-based earnings model and valuation for ANTA Sports (2020.HK): FY2021A-FY2025A reported, '
                     'FY2026E (1H26A + 2H26E) and FY2027E-FY2031E forecasts in RMB; valuation in HK$.'),

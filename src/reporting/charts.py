@@ -22,8 +22,8 @@ import model_data as m  # noqa: E402
 ROOT = m.ROOT
 OUT = ROOT / 'report' / 'charts'
 # reference categorical palette (fixed order), text and surface tokens
-S1, S2, S3, S4, S5, S6, S7 = '#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#6250d6'
-INK, INK2, GRID, SURF = '#0b0b0b', '#52514e', '#e4e3df', '#ffffff'
+S1, S2, S3, S4, S5, S6, S7 = '#1f5aa6', '#0a2540', '#7f9cc2', '#a9c1e0', '#5e6878', '#b42318', '#5e6878'
+INK, INK2, GRID, SURF = '#0a2540', '#5e6878', '#e3e8ef', '#ffffff'
 plt.rcParams.update({
     'font.family': 'Arial', 'font.size': 8, 'axes.edgecolor': GRID, 'axes.labelcolor': INK2,
     'xtick.color': INK2, 'ytick.color': INK2, 'axes.spines.top': False, 'axes.spines.right': False,

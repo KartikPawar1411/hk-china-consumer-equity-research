@@ -44,8 +44,8 @@ DATE = 'dd-mmm-yyyy'
 CHK = '#,##0.000;(#,##0.000);0'
 
 BLUE, BLACK, GREEN, GREY, WHITE = 'FF0000FF', 'FF000000', 'FF008000', 'FF595959', 'FFFFFFFF'
-FILL_HEAD = PatternFill('solid', fgColor='1F3864')
-FILL_SECT = PatternFill('solid', fgColor='D9E1F2')
+FILL_HEAD = PatternFill('solid', fgColor='0A2540')
+FILL_SECT = PatternFill('solid', fgColor='E4ECF6')
 FILL_EST = PatternFill('solid', fgColor='FFF2CC')
 FILL_KEY = PatternFill('solid', fgColor='E2EFDA')
 FILL_RUN = PatternFill('solid', fgColor='F2F2F2')
@@ -180,7 +180,7 @@ class Book:
         self.next_row[a] += n
 
     def title(self, a: str, title: str, subtitle: str = ''):
-        self.text(a, 'A1', title, bold=True, size=12, color='FF1F3864')
+        self.text(a, 'A1', title, bold=True, size=12, color='FF0A2540')
         if subtitle:
             self.text(a, 'A2', subtitle, italic=True, color=GREY)
         self.next_row[a] = 4
