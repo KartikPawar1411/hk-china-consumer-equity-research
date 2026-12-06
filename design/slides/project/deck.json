@@ -2,7 +2,7 @@
  "v": 5,
  "createdOnFiles": {
   "v": 1,
-  "at": "2026-12-06T09:19:30Z"
+  "at": "2026-12-06T13:11:54Z"
  },
  "lists": "css",
  "format": {
@@ -23,8 +23,7 @@
   "forecast",
   "sensitivity",
   "view",
-  "method",
-  "notice"
+  "method"
  ],
  "cover": "cover",
  "sections": {
